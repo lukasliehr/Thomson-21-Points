@@ -1,0 +1,16 @@
+# Sources and scope
+
+The calculation uses the mathematical and numerical methods of Lukas Liehr's
+three repositories as pinned below. The local `references` folder, when
+present, consists of sparse checkouts for reading. Replay does not need it.
+
+* [Thomson-15-Points, dfd99eb](https://github.com/lukasliehr/Thomson-15-Points/tree/dfd99ebf0dd46cd001c20d7a79033d0934b56c69), particularly the [map proof](https://github.com/lukasliehr/Thomson-15-Points/blob/dfd99ebf0dd46cd001c20d7a79033d0934b56c69/Certificates/Reference/reduction/twelve/PROOF.md), ordered anchors, candidate coverage and five-degree tests.
+* [Thomson-16-Points, 094168e](https://github.com/lukasliehr/Thomson-16-Points/tree/094168ed9815742b62607a49b38f8a9c9fc9f3be), particularly [the independent proof](https://github.com/lukasliehr/Thomson-16-Points/blob/094168ed9815742b62607a49b38f8a9c9fc9f3be/Certificates/Reference/smaller/PROOF.md), the Bernstein subdivision kernel, count witnesses and factor search.
+* [Thomson-18-Points, df53ccf](https://github.com/lukasliehr/Thomson-18-Points/tree/df53ccf91e3eb253ad31dd84a2e85274766072ff), particularly [the proof](https://github.com/lukasliehr/Thomson-18-Points/blob/df53ccf91e3eb253ad31dd84a2e85274766072ff/AnalyticArguments/PROOF.md), the force and harmonic comparisons, crossing geometry, graph completion, rank-three screen and cubic estimates.
+* Prior work on Worldstream in `/home/lukas/thomson-17-32-study/package` supplied the integer reference, exploratory N21 files, predecessor .0063 local comparison, general N17/N18 generators and several checker components. The numerical code in `/home/lukas/thomson-18` informed the bridge and spectral searches. The N21 proof checks in this package require no prior outcomes from these directories. Some optional discovery scripts use the original sources.
+* [Cohn and Woo, Three-point bounds for energy minimization](https://arxiv.org/abs/1103.0485), for the underlying three-point positivity method.
+* [Cambridge Cluster Database, Thomson problem](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/table.html). The rounded [21.xyz](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/xyz/21.xyz) is supplied for comparison. Its frame, ordering and numerical radii are immaterial. The calculations use separately normalized integer rows from [reference.txt](data/reference.txt). [graph.json](data/graph.json) describes the earlier survey at .397. The working cutoff is .44 and all graph facts used about the local root are independently checked.
+* [Brinkmann, Van den Camp and McKay, plantri 5.8](https://users.cecs.anu.edu.au/~bdm/plantri/). The unmodified [distribution](census/plantri58.tar.gz) includes its Apache 2.0 license. The program and its split enumeration are part of the trusted computational base. The other main dependencies are Python integers and rational arithmetic, FLINT/Arb, the supplied C++ integer kernels, NumPy and the tested compilers. Numerical eigensolvers, optimization and exploratory search never justify accepting a lower bound without the corresponding mathematical check.
+
+The work is a set of reductions and partial computer-assisted results,
+without a claim of independent peer review or a complete solution at 21.

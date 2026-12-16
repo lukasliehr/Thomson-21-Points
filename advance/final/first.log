@@ -1,0 +1,14 @@
+To 14 in two 18
+To 9 in two 23
+core1 outside [6]
+pair outside [22]
+one Exact endpoint isomorphisms checked 25 path lengths Counter({1: 20, 0: 5}) anchors Counter({11: 9, 22: 6, 14: 4, 8: 3, 29: 3})
+Still without a short path []
+two Exact endpoint isomorphisms checked 25 path lengths Counter({2: 13, 1: 10, 0: 2}) anchors Counter({18: 19, 0: 6})
+Still without a short path []
+core2 Exact endpoint isomorphisms checked 25 path lengths Counter({2: 13, 1: 10, 0: 2}) anchors Counter({8: 13, 18: 12})
+Still without a short path []
+free Exact endpoint isomorphisms checked 25 path lengths Counter({1: 15, 2: 7, 0: 3}) anchors Counter({9: 14, 14: 8, 29: 3})
+Still without a short path []
+paired Exact endpoint isomorphisms checked 25 path lengths Counter({1: 15, 2: 8, 0: 2}) anchors Counter({14: 14, 30: 11})
+Still without a short path []

@@ -1,0 +1,27 @@
+Counter({'2+': 171, 'max8': 10})
+Counter({'2+': 10})
+Number of post-3 inputs for direct test 32282.1, after direct 1787.7
+Stage 1-3 CPU hours using quick test 123.351 plus direct comparisons 8.118
+Estimated remaining x 1. Effective CPU  6   bulk wall h 21.91  CPU s per post-direct case     1.1
+Estimated remaining x 1. Effective CPU  8   bulk wall h 16.43  CPU s per post-direct case    89.7
+Estimated remaining x 1. Effective CPU 10   bulk wall h 13.15  CPU s per post-direct case   178.3
+Estimated remaining x 1. Effective CPU 12   bulk wall h 10.96  CPU s per post-direct case   266.9
+Estimated remaining x 1. Effective CPU 16   bulk wall h  8.22  CPU s per post-direct case   444.1
+Estimated remaining x 1. Effective CPU 20   bulk wall h  6.57  CPU s per post-direct case   621.3
+Estimated remaining x 1. Effective CPU 24   bulk wall h  5.48  CPU s per post-direct case   798.5
+Estimated remaining x 1. Effective CPU 32   bulk wall h  4.11  CPU s per post-direct case  1153.0
+Estimated remaining x 3. Effective CPU  6   bulk wall h 21.91  CPU s per post-direct case     0.4
+Estimated remaining x 3. Effective CPU  8   bulk wall h 16.43  CPU s per post-direct case    29.9
+Estimated remaining x 3. Effective CPU 10   bulk wall h 13.15  CPU s per post-direct case    59.4
+Estimated remaining x 3. Effective CPU 12   bulk wall h 10.96  CPU s per post-direct case    89.0
+Estimated remaining x 3. Effective CPU 16   bulk wall h  8.22  CPU s per post-direct case   148.0
+Estimated remaining x 3. Effective CPU 20   bulk wall h  6.57  CPU s per post-direct case   207.1
+Estimated remaining x 3. Effective CPU 24   bulk wall h  5.48  CPU s per post-direct case   266.2
+Estimated remaining x 3. Effective CPU 32   bulk wall h  4.11  CPU s per post-direct case   384.3
+Lighter-load repeat, effective CPUs 13.448, throughput 1145.6/s, stages 1-3 8.811 wall h, plus direct 0.604 h, total 9.415 h
+Heavier-load run plus direct, total 21.901 wall h
+effective CPU 13.448, wall left 12.224 h, after reserving 3 x 1788 x 60 CPU seconds 1862.3 CPU seconds per low-degree family
+effective CPU 16.000, wall left 13.783 h, after reserving 3 x 1788 x 60 CPU seconds 3256.1 CPU seconds per low-degree family
+effective CPU 20.000, wall left 15.427 h, after reserving 3 x 1788 x 60 CPU seconds 5440.9 CPU seconds per low-degree family
+effective CPU 24.000, wall left 16.522 h, after reserving 3 x 1788 x 60 CPU seconds 7625.7 CPU seconds per low-degree family
+effective CPU 32.000, wall left 17.892 h, after reserving 3 x 1788 x 60 CPU seconds 11995.4 CPU seconds per low-degree family

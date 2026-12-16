@@ -1,0 +1,2 @@
+./tri21 -c4 -g 21 4/12 
+66301 triangulations written to stdout; cpu=7.03 sec

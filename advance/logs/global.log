@@ -1,0 +1,355 @@
+N=21: explicit normalized competitor E < 1676416223992704521/10000000000000000 < 16764162241/100000000.
+  With one pair >= 22/25, the energy exceeds U by at least 204743729029/4000000000000.
+Degree 11 minorant, 29 pieces.
+  Excluded [21/25, 22/25] with third point limits 22/25, 22/25 using 538 rectangles.
+Degree 11 minorant, 28 pieces.
+  Excluded [41/50, 21/25] with third point limits 21/25, 21/25 using 369 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [81/100, 41/50] with third point limits 41/50, 41/50 using 335 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [161/200, 81/100] with third point limits 81/100, 81/100 using 274 rectangles.
+Degree 11 minorant, 27 pieces.
+  Excluded [4/5, 161/200] with third point limits 161/200, 161/200 using 332 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [159/200, 4/5] with third point limits 4/5, 4/5 using 596 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [99/125, 159/200] with third point limits 159/200, 159/200 using 719 rectangles.
+Degree 11 minorant, 26 pieces.
+  Excluded [1583/2000, 99/125] with third point limits 99/125, 99/125 using 1045 rectangles.
+PASS N=21: stationary E <= 16764162241/100000000 forces all pair products below 1583/2000. 4208 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 26 pieces.
+  Excluded [11/100, 309090909/2000000000] with third point limits 11/25, 1583/2000 using 558 rectangles.
+Degree 11 minorant, 26 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [309090909/2000000000, 1990909091/10000000000] with third point limits 11/25, 1583/2000 using 297 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [1990909091/10000000000, 609090909/2500000000] with third point limits 11/25, 1583/2000 using 216 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [609090909/2500000000, 1440909091/5000000000] with third point limits 11/25, 1583/2000 using 161 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [1440909091/5000000000, 3327272727/10000000000] with third point limits 11/25, 1583/2000 using 162 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [3327272727/10000000000, 3772727273/10000000000] with third point limits 11/25, 1583/2000 using 184 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 26 pieces.
+  Excluded [3772727273/10000000000, 2109090909/5000000000] with third point limits 11/25, 1583/2000 using 184 rectangles.
+Degree 11 minorant, 26 pieces.
+Degree 11 minorant, 26 pieces.
+  Excluded [2109090909/5000000000, 1165909091/2500000000] with third point limits 11/25, 1583/2000 using 190 rectangles.
+Degree 11 minorant, 26 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [1165909091/2500000000, 5109090909/10000000000] with third point limits 11/25, 1583/2000 using 265 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [5109090909/10000000000, 1110909091/2000000000] with third point limits 11/25, 1583/2000 using 389 rectangles.
+Degree 11 minorant, 27 pieces.
+Degree 11 minorant, 27 pieces.
+  Excluded [1110909091/2000000000, 3/5] with third point limits 11/25, 1583/2000 using 652 rectangles.
+PASS N=21: at threshold 11/25, pair products in [11/100, 3/5] require a common contact. 3258 rectangles.
+two440
+Degree 11 minorant, 25 pieces.
+Degree 11 minorant, 25 pieces.
+23 Bernstein layers and 789 rectangles.
+12 Bernstein layers and 12 rectangles.
+PASS excluded triple products >= 393/500 779/1000 11/25
+Empty arcs and triangles. Every crossing completes a 4-clique.
+K5 excluded by 3072 additive-compound tests, a = 11/25 b = 1583/2000
+N 21 degree 3 exact 0 threshold 11/25 cap 1583/2000 raw 167.6424039813255
+0 scale 46 magnitude 20.236177564611097
+boxes 567 loss 0.0
+1 scale 46 magnitude 20.56489717110371
+boxes 2979 loss 0.0
+2 scale 46 magnitude 20.780663217383378
+boxes 12549 loss 0.0
+3 scale 46 magnitude 28.562665423453097
+boxes 11295 loss 0.0
+verified lower bound 167.6424039813255 margin 0.0007815713254793785
+PASS degree <= 3 excluded, margin >= 781571 x 10^-9
+N 21 degree 8 exact 0 threshold 43/100 cap 159/200 raw 167.6570442851782
+0 scale 46 magnitude 5.17761449522277
+boxes 1077 loss 0.0
+1 scale 46 magnitude 5.926556843013884
+boxes 825 loss 0.0
+2 scale 46 magnitude 12.392739376773235
+boxes 1771 loss 0.0
+3 scale 46 magnitude 0.30172331168803623
+boxes 213 loss 0.0
+verified lower bound 167.6570442851782 margin 0.015421875178180586
+PASS degree >= 8 excluded, margin >= 15421875 x 10^-9
+radial checks 0 5
+radial checks 1 3
+Checking H440 at 11/25
+0 scale 46 magnitude 1036.7698532770535
+  subdivisions 6629 per-triple loss 0
+1 scale 46 magnitude 3.5663082219482334
+  subdivisions 4125 per-triple loss 0
+2 scale 46 magnitude 412.415204491693
+  subdivisions 18951 per-triple loss 0
+3 scale 46 magnitude 0.07933513835790507
+  subdivisions 103 per-triple loss 0
+raw 167.5875371468652 constant loss 0.0133 weighted False bound 8297874308672317021334522125754707/49517601571415210995964968960000
+checked: -4.50073e-14 m -1 H +0 V >= -1.707332548
+PASS H <= 1 at 440
+radial checks 0 6
+radial checks 1 3
+Checking m440 at 11/25
+0 scale 46 magnitude 271.34037510177427
+  subdivisions 2041 per-triple loss 0
+1 scale 46 magnitude 17.07965407655415
+  subdivisions 2249 per-triple loss 0
+2 scale 46 magnitude 2901.373892688646
+  subdivisions 7095 per-triple loss 0
+3 scale 46 magnitude 0.047176275152367
+  subdivisions 85 per-triple loss 0
+raw 168.45627305769125 constant loss 0.00399 weighted True bound 166827060724920234490798081258598867/990352031428304219919299379200000
+checked: 1 m +0 H +0 V >= 49.129185167
+PASS m >= 50 at 440
+radial checks 0 5
+radial checks 1 3
+Checking v440 at 11/25
+0 scale 46 magnitude 276.64105463575936
+  subdivisions 16125 per-triple loss 0
+1 scale 46 magnitude 1.302405865601969
+  subdivisions 13477 per-triple loss 184015147/70368744177664
+2 scale 46 magnitude 180.43743580013273
+  subdivisions 47357 per-triple loss 0
+3 scale 46 magnitude 0.02297832498022956
+  subdivisions 171 per-triple loss 0
+raw 167.58037991272005 constant loss 0.00266 weighted True bound 41490233834421420894222323091815957/247588007857076054979824844800000
+checked: 0.00174636 m +0.00104782 H -1 V >= -8.675503660
+PASS V <= 8 at 440
+radial checks 0 5
+radial checks 1 3
+Checking H43 at 43/100
+0 scale 46 magnitude 963.4042460924446
+  subdivisions 72799 per-triple loss 82732393/70368744177664
+1 scale 46 magnitude 3.1298774818449573
+  subdivisions 37033 per-triple loss 66143135/35184372088832
+2 scale 46 magnitude 496.61363910785076
+  subdivisions 59605 per-triple loss 372979457/70368744177664
+3 scale 46 magnitude 0.07640732854233079
+  subdivisions 11701 per-triple loss 50994307/70368744177664
+raw 167.58768061375494 constant loss 0.00970947464399197 weighted False bound 165961184140252254454169851655273203/990352031428304219919299379200000
+checked: 4.42593e-14 m -1 H +0 V >= -1.585919078
+PASS H <= 1 at 430
+radial checks 0 5
+radial checks 1 3
+Checking m43 at 43/100
+0 scale 46 magnitude 23.319023034275574
+  subdivisions 25377 per-triple loss 36693643/70368744177664
+1 scale 46 magnitude 5.5092022640132114
+  subdivisions 8655 per-triple loss 0
+2 scale 46 magnitude 3130.3562893951676
+  subdivisions 26141 per-triple loss 230643349/70368744177664
+3 scale 46 magnitude 0.02946257344487435
+  subdivisions 211 per-triple loss 0
+raw 168.51601542745652 constant loss 0.0033535258794271704 weighted True bound 20860857129452235813174510771009541/123794003928538027489912422400000
+checked: 1 m -0.000588974 H +0.000216098 V >= 49.569496634
+PASS m >= 50 at 430
+radial checks 0 5
+radial checks 1 3
+Checking H455 at 91/200
+0 scale 46 magnitude 505.4512541251805
+  subdivisions 10271 per-triple loss 0
+1 scale 46 magnitude 2.697062017641585
+  subdivisions 4737 per-triple loss 0
+2 scale 46 magnitude 235.33874992544452
+  subdivisions 9053 per-triple loss 0
+3 scale 46 magnitude 0.083529487434717
+  subdivisions 183 per-triple loss 0
+raw 167.58770473723663 constant loss 0.01064 weighted False bound 165960286483314758066404711335752187/990352031428304219919299379200000
+checked: -4.71691e-14 m -1 H +0 V >= -1.714252553
+PASS H <= 1 at 455
+radial checks 0 6
+radial checks 1 3
+Checking m455 at 91/200
+0 scale 46 magnitude 493.5532217090407
+  subdivisions 2591 per-triple loss 0
+1 scale 46 magnitude 19.94114590182349
+  subdivisions 3987 per-triple loss 0
+2 scale 46 magnitude 4729.608896270625
+  subdivisions 24623 per-triple loss 597985505/70368744177664
+3 scale 46 magnitude 0.05305114595958571
+  subdivisions 529 per-triple loss 0
+raw 168.41126121855675 constant loss 0.00532 weighted True bound 166781165990393275276132948927274531/990352031428304219919299379200000
+checked: 1 m -0.00161859 H +0.00053953 V >= 48.573446622
+PASS m >= 49 at 455
+radial checks 0 5
+radial checks 1 3
+0 scale 46 magnitude 133.5278220416797
+  subdivisions 3143 loss 3/1000000
+1 scale 46 magnitude 10.000981297848242
+  subdivisions 2927 loss 3/1000000
+2 scale 46 magnitude 1689.661092746928
+  subdivisions 14579 loss 3/1000000
+3 scale 46 magnitude 0.034833310951398744
+  subdivisions 77 loss 3/1000000
+4 scale 46 magnitude 0.03711195628690689
+  subdivisions 61 loss 3/1000000
+verified: 0.5 m +0 H +0 V -1 q >= 24.574237758
+PASS m - 2q >= 50
+radial checks 0 5
+radial checks 1 3
+0 scale 46 magnitude 1565.494153403239
+  subdivisions 19139 loss 1/250000
+1 scale 46 magnitude 1.393618433170417
+  subdivisions 1571 loss 1/250000
+2 scale 46 magnitude 1226.5140070847583
+  subdivisions 44785 loss 7645123089229/1099511627776000000
+3 scale 46 magnitude 0.10650894933728239
+  subdivisions 515 loss 1/250000
+4 scale 46 magnitude 0.11262565119272949
+  subdivisions 93 loss 1/250000
+verified: 0.000780326 m -1 H +0.000195082 V -0.999415 q >= -5.548238268
+PASS H + q <= 5
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 34.90337238675869
+  subdivisions 32275 loss 1/500000
+1 scale 46 magnitude 4.637288227119342
+  subdivisions 4103 loss 1/500000
+2 scale 46 magnitude 3145.568680282786
+  subdivisions 74219 loss 665547797569/137438953472000000
+3 scale 46 magnitude 0.13690012791202832
+  subdivisions 249 loss 1/500000
+4 scale 46 magnitude 0.14229634703075078
+  subdivisions 95 loss 1/500000
+verified: 0.33375 m -0.000312863 H +0.000104288 V -1 q >= 15.384300099
+PASS m - 3q >= 47
+PASS: exterior separation and completion constants
+degrees [24, 24, 35]
+PASS 11567 23
+Empty cap through product .806 forces E >= 167.642 > 167.64162241
+degrees [45, 45, 27]
+PASS 439 15
+degrees [45, 45, 27]
+PASS 2913 22
+degrees [45, 45, 27]
+PASS 8121 24
+At each root sum (t-.675)_+ < .255
+PASS: rational angle and hull inequalities
+N 21 degree 9 exact 0 threshold 299/1000 cap 1583/2000 raw 167.64413880475192
+0 scale 46 magnitude 44.678476338254654
+boxes 8995 loss 0.0
+1 scale 46 magnitude 44.77947601074651
+boxes 3271 loss 0.0
+2 scale 46 magnitude 289.65757226183047
+boxes 3359 loss 0.0
+3 scale 46 magnitude 6.712720475008396
+boxes 5515 loss 0.0
+verified lower bound 167.64413880475192 margin 0.0025163947519254203
+PASS degree >= 9 excluded, margin >= 2516394 x 10^-9
+radial checks 0 6
+radial checks 1 3
+0 scale 46 magnitude 1395.5115879098648
+  subdivisions 8587 per-triple loss 0
+1 scale 46 magnitude 1.460251104597802
+  subdivisions 4485 per-triple loss 0
+2 scale 46 magnitude 67.91698825057951
+  subdivisions 34923 per-triple loss 49203733/70368744177664
+3 scale 46 magnitude 0.08058259972581538
+  subdivisions 503 per-triple loss 0
+raw 167.56036106420055 constant loss 0.0030579720444744254 weighted False bound 829703577489824244558554346161308437/4951760157141521099596496896000000
+verified sum of power 12 excesses above 11/25 <= 2.080103976131837
+radial checks 0 5
+radial checks 1 3
+0 scale 46 magnitude 208.53519157095457
+  subdivisions 68279 per-triple loss 0
+1 scale 46 magnitude 0.7333016321983905
+  subdivisions 5321 per-triple loss 0
+2 scale 46 magnitude 69.54247031901579
+  subdivisions 66987 per-triple loss 0
+3 scale 46 magnitude 0.0706804817392026
+  subdivisions 483 per-triple loss 0
+raw 167.588728713113 constant loss 0.002128 weighted False bound 829848652281977775643865219414652187/4951760157141521099596496896000000
+verified sum of power 12 excesses above 11/25 <= 1.6953474875847778
+H 0 crossing product (1+u)(1+v) < 59737441/25000000 omitted diagonal < 2729/5000 retained diagonal < 3297/5000
+H 1 crossing product (1+u)(1+v) < 9418761/4000000 omitted diagonal < 1069/2000 retained diagonal < 6353/10000
+single determinant leaves 31
+double determinant leaves 553
+single 4945
+double 4427
+H 0 sectors 3 upper product in trillionths 387466615074 end bins 773000 780500
+H 0 sectors 4 upper product in trillionths 265893063580 end bins 789500 789500
+H 0 sectors 5 upper product in trillionths -1000000000000 end bins 299272 299272
+isolated common neighbors 1 bound 387466615074
+H 0 sectors 3 upper product in trillionths 333963467238 end bins 756500 761000
+H 0 sectors 4 upper product in trillionths 246667121015 end bins 786500 789500
+H 0 sectors 5 upper product in trillionths -1000000000000 end bins 299272 299272
+isolated common neighbors 2 bound 333963467238
+H 0 sectors 3 upper product in trillionths 305034742820 end bins 744500 749000
+H 0 sectors 4 upper product in trillionths 216066888742 end bins 774500 782000
+H 0 sectors 5 upper product in trillionths -1000000000000 end bins 299272 299272
+isolated common neighbors 3 bound 305034742820
+H 1 sectors 3 upper product in trillionths 397042752358 end bins 773000 773000
+H 1 sectors 4 upper product in trillionths 259581670921 end bins 789500 789500
+H 1 sectors 5 upper product in trillionths -1000000000000 end bins 299272 299272
+isolated common neighbors 1 bound 397042752358
+H 1 sectors 3 upper product in trillionths 350140084750 end bins 753500 753500
+H 1 sectors 4 upper product in trillionths 237233242588 end bins 780500 789500
+H 1 sectors 5 upper product in trillionths -1000000000000 end bins 299272 299272
+isolated common neighbors 2 bound 350140084750
+H 1 sectors 3 upper product in trillionths 324261884941 end bins 741500 741500
+H 1 sectors 4 upper product in trillionths 206765780911 end bins 770000 780500
+H 1 sectors 5 upper product in trillionths -1000000000000 end bins 299272 299272
+isolated common neighbors 3 bound 324261884941
+spans 3000 145 11
+PASS H 0 span >= 2 sectors implies product above -730000 millionths, slack 322
+PASS H 0 span >= 3 sectors implies product above -454000 millionths, slack 3131
+PASS H 0 span >= 4 sectors implies product above 230000 millionths, slack 272
+PASS H 1 span >= 2 sectors implies product above -730000 millionths, slack 1092
+PASS H 1 span >= 3 sectors implies product above -454000 millionths, slack 104
+PASS H 1 span >= 4 sectors implies product above 290000 millionths, slack 132
+PASS adjacent common pair H 0 product above -696000 millionths
+PASS adjacent common pair H 1 product above -707000 millionths
+spans 3000 125 3
+PASS H 0 one-side moment budget 2081 thousandths, product below 485000 millionths
+spans 3000 170 3
+PASS H 1 one-side moment budget 1696 thousandths, product below 460000 millionths
+spans 3000 270 4
+PASS H 0 one-side moment budget 1041 thousandths, product below 400000 millionths
+spans 3000 330 3
+PASS H 1 one-side moment budget 848 thousandths, product below 380000 millionths
+(59, 59, 59) 65 21960
+l1 761337424156894802856584 max 1150690873087839493293 physical l1 169050867.5615587
+SUCCESS. Nodes 20200665 certified 3499288 outside 6601045 max_depth 46 products 844106637
+PASS unmarked a020.json
+(59, 59, 59) 65 21960
+l1 728701809210004189542983 max 1116636790502377892031 physical l1 161804305.33419093
+SUCCESS. Nodes 4027515 certified 702978 outside 1310780 max_depth 40 products 341851340
+PASS unmarked a035.json
+(59, 59, 59) 65 21960
+l1 713459878895056683361951 max 1097422325574101803917 physical l1 158419916.93911356
+SUCCESS. Nodes 1978003 certified 346530 outside 642472 max_depth 41 products 243057945
+PASS unmarked a050.json
+(59, 59, 59) 65 21960
+l1 716543165262459511098779 max 1139518173199257102173 physical l1 159104544.04243425
+SUCCESS. Nodes 865501 certified 148448 outside 284303 max_depth 41 products 167922985
+PASS unmarked a080.json
+(59, 59, 59) 65 21960
+l1 698065827860375540470958 max 1165208149673931872481 physical l1 155001750.958922
+SUCCESS. Nodes 615943 certified 107776 outside 200196 max_depth 41 products 145034636
+PASS unmarked a110.json
+degree 59 terms 24456 0 polynomial seconds 20.416923765093088
+scale 46 tensor seconds 25.595422216691077
+a020.json,a035.json 1/50 7/200 0 1 0 PASS 1659 26.615560466889292
+a020.json,a035.json 1/50 7/200 0 -1 0 PASS 1659 27.701233544852585
+degree 59 terms 24456 0 polynomial seconds 22.174158649053425
+scale 46 tensor seconds 27.138356499373913
+a035.json,a050.json 7/200 1/20 0 1 0 PASS 863 27.716394694987684
+a035.json,a050.json 7/200 1/20 0 -1 0 PASS 863 28.251668680924922
+degree 59 terms 24456 0 polynomial seconds 22.673640947323292
+scale 46 tensor seconds 27.689587938133627
+a050.json,a080.json 1/20 2/25 0 1 0 PASS 793 28.32649734802544
+a050.json,a080.json 1/20 2/25 0 -1 0 PASS 793 28.918771837372333
+degree 59 terms 24456 0 polynomial seconds 25.204270069953054
+scale 46 tensor seconds 30.681571213062853
+a080.json,a110.json 2/25 11/100 0 1 0 PASS 761 31.203730545006692
+a080.json,a110.json 2/25 11/100 0 -1 0 PASS 761 31.72172081284225
+PASS [0.02,0.11] requires a common contact
+PASS structural witnesses and constants

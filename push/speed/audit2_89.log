@@ -1,0 +1,11 @@
+Shards 1 census [    0  2641 32391] maximum degrees 6, 7, 8
+Survivors by stage
+ [[    0  2641 32391]
+ [    0   475   468]
+ [    0    62     9]
+ [    0    11     0]] 
+CPU seconds (fit, check)
+ [[259.651  84.472]
+ [ 40.471  10.307]
+ [  8.136   4.782]]
+Open file trial/open-0089-0090.g6 SHA-256 a752a8859a338638de9a20fc3ee900e9cc4ccdb6c385f11a7fba9efef369a1c4

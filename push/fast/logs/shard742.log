@@ -1,0 +1,15 @@
+version a3b075b59e9e651e607ecccc7833f0ad8e00bd42255e999ede6f802e11139d7c min-max-degree 7 shards 1 mode resume
+shard 742 stage 1 n 36739 remaining 1163 cached 0 CPU search 467.3970 check 127.6572 wall 161.6005
+shard 742 stage 2 n 1163 remaining 95 cached 0 CPU search 50.6527 check 13.0377 wall 16.1085
+shard 742 stage 3 n 95 remaining 35 cached 0 CPU search 10.5314 check 7.0816 wall 6.4934
+Shards 1 census [    0  3615 33124] maximum degrees 6, 7, 8
+Survivors by stage
+ [[    0  3615 33124]
+ [    0   570   593]
+ [    0    77    18]
+ [    0    33     2]] 
+CPU seconds (fit, check)
+ [[467.397 127.657]
+ [ 50.653  13.038]
+ [ 10.531   7.082]]
+Open file shard-test/open-0742-0743.g6 SHA-256 3a059b6dbceb3c1a0e9e5825e570f913fd217cb8f9ab01d25b95b3881088f1ef

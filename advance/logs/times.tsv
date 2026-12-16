@@ -1,0 +1,8 @@
+step	workers	wall_seconds	user_seconds	system_seconds
+structural_premises	1	430.359	425.356	4.121
+degree_and_bin_tables_census	12	123.070	322.238	1.242
+short_fit_preparation	1	21.595	20.807	0.616
+low_census_and_comparisons	10	238.668	595.699	0.789
+high_comparisons	22	773.843	4454.056	2.477
+high_refinements	18	17.863	127.197	0.462
+integer_certificates_and_implications	18	341.545	1778.245	1.923

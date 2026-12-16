@@ -1,0 +1,3 @@
+The shorter replay starts from 409 lower-degree inputs and checks the combined 409-record certificate directly. References to the earlier stand-alone 145-record certificate and its discovery tools in the mathematical notes describe provenance. Those files are omitted in the compact distribution. The proof of the final result does not call them. The 25-graph proof uses the shared scalar checker in explicit stream mode.
+
+The local theorem and the labelled entry tests are separate from this global reduction. Only the integer upper-bound trial is needed here. Historical source and discovery files linked in the older notes are available in the larger workspace.

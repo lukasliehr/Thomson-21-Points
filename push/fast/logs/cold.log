@@ -1,0 +1,23 @@
+version fc1f3fe83591afdc100b709ea6a805fa66a0f626825c5884a5d22612791c44da min-max-degree 7 shards 1 mode resume
+shard 0 stage 1 n 170 remaining 51 cached 0 CPU search 2.1740 check 0.5840 wall 0.9423
+shard 0 stage 2 n 51 remaining 42 cached 0 CPU search 2.1580 check 0.5759 wall 1.2824
+shard 0 stage 3 n 42 remaining 42 cached 0 CPU search 4.7867 check 3.4398 wall 2.2653
+version fc1f3fe83591afdc100b709ea6a805fa66a0f626825c5884a5d22612791c44da min-max-degree 7 shards 1 mode resume
+shard 0 stage 1 n 170 remaining 51 cached 170 CPU search 0.0000 check 0.0000 wall 0.0047
+shard 0 stage 2 n 51 remaining 42 cached 51 CPU search 0.0000 check 0.0000 wall 0.0181
+shard 0 stage 3 n 42 remaining 42 cached 42 CPU search 0.0000 check 0.0000 wall 0.0214
+version fc1f3fe83591afdc100b709ea6a805fa66a0f626825c5884a5d22612791c44da min-max-degree 7 shards 1 mode verify
+shard 0 stage 1 n 170 remaining 51 cached 0 CPU search 2.1871 check 0.5675 wall 1.2986
+shard 0 stage 2 n 51 remaining 42 cached 0 CPU search 2.1708 check 0.5554 wall 1.3482
+shard 0 stage 3 n 42 remaining 42 cached 0 CPU search 4.8722 check 3.3871 wall 4.4495
+Shards 1 census [  0 104  66] maximum degrees 6, 7, 8
+Survivors by stage
+ [[  0 104  66]
+ [  0  49   2]
+ [  0  40   2]
+ [  0  40   2]] 
+CPU seconds (fit, check)
+ [[2.174 0.584]
+ [2.158 0.576]
+ [4.787 3.44 ]]
+Open file cold/open-0000-0001.g6 SHA-256 72d929c0ab3464790d37a47a4a025115a10a465952c6e1c5bf9b2d8d7663657f

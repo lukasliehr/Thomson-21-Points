@@ -1,0 +1,8 @@
+Verified spanning and transverse curvature
+Verified pair and row norms
+Checked the reduced polynomial on the soft ball.
+Checked transverse quadratic tails.
+Forming the joint Gram matrix.
+Checked transverse cubic tails.
+Checked joint quadratic, cubic and quartic comparison.
+Certified strict excess .00002 for displacement 0.14999 or Gram radius 0.3962

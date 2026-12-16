@@ -1,0 +1,1 @@
+gap44 ../census/s5.g6 n 7 it [245, 330, 430] sampled margin quantiles [0.003001 0.003002 0.003012 0.00304  0.003069] proven 7 cpu 0.186

@@ -1,0 +1,10 @@
+degrees [24, 24, 35]
+PASS 11567 23
+Empty cap through product .806 forces E >= 167.642 > 167.64162241
+degrees [45, 45, 27]
+PASS 439 15
+degrees [45, 45, 27]
+PASS 2913 22
+degrees [45, 45, 27]
+PASS 8121 24
+At each root sum (t-.675)_+ < .255

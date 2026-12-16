@@ -1,0 +1,12 @@
+bench20.log n 140381 remaining [4071, 362, 135] CPU search 1944.505 check 545.886 s; wall 248.482 s (564.954 inputs/s)
+bench20v2.log n 140381 remaining [4058, 362, 135] CPU search 1298.042 check 417.502 s; wall 285.781 s (491.219 inputs/s)
+Identical generator digests and final survivors. CPU savings 31.11%
+Quick first three stages 12.221 ms/record 123.413 CPU h 20.559 wall h at measured rate
+Allow 4.980 extra CPU h in stage 4, estimate 21592 open afterwards
+effective CPU  6.00   screens h  21.39   budget s/case 0.61 (two wall hours reserved)
+effective CPU 10.02   screens h  12.81   budget s/case 15.36 (two wall hours reserved)
+effective CPU 12.00   screens h  10.70   budget s/case 22.61 (two wall hours reserved)
+effective CPU 16.00   screens h   8.02   budget s/case 37.28 (two wall hours reserved)
+effective CPU 20.00   screens h   6.42   budget s/case 51.95 (two wall hours reserved)
+effective CPU 24.00   screens h   5.35   budget s/case 66.63 (two wall hours reserved)
+effective CPU 32.00   screens h   4.01   budget s/case 95.97 (two wall hours reserved)

@@ -1,0 +1,18 @@
+version 3d7d1e17891d3879346e066c6a8d35dd36d9202502c13a6d916643810cfe082c min-max-degree 7 shards 4 mode resume
+shard 89 stage 1 n 35032 remaining 943 cached 0 CPU search 250.4778 check 80.5993 wall 21.8227
+shard 337 stage 1 n 35132 remaining 942 cached 0 CPU search 261.9798 check 82.7288 wall 21.8603
+shard 585 stage 1 n 35608 remaining 878 cached 0 CPU search 253.0383 check 80.9320 wall 22.0856
+shard 833 stage 1 n 34609 remaining 1295 cached 0 CPU search 271.3913 check 85.3619 wall 20.9404
+shard 89 stage 2 n 943 remaining 71 cached 0 CPU search 40.8169 check 10.0975 wall 5.5087
+shard 337 stage 2 n 942 remaining 46 cached 0 CPU search 40.7580 check 10.0353 wall 5.5737
+shard 585 stage 2 n 878 remaining 62 cached 0 CPU search 37.9308 check 9.1712 wall 4.9339
+shard 833 stage 2 n 1295 remaining 183 cached 0 CPU search 54.4493 check 13.1766 wall 6.1895
+shard 89 stage 3 n 71 remaining 11 cached 0 CPU search 7.8668 check 5.2691 wall 3.2981
+shard 337 stage 3 n 46 remaining 14 cached 0 CPU search 5.2369 check 3.4659 wall 3.4358
+shard 585 stage 3 n 62 remaining 13 cached 0 CPU search 6.9610 check 4.2674 wall 2.7647
+shard 833 stage 3 n 183 remaining 97 cached 0 CPU search 20.1925 check 11.7645 wall 3.7923
+
+real	2m2.541s
+user	27m53.751s
+sys	0m1.846s
+PASS fresh quick run on the same four inputs

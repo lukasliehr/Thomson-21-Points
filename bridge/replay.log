@@ -1,0 +1,15 @@
+Reference gradient < 1e-105. Central anchor energy excess [6.27592581721e-6 +/- 3.16e-18]
+Permutation and near-center coverage verified
+proposal.xz quadratic terms and quartic costs verified
+Verified cubic contraction with sigma = 6.2
+Endpoint margin [0.000337696000000 +/- 1e-20]
+Endpoint margin [2.37394816000e-5 +/- 1e-21]
+PASS: E <= E(P), Gram distance <= .422, three-direction sum <= .002 imply displacement < .079
+central.xz quadratic terms and quartic costs verified
+Verified cubic contraction with sigma = 6.2
+Endpoint margin [0.000822465998400 +/- 1e-20]
+Endpoint margin [1.17492240000e-5 +/- 3e-21]
+PASS: E <= E(P), Gram distance <= .422, three-direction sum <= .00113 imply displacement < .056
+PASS: two-anchor slab, displacement < .0795 to some relabelling of P
+PASS: wider slab, displacement < .1019 to some relabelling of P
+Center slab margin > 4e-7 when combined with the separate local theorem

@@ -1,0 +1,12 @@
+tables cpu 2.670580683
+trial-narrow-0.json PASS margin > 0.092082023
+trial-narrow-1.json PASS margin > 0.00469765
+trial-narrow-2.json PASS margin > 0.021156488
+trial-narrow-3.json PASS margin > 0.066831316
+trial-narrow-4.json open margin > -0.060460392
+trial-narrow-5.json PASS margin > 0.000975894
+trial-narrow-6.json open margin > -0.012282532
+trial-narrow-7.json open margin > -0.011357797
+trial-narrow-8.json PASS margin > 0.03467628
+trial-narrow-9.json PASS margin > 0.006252261
+passed 7 of 10 cpu 6.613095436999999

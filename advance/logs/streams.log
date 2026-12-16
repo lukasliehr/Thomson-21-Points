@@ -1,0 +1,12 @@
+middle/m1.g6 237444 -> 4751
+middle/m2.g6 4751 -> 623
+middle/m3.g6 623 -> 205
+middle/m4.g6 205 -> 84
+middle/m5.g6 84 -> 79
+middle/high/open.g6 79 -> 0
+middle/low0.g6 19511 -> 19430
+middle/low1.g6 19430 -> 2275
+middle/low2.g6 2275 -> 838
+middle/low3.g6 838 -> 409
+compact/open.g6 409 -> 25
+PASS stream identity. This check by itself verifies no energy inequalities.

@@ -1,0 +1,6 @@
+21-r1.g6 total 33 hist 0 rank by 1,3,6,12,24,all [28, 33, 33, 33, 33, 33] left 0 cpu 0.004
+21-r2.g6 total 1365 hist 46 rank by 1,3,6,12,24,all [711, 1085, 1173, 1204, 1233, 1238] left 81 cpu 0.418
+21-r3.g6 total 5000 hist 1195 rank by 1,3,6,12,24,all [2216, 3256, 3483, 3581, 3631, 3639] left 166 cpu 1.043
+21-r4.g6 total 5000 hist 2832 rank by 1,3,6,12,24,all [1472, 1993, 2072, 2106, 2120, 2123] left 45 cpu 0.453
+21-r5.g6 total 5000 hist 4022 rank by 1,3,6,12,24,all [740, 930, 954, 968, 972, 974] left 4 cpu 0.193
+21-r6.g6 total 5000 hist 4622 rank by 1,3,6,12,24,all [301, 366, 374, 377, 377, 377] left 1 cpu 0.106

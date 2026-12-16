@@ -1,0 +1,21 @@
+Energy floor x10^100 = 1676416223992704410073915893422896312524693343310424314980087730945531568645011905940392227771479956583
+Verified spanning and transverse curvature
+2 (2, 0, 0) 0.00863584742 (0, 2, 0) 0.0178824409 (0, 0, 2) 0.0514635521
+3 (3, 0, 0) 0.157170787 (1, 2, 0) -0.256028638 (1, 0, 2) 0.369226964
+4 (4, 0, 0) 0.650348641 (2, 2, 0) 0.54651052 (2, 0, 2) 0.525518902 (0, 4, 0) 0.0395111592 (0, 2, 2) -0.584165958 (0, 0, 4) 0.105797404
+5 (5, 0, 0) -0.744360422 (3, 2, 0) -0.902882138 (3, 0, 2) -0.0555782673 (1, 4, 0) -0.257578524 (1, 2, 2) -2.56684973 (1, 0, 4) 0.631474422
+6 norm 2.050032061270219
+7 norm 0.6448450361875904
+8 norm 0.5954090303255999
+9 norm 0.03973267829266593
+10 norm 0.08666080918264916
+Center and transverse linear terms verified
+Verified pair and row norms
+Verified cubic norms
+Verified quartic lower bound
+Verified higher-order contractions
+Verified radius 0.08 growth 0.0002 fold False
+Verified radius 0.102 growth 0.0008 fold True
+Verified labelled Gram radius .2114
+Verified labelled Gram radius .2695
+All checks passed

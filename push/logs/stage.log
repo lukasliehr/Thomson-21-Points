@@ -1,0 +1,21 @@
+fit 5 input 14 open 4 fresh CPU sec 6.3683 4.9204 wall 3.2761
+fit 6 input 4 open 4 fresh CPU sec 4.0261 1.4168 wall 1.5750
+Remaining 4 SHA-256 091e54650849b321d7ccdaa11bf074005df7537a29ea3169afe472561c6003eb
+Covered 4 remaining 4 CPU fresh 15.012 wall 7.967
+PASS conditional comparisons, open 4
+Unresolved graph6 records
+4 smoke2/bits/open.g6
+fit 5 input 14 open 4 fresh CPU sec 0.0000 0.0000 wall 1.0509
+fit 6 input 4 open 4 fresh CPU sec 0.0000 0.0000 wall 0.0354
+Remaining 4 SHA-256 091e54650849b321d7ccdaa11bf074005df7537a29ea3169afe472561c6003eb
+Covered 4 remaining 4 CPU fresh 0.000 wall 0.033
+PASS conditional comparisons, open 4
+Unresolved graph6 records
+4 smoke2/bits/open.g6
+fit 5 input 14 open 4 fresh CPU sec 0.0000 0.0000 wall 1.3500
+fit 6 input 4 open 4 fresh CPU sec 0.0000 0.0000 wall 0.0149
+Remaining 4 SHA-256 091e54650849b321d7ccdaa11bf074005df7537a29ea3169afe472561c6003eb
+Covered 4 remaining 4 CPU fresh 0.000 wall 0.034
+PASS conditional comparisons, open 4
+Unresolved graph6 records
+4 smoke2/bits/open.g6

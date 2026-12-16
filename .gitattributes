@@ -1,0 +1,5 @@
+# Replays compare bytes and hashes, including graph6 line endings.
+* -text
+*.g6 binary
+*.gz binary
+*.xz binary

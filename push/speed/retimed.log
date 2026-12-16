@@ -1,0 +1,57 @@
+version 3d7d1e17891d3879346e066c6a8d35dd36d9202502c13a6d916643810cfe082c min-max-degree 7 shards 4 mode resume
+shard 89 stage 1 n 35032 remaining 943 cached 0 CPU search 250.4778 check 80.5993 wall 21.8227
+shard 337 stage 1 n 35132 remaining 942 cached 0 CPU search 261.9798 check 82.7288 wall 21.8603
+shard 585 stage 1 n 35608 remaining 878 cached 0 CPU search 253.0383 check 80.9320 wall 22.0856
+shard 833 stage 1 n 34609 remaining 1295 cached 0 CPU search 271.3913 check 85.3619 wall 20.9404
+shard 89 stage 2 n 943 remaining 71 cached 0 CPU search 40.8169 check 10.0975 wall 5.5087
+shard 337 stage 2 n 942 remaining 46 cached 0 CPU search 40.7580 check 10.0353 wall 5.5737
+shard 585 stage 2 n 878 remaining 62 cached 0 CPU search 37.9308 check 9.1712 wall 4.9339
+shard 833 stage 2 n 1295 remaining 183 cached 0 CPU search 54.4493 check 13.1766 wall 6.1895
+shard 89 stage 3 n 71 remaining 11 cached 0 CPU search 7.8668 check 5.2691 wall 3.2981
+shard 337 stage 3 n 46 remaining 14 cached 0 CPU search 5.2369 check 3.4659 wall 3.4358
+shard 585 stage 3 n 62 remaining 13 cached 0 CPU search 6.9610 check 4.2674 wall 2.7647
+shard 833 stage 3 n 183 remaining 97 cached 0 CPU search 20.1925 check 11.7645 wall 3.7923
+Shards 1 census [    0  2641 32391] maximum degrees 6, 7, 8
+Survivors by stage
+ [[    0  2641 32391]
+ [    0   475   468]
+ [    0    62     9]
+ [    0    11     0]] 
+CPU seconds (fit, check)
+ [[250.478  80.599]
+ [ 40.817  10.097]
+ [  7.867   5.269]]
+Open file retimed/open-0089-0090.g6 SHA-256 a752a8859a338638de9a20fc3ee900e9cc4ccdb6c385f11a7fba9efef369a1c4
+Shards 1 census [    0  2729 32403] maximum degrees 6, 7, 8
+Survivors by stage
+ [[    0  2729 32403]
+ [    0   423   519]
+ [    0    37     9]
+ [    0    11     3]] 
+CPU seconds (fit, check)
+ [[261.98   82.729]
+ [ 40.758  10.035]
+ [  5.237   3.466]]
+Open file retimed/open-0337-0338.g6 SHA-256 c67e96be4bfb7a4258f54cb5f5e872ce5d1ec33a84c6fdfed668310781e70b0b
+Shards 1 census [    0  2897 32711] maximum degrees 6, 7, 8
+Survivors by stage
+ [[    0  2897 32711]
+ [    0   473   405]
+ [    0    58     4]
+ [    0    13     0]] 
+CPU seconds (fit, check)
+ [[253.038  80.932]
+ [ 37.931   9.171]
+ [  6.961   4.267]]
+Open file retimed/open-0585-0586.g6 SHA-256 339e23c1783e19e625b7866cfee5150a016686d5ab56454f8b5081531c59a780
+Shards 1 census [    0  2631 31978] maximum degrees 6, 7, 8
+Survivors by stage
+ [[    0  2631 31978]
+ [    0   447   848]
+ [    0   149    34]
+ [    0    94     3]] 
+CPU seconds (fit, check)
+ [[271.391  85.362]
+ [ 54.449  13.177]
+ [ 20.193  11.765]]
+Open file retimed/open-0833-0834.g6 SHA-256 e213accb18ba99c425dea6d08822bcdb5ab7bdf71df98f3185a516055962ea37

@@ -1,0 +1,18 @@
+Aut(core) 8 links [((0, 2), (1, 5)), ((6, 7), (10, 17)), ((6, 20), (8, 17)), ((7, 16), (11, 17)), ((16, 20), (17, 19))]
+T classes 6
+['00000', '00011', '01100', '10000', '10101', '11010'] 6 14 5 293
+['00001', '00010', '00100', '01000', '10001', '10010', '10100', '11000'] 6 9 1 234
+['00101', '01010', '10011', '11100'] 6 13 4 292
+['00110', '01001', '10110', '11001'] 6 10 2 235
+['00111', '01011', '01101', '01110', '10111', '11011', '11101', '11110'] 7 33 - -
+['01111', '11111'] 8 - - -
+Symmetric pair orbits 39 possible signed maxima 69 of 78
+Before grouping by signed pair, admissible incidence count 2152
+Active signed maxima by reference product band Counter({'other': 51, 'strong': 12, 'diagonal': 6})
+Remaining exact graph indices, positions in original list [(0, 8), (1, 9), (2, 10), (3, 11), (4, 13), (5, 14), (6, 18), (7, 29), (8, 30)]
+Original graph indices, final positions in degree-six family list [(0, 0), (1, 3), (2, 4), (3, 11), (4, 12), (5, 13), (6, 14), (7, 15), (8, 17), (9, 18), (10, 19), (11, 20), (12, 23), (13, 27), (14, 28), (15, 32), (16, 33), (17, 34), (18, 35), (19, 37), (20, 39), (21, 42), (22, 43), (23, 44), (24, 45), (25, 47), (26, 50), (27, 53), (28, 54), (29, 55), (30, 56)]
+Central classes, positions in degree-six family list [(0, 28), (1, 18), (2, 27), (3, 19)]
+Degree-six survivors by number of fours {0: 11, 1: 28, 2: 14, 3: 4}
+Original graph indices, positions in one-seven list [(31, 9), (32, 47), (33, 75), (34, 78), (35, 81)]
+Central classes, positions in one-seven list [(4, 75)]
+One-seven survivors by number of fours {0: 15, 1: 39, 2: 26, 3: 8}

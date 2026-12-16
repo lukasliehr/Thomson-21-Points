@@ -1,0 +1,7 @@
+# One direct proof stream for the lower strata
+
+The [409-record list](../middle/low3.g6) is the result of the common tables and three short passes on the full 19,511-record low-degree population. Its [single certificate](cert.xz) is checked against every input record. This replaces a longer chain of late fits and removes the need to repeat the old pilots, samples and separate degree-seven program.
+
+The [scalar checker](../difficult/check.py) reads the [format](../difficult/README.md) of 1,334 signed integers, optional edge-node arrays and conditional weak tests. It checks full adjacency bytes before verifying a vector, and unproved records must reappear in order in [open.g6](open.g6). The [scalar replay](replay.log) authenticated 887 vectors, 55 with individual node prices, and a total of 384 conditional tests. This excludes 384 of the 409, leaving **25**. The first 22 have maximum degree six. Each of the last three has exactly one vertex of degree seven. The candidate is at zero-based index 8.
+
+For provenance, [pack.py](pack.py) merged compatible factors on the exact same adjacency records, including 24 fresh comparisons for cases outside the previous saved lists. An old vector with 1,220 coefficients acquires 114 zero entries. The old certificate's success is never assumed. The combined checker recomputes all numerical inequalities with the common-angle improvement. The optional discovery history can be omitted from a proof replay.

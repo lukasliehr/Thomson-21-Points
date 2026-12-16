@@ -1,0 +1,6 @@
+narrow tri7.g6 n 100 it [160, 260, 210] sampled margin quantiles [-0.092073 -0.04413   0.003066  0.004488  0.006539] proven 56 cpu 2.59
+gap tri7.g6 n 100 it [160, 260, 210] sampled margin quantiles [-0.086562 -0.034775  0.003193  0.005363  0.008231] proven 67 cpu 2.497
+widegap tri7.g6 n 100 it [160, 260, 210] sampled margin quantiles [-0.089824 -0.038612  0.003102  0.004687  0.010608] proven 63 cpu 2.592
+sparse tri7.g6 n 100 it [160, 260, 210] sampled margin quantiles [-0.104285 -0.056961 -0.000243  0.004209  0.009275] proven 48 cpu 3.251
+tight tri7.g6 n 100 it [160, 260, 210] sampled margin quantiles [-0.084089 -0.030496  0.003155  0.006684  0.01832 ] proven 71 cpu 2.239
+verytight tri7.g6 n 100 it [160, 260, 210] sampled margin quantiles [-0.081171 -0.026365  0.003258  0.0085    0.05986 ] proven 77 cpu 1.99

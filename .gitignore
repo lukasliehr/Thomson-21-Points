@@ -1,0 +1,16 @@
+# Sparse checkouts of N=15, N=16 and N=18. See SOURCES.md.
+/references/
+
+# Compiler and interpreter outputs. The proof inputs and recorded logs are tracked.
+__pycache__/
+*.py[cod]
+*.o
+*.so
+*.bin
+.venv/
+.DS_Store
+
+# Local scratch runs
+/.work.*/
+/scratch/
+/runs/

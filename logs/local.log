@@ -1,0 +1,45 @@
+Energy floor x10^100 = 1676416223992704410073915893422896312524693343310424314980087730945531568645011905940392227771479956583
+Verified spanning and transverse curvature
+2 (2, 0, 0) 0.00863584742 (0, 2, 0) 0.0178824409 (0, 0, 2) 0.0514635521
+3 (3, 0, 0) 0.157170787 (1, 2, 0) -0.256028638 (1, 0, 2) 0.369226964
+4 (4, 0, 0) 0.650348641 (2, 2, 0) 0.54651052 (2, 0, 2) 0.525518902 (0, 4, 0) 0.0395111592 (0, 2, 2) -0.584165958 (0, 0, 4) 0.105797404
+5 (5, 0, 0) -0.744360422 (3, 2, 0) -0.902882138 (3, 0, 2) -0.0555782673 (1, 4, 0) -0.257578524 (1, 2, 2) -2.56684973 (1, 0, 4) 0.631474422
+6 norm 2.050032061270219
+7 norm 0.6448450361875904
+8 norm 0.5954090303255999
+9 norm 0.03973267829266593
+10 norm 0.08666080918264916
+Center and transverse linear terms verified
+Verified pair and row norms
+Verified cubic norms
+Verified quartic lower bound
+Verified higher-order contractions
+Verified radius 0.08 growth 0.0002 fold False
+Verified radius 0.102 growth 0.0008 fold True
+Verified labelled Gram radius .2114
+Verified labelled Gram radius .2695
+All checks passed
+Verified trial energy excess over P [6.2759258172132060132624560686107127580767408612127978400e-6 +/- 4.85e-62]
+Reference gradient < 1e-105. Central anchor energy excess [6.27592581721e-6 +/- 3.16e-18]
+Permutation and near-center coverage verified
+proposal.xz quadratic terms and quartic costs verified
+Verified cubic contraction with sigma = 6.2
+Endpoint margin [0.000337696000000 +/- 1e-20]
+Endpoint margin [2.37394816000e-5 +/- 1e-21]
+PASS: E <= E(P), Gram distance <= .422, three-direction sum <= .002 imply displacement < .079
+central.xz quadratic terms and quartic costs verified
+Verified cubic contraction with sigma = 6.2
+Endpoint margin [0.000822465998400 +/- 1e-20]
+Endpoint margin [1.17492240000e-5 +/- 3e-21]
+PASS: E <= E(P), Gram distance <= .422, three-direction sum <= .00113 imply displacement < .056
+PASS: two-anchor slab, displacement < .0795 to some relabelling of P
+PASS: wider slab, displacement < .1019 to some relabelling of P
+Center slab margin > 4e-7 when combined with the separate local theorem
+Group order 8 energy excess over P, floor x10^21 6275925817213150
+PASS: with the bridge inequality, distance to Z < 1e-10
+PASS: strict local growth on M=0 about the exact stationary point
+Local minimum: 57 contacts, 38 strict hull triangles, symmetry C2v, 69 pair orbits
+Candidate index in hinges/after.g6, zero-based 14 map from P (20, 18, 11, 10, 16, 17, 7, 2, 14, 12, 8, 3, 9, 4, 13, 15, 0, 1, 19, 5, 6)
+minimum smallest eigenvalue strictly between 0.0172 and 0.0174 with all others larger than 0.0174
+saddle smallest eigenvalue strictly between -0.009 and -0.008 with all others larger than -0.008
+PASS local. The global search remains open.

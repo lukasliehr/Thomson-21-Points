@@ -1,0 +1,13 @@
+Exact endpoint isomorphisms checked 145 path lengths Counter({1: 108, 0: 36, 2: 1}) split by degree six Counter({(False, 1): 82, (True, 0): 31, (True, 1): 26, (False, 0): 5, (False, 2): 1})
+Still without a short path []
+Choice histogram Counter({18: 12, 14: 11, 16: 10, 13: 10, 10: 9, 12: 9, 22: 9, 15: 9, 11: 8, 8: 8, 21: 8, 17: 7, 20: 6, 23: 4, 25: 4, 9: 4, 19: 3, 24: 3, 34: 2, 29: 2, 31: 2, 6: 2, 7: 1, 32: 1, 27: 1})
+Already covered by the nine 145
+Exact endpoint isomorphisms checked 145 path lengths Counter({1: 77, 2: 63, 0: 5}) split by degree six Counter({(False, 1): 44, (False, 2): 44, (True, 1): 33, (True, 2): 19, (True, 0): 5})
+Still without a short path []
+near [(9, 29), (11, 48), (13, 20), (18, 29), (30, 19)]
+Exact endpoint isomorphisms checked 145 path lengths Counter({1: 71, 2: 69, 0: 5}) split by degree six Counter({(False, 2): 47, (False, 1): 41, (True, 1): 30, (True, 2): 22, (True, 0): 5})
+Still without a short path []
+both [(9, 35), (11, 48), (13, 20), (14, 9), (30, 33)]
+Exact endpoint isomorphisms checked 145 path lengths Counter({2: 83, 1: 58, 0: 4}) split by degree six Counter({(False, 2): 55, (False, 1): 32, (True, 2): 28, (True, 1): 26, (True, 0): 3, (False, 0): 1})
+Still without a short path []
+Two-flip assignment [(6, 64), (18, 39), (28, 29), (32, 13)]

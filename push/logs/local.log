@@ -1,0 +1,114 @@
+../hinges/after.g6: OK
+Verified spanning and transverse curvature
+Verified pair and row norms
+Checked the reduced polynomial on the soft ball.
+Checked transverse quadratic tails.
+Forming the joint Gram matrix.
+Checked transverse cubic tails.
+Checked joint quadratic, cubic and quartic comparison.
+Certified two-copy growth .0001 for displacement 0.17399 or Gram radius 0.4595
+Verified spanning and transverse curvature
+Verified pair and row norms
+Checked the reduced polynomial on the soft ball.
+Checked transverse quadratic tails.
+Forming the joint Gram matrix.
+Checked transverse cubic tails.
+Checked joint quadratic, cubic and quartic comparison.
+Certified strict excess .00002 for displacement 0.14999 or Gram radius 0.3962
+0 5648 79084 6
+1 6512 212223 4
+2 6575 242248 5
+3 6304 195414 4
+4 6436 219270 4
+5 6433 210263 5
+6 6295 183519 5
+7 6376 194773 4
+8 5714 88281 2
+10 5584 72520 2
+11 5527 69672 6
+12 6263 157465 6
+13 3960 9005 3
+15 6134 150077 2
+16 5729 88564 4
+17 5792 100348 4
+18 5534 68233 3
+19 6105 134518 4
+20 6355 189461 4
+21 6346 199544 4
+22 5859 105729 5
+23 6306 170057 4
+24 6301 176473 3
+25 6554 235626 5
+26 5798 97864 4
+27 6307 181992 4
+28 6438 202362 4
+29 6059 130549 0
+30 5465 63200 2
+31 6905 396319 2
+32 6448 207571 3
+33 6047 128443 5
+34 6389 199926 5
+35 6246 169273 5
+Verified labellings and the 0.43035 Gram radius at the exchange table.
+8 Gram 0.5714 excess 0.00088281 constraints 2
+10 Gram 0.5584 excess 0.0007252 constraints 2
+11 Gram 0.5527 excess 0.00069672 constraints 6
+13 Gram 0.396 excess 9.005e-05 constraints 3
+18 Gram 0.5534 excess 0.00068233 constraints 3
+29 Gram 0.6059 excess 0.00130549 constraints 0
+30 Gram 0.5465 excess 0.000632 constraints 2
+Verified 7 comparisons in 99.1 seconds
+P projector <= 9566 / 10^6 implies displacement < [0.17399000 +/- 3e-13] L [7.0040000 +/- 3e-12] a [2.6410000 +/- 3e-12]
+Z projector <= 8479 / 10^6 implies displacement < [0.16290000 +/- 3e-13] L [7.0030000 +/- 3e-12] a [2.6410000 +/- 3e-12]
+B projector <= 7284 / 10^6 implies displacement < [0.14999000 +/- 3e-13] L [7.0060000 +/- 3e-12] a [2.6430000 +/- 3e-12]
+0 projector <= 14491 / 10^6 implies displacement < [0.21499000 +/- 3e-13] L [7.0370000 +/- 3e-12] a [2.7340000 +/- 3e-12]
+1 projector <= 17802 / 10^6 implies displacement < [0.24749000 +/- 3e-13] L [7.0820000 +/- 3e-12] a [2.6390000 +/- 3e-12]
+2 projector <= 18343 / 10^6 implies displacement < [0.24999000 +/- 3e-13] L [7.0730000 +/- 3e-12] a [2.6660000 +/- 3e-12]
+3 projector <= 17247 / 10^6 implies displacement < [0.23999000 +/- 3e-13] L [7.0480000 +/- 3e-12] a [2.6830000 +/- 3e-12]
+4 projector <= 18083 / 10^6 implies displacement < [0.24499000 +/- 3e-13] L [7.0360000 +/- 3e-12] a [2.7060000 +/- 3e-12]
+5 projector <= 17991 / 10^6 implies displacement < [0.24499000 +/- 3e-13] L [7.0690000 +/- 3e-12] a [2.7050000 +/- 3e-12]
+6 projector <= 17236 / 10^6 implies displacement < [0.23999000 +/- 3e-13] L [7.0610000 +/- 3e-12] a [2.6860000 +/- 3e-12]
+7 projector <= 17794 / 10^6 implies displacement < [0.24249000 +/- 3e-13] L [7.0610000 +/- 3e-12] a [2.7200000 +/- 3e-12]
+8 projector <= 14689 / 10^6 implies displacement < [0.21749000 +/- 3e-13] L [7.0510000 +/- 3e-12] a [2.7210000 +/- 3e-12]
+10 projector <= 13657 / 10^6 implies displacement < [0.21249000 +/- 3e-13] L [7.0570000 +/- 3e-12] a [2.6450000 +/- 3e-12]
+11 projector <= 13809 / 10^6 implies displacement < [0.20999000 +/- 3e-13] L [7.0290000 +/- 3e-12] a [2.7160000 +/- 3e-12]
+12 projector <= 17361 / 10^6 implies displacement < [0.23749000 +/- 3e-13] L [7.0280000 +/- 3e-12] a [2.7390000 +/- 3e-12]
+13 projector <= 7300 / 10^6 implies displacement < [0.14999000 +/- 3e-13] L [7.0210000 +/- 3e-12] a [2.6540000 +/- 3e-12]
+15 projector <= 16527 / 10^6 implies displacement < [0.23249000 +/- 3e-13] L [7.0170000 +/- 3e-12] a [2.7060000 +/- 3e-12]
+16 projector <= 14643 / 10^6 implies displacement < [0.21749000 +/- 3e-13] L [7.0400000 +/- 3e-12] a [2.7090000 +/- 3e-12]
+17 projector <= 14997 / 10^6 implies displacement < [0.21999000 +/- 3e-13] L [7.0380000 +/- 3e-12] a [2.7170000 +/- 3e-12]
+18 projector <= 13613 / 10^6 implies displacement < [0.20999000 +/- 3e-13] L [7.0350000 +/- 3e-12] a [2.6820000 +/- 3e-12]
+19 projector <= 16623 / 10^6 implies displacement < [0.23249000 +/- 3e-13] L [7.0620000 +/- 3e-12] a [2.7370000 +/- 3e-12]
+20 projector <= 17590 / 10^6 implies displacement < [0.24249000 +/- 3e-13] L [7.0860000 +/- 3e-12] a [2.7000000 +/- 3e-12]
+21 projector <= 17222 / 10^6 implies displacement < [0.24249000 +/- 3e-13] L [7.0760000 +/- 3e-12] a [2.6440000 +/- 3e-12]
+22 projector <= 15271 / 10^6 implies displacement < [0.22249000 +/- 3e-13] L [7.0360000 +/- 3e-12] a [2.7110000 +/- 3e-12]
+23 projector <= 17389 / 10^6 implies displacement < [0.23999000 +/- 3e-13] L [7.0550000 +/- 3e-12] a [2.7060000 +/- 3e-12]
+24 projector <= 17157 / 10^6 implies displacement < [0.23999000 +/- 3e-13] L [7.0760000 +/- 3e-12] a [2.6800000 +/- 3e-12]
+25 projector <= 18494 / 10^6 implies displacement < [0.24999000 +/- 3e-13] L [7.0860000 +/- 3e-12] a [2.6910000 +/- 3e-12]
+26 projector <= 14923 / 10^6 implies displacement < [0.21999000 +/- 3e-13] L [7.0420000 +/- 3e-12] a [2.7060000 +/- 3e-12]
+27 projector <= 17477 / 10^6 implies displacement < [0.23999000 +/- 3e-13] L [7.0530000 +/- 3e-12] a [2.7180000 +/- 3e-12]
+28 projector <= 18059 / 10^6 implies displacement < [0.24499000 +/- 3e-13] L [7.0650000 +/- 3e-12] a [2.7130000 +/- 3e-12]
+29 projector <= 16240 / 10^6 implies displacement < [0.22999000 +/- 3e-13] L [7.0160000 +/- 3e-12] a [2.7100000 +/- 3e-12]
+30 projector <= 13402 / 10^6 implies displacement < [0.20749000 +/- 3e-13] L [7.0300000 +/- 3e-12] a [2.6950000 +/- 3e-12]
+31 projector <= 20068 / 10^6 implies displacement < [0.26249000 +/- 3e-13] L [7.0290000 +/- 3e-12] a [2.6610000 +/- 3e-12]
+32 projector <= 17523 / 10^6 implies displacement < [0.24499000 +/- 3e-13] L [7.0760000 +/- 3e-12] a [2.6420000 +/- 3e-12]
+33 projector <= 15831 / 10^6 implies displacement < [0.22999000 +/- 3e-13] L [7.0490000 +/- 3e-12] a [2.6580000 +/- 3e-12]
+34 projector <= 17689 / 10^6 implies displacement < [0.24249000 +/- 3e-13] L [7.0300000 +/- 3e-12] a [2.6940000 +/- 3e-12]
+35 projector <= 16808 / 10^6 implies displacement < [0.23749000 +/- 3e-13] L [7.0310000 +/- 3e-12] a [2.6590000 +/- 3e-12]
+PASS: 37 rational projector tests
+centered mandatory contacts 52 undecided [(0, 2), (1, 5), (6, 7), (6, 20), (7, 16), (8, 17), (10, 17), (11, 17), (16, 20), (17, 19)]
+centered bound 167.641449621358639739 coefficient 1/1000
+PASS: Gram distance to Z < .416
+Distance bound to nearest candidate [0.445877407479 +/- 2.18e-13]
+candidate bound 167.641555255404062730 coefficient 7/10000
+PASS: Gram distance to P < .311
+Distance bound to nearest candidate [0.311000000000 +/- 3e-17]
+shape5 mandatory contacts 36 undecided [(0, 1), (0, 2), (0, 5), (1, 2), (1, 5), (2, 5), (6, 7), (6, 8), (6, 10), (6, 15), (6, 20), (7, 10), (7, 11), (7, 12), (7, 16), (8, 20), (11, 16), (13, 16), (14, 20), (16, 19), (16, 20), (19, 20)]
+shape5 bound 167.641273378656725930 coefficient 19/10000
+PASS: Gram distance to Z < .429
+Distance bound to nearest candidate [0.458223157970 +/- 4.8e-16]
+shape6 mandatory contacts 24 undecided [(0, 1), (0, 2), (0, 4), (0, 5), (0, 18), (1, 2), (1, 5), (1, 9), (1, 18), (2, 3), (2, 5), (2, 9), (3, 5), (3, 11), (4, 5), (4, 10), (6, 7), (6, 8), (6, 10), (6, 17), (6, 20), (7, 10), (7, 11), (7, 16), (7, 17), (8, 18), (8, 20), (9, 19), (11, 16), (16, 17), (16, 19), (16, 20), (17, 20), (19, 20)]
+shape6 bound 167.641371644982193543 coefficient 19/10000
+PASS: Gram distance to Z < .366
+Distance bound to nearest candidate [0.398781472112 +/- 2.34e-13]
+PASS: local checks. Global optimality remains open.
