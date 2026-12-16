@@ -1,6 +1,6 @@
 # Replaying the N21 extension on Worldstream
 
-Start with [the assessment and mathematical route](../N21-DAY.md). This folder extends the earlier checksum-pinned [baseline](../README.md). A successful replay confirms the specified reductions. Global optimality remains open.
+Start with [the assessment and mathematical route](../N21-DAY.md). This folder extends the earlier checksum-pinned [baseline](../BASELINE.md). A successful replay confirms the specified reductions. Global optimality remains open.
 
 The extraction on Worldstream is under `/home/lukas/thomson-n21-20261215/Thomson21-day`. Use a scratch copy for the calculations below. They build on the server, generate tables and write output files. Python assertions must be enabled. The numerical fitting kernels use the AVX-512 capabilities of this server. A solver is free to propose different coefficients, but every exclusion must pass the checked inequality. The scalar replays of stored factors avoid dependence on an optimizer.
 
