@@ -1,0 +1,3 @@
+Upper bounds on trial shift, correction, retained shift, residual [0.05305820271 +/- 1.05e-12] [0.1140136761 +/- 1.89e-11] [0.03686820725 +/- 2.67e-12] [0.1103110809 +/- 3.45e-11]
+Aligned distance [0.17109142995 +/- 1.67e-12]
+PASS 62 separate perturbations and simultaneous width .00076, distance below .172

@@ -1,0 +1,39 @@
+Checking turn.py
+Exchange table
+PASS center 12 six sectors, terminal rectangles [344, 372, 408]
+PASS center 13 six sectors, terminal rectangles [344, 372, 408]
+PASS center 14 six sectors, terminal rectangles [344, 372, 408]
+PASS center 15 six sectors, terminal rectangles [344, 372, 408]
+Trial table
+PASS center 12 six sectors, terminal rectangles [338, 317, 308]
+PASS center 13 six sectors, terminal rectangles [314, 304, 295]
+PASS center 14 six sectors, terminal rectangles [338, 317, 308]
+PASS center 15 six sectors, terminal rectangles [314, 304, 295]
+Checking score.py
+PASS. Z signed total above 28750 millionths on the exterior and 44620 millionths in the near bands.
+PASS. P signed total above 17200 millionths on the exterior and 37000 millionths in the near bands.
+PASS. Each signed sum has 44 terms including four shared rims counted twice.
+Checking ends.py
+PASS (8, 14) spokes 8 ratios (773, 1120) intervals 192 margin > [8.144411e-6 +/- 2.13e-13]
+PASS (3, 12) spokes 8 ratios (595, 1178) intervals 312 margin > [1.344934e-5 +/- 2.19e-12]
+PASS (0, 15) spokes 4 ratios (885, 990) intervals 60 margin > [4.938043e-5 +/- 8.07e-13]
+PASS (6, 15) spokes 4 ratios (658, 1120) intervals 104 margin > [0.0001156973 +/- 1.01e-11]
+Checking certify.py
+PASS. Invariant envelope, all 210 intervals, floors [611000, 643000, 550000, 580000]
+band8 strict lower 167.639418553235138493 coefficient 3/400
+PASS. Gram distance < .543 and hence entry.
+PASS. One center exceeds .07110, with two distinct signed changes above .00441 and .00566.
+PASS. Z near-band signed total above 91000 millionths.
+PASS. P near-band signed total above 61800 millionths.
+Checking thin.py
+PASS. Invariant envelope, all 210 intervals, floors [611000, 643000, 559000, 440000]
+thin8 strict lower 167.639200057962327281 coefficient 3/400
+PASS. Gram distance < .570 and hence entry.
+PASS. In each near band D1 has a product below .559. If all D1 are at least .550 then D2 has a product below .580.
+PASS. H(Z) > .0974 in both near bands. If all D1 are at least .550 then H(Z) > .156 and H(P) > .119.
+Checking screen.py
+PASS. Two reference controls, wide envelope and branches, 24 one-edge controls.
+
+real	0m32.829s
+user	0m32.609s
+sys	0m0.156s

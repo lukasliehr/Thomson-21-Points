@@ -1,0 +1,37 @@
+Wed Dec 16 15:21:50 UTC 2026
+short8 strict lower 167.640167347942787504 coefficient 1/125
+PASS 210 pairs on 63 domains. Additional floors {5: 658000, 7: 629000} on 16 spokes imply Gram distance below .427
+
+real	0m7.223s
+user	0m7.197s
+sys	0m0.025s
+PASS 17 oriented triangles, 35 products and all 8 permutations of the 63-row cover
+PASS global contraction below .80, below .63 with the stronger outer floors
+local/reference.txt five times residual [2.2442e-111 +/- 1.68e-116]
+PASS 35 torque residuals on the trial and interval reconstruction from zero
+bridge/saddle.txt five times residual [1.1676e-14 +/- 1.93e-19]
+35-product half-width 1e-6 aligned distance upper [0.09851893 +/- 2.83e-9]
+push/stationary/second.txt five times residual [7.3379e-14 +/- 2.62e-19]
+PASS force reconstruction controls
+
+real	0m0.065s
+user	0m0.057s
+sys	0m0.008s
+PASS 70 signed perturbations of the two recovered spoke products
+.00046 13 19 linear [0.006237903 +/- 4.79e-10] remainder [0.0003704769 +/- 3.59e-11] lower [0.6291812777 +/- 1.13e-12]
+.00046 9 13 linear [0.004609559 +/- 1.22e-10] remainder [0.0003351769 +/- 2.08e-11] lower [0.6687398477 +/- 4.03e-11]
+PASS 35 product widths .00046 imply all 16 floors .629 .658
+.00107 13 19 linear [0.01450990 +/- 3.70e-9] remainder [0.002040961 +/- 2.34e-10] lower [0.6192387922 +/- 3.18e-11]
+.00107 9 13 linear [0.01072223 +/- 4.79e-9] remainder [0.001847609 +/- 3.67e-10] lower [0.6611147401 +/- 2.40e-11]
+PASS 35 product widths .00107 imply all 16 floors .619 .648
+
+real	0m0.059s
+user	0m0.054s
+sys	0m0.005s
+PASS pivot 8 14 cap .629 slope .075 angular deficit [0.0002268352 +/- 1.50e-11] derivative above [0.002581478 +/- 1.55e-10] intervals 13
+PASS pivot 3 12 cap .658 slope .057 angular deficit [0.0005855109 +/- 2.07e-11] derivative above [0.02233571 +/- 1.70e-9] intervals 9
+
+real	0m0.034s
+user	0m0.029s
+sys	0m0.004s
+Wed Dec 16 15:21:57 UTC 2026

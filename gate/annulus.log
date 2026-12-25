@@ -1,0 +1,21 @@
+Verified spanning and transverse curvature
+Reduced polynomial lower bound [3.4137146030865271064771898169418216e-6 +/- 4.52e-41]
+Checked the reduced polynomial and corrections.
+59.8 Checked quadratic tails.
+101.0 Checked cubic tails.
+101.4 Maximum scalar loss [0.028377290733447965551589106845062074 +/- 4.75e-37]
+102.4 Verified quartic inertia.
+105.1 Eliminating transverse products.
+166.9 Collecting the matrix polynomial.
+169.9 Second derivative bound [52.443156934303016086226897055110756 +/- 5.87e-34] interpolation error [0.010403411256842360816105260703307596 +/- 3.64e-37] nodal threshold [0.66403070199029032636769436754836967 +/- 7.69e-36]
+170.0 Checking 7443 grid matrices.
+184.5 Through node 1024
+198.8 Through node 2048
+212.1 Through node 3072
+225.6 Through node 4096
+240.9 Through node 5120
+256.6 Through node 6144
+270.7 Through node 7168
+274.3 Verified matrix lower bound throughout the ball.
+274.3 PASS. E exceeds U on aligned annulus .162 to [0.24499000000000000000000000000000000 +/- 3.20e-37]
+274.3 PASS. Off-diagonal Gram norm up to [0.64620000000000000000000000000000000 +/- 7.61e-37] implies entry.

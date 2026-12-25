@@ -1,0 +1,70 @@
+3.12.16 python-flint 0.8.0
+
+Checking verify.py
+Verified spanning and transverse curvature
+Reduced polynomial lower bound [3.4232072398805616241483979857377853e-6 +/- 1.12e-41]
+Checked the reduced polynomial and corrections.
+Checked quadratic tails.
+Forming the joint Gram matrix.
+Checked cubic tails.
+Checked mixed matrix comparison.
+PASS. E exceeds 167.6416224 at aligned distance .162 through [0.20999000000000000000000000000000000 +/- 1.99e-37]
+Off-diagonal Gram norm up to [0.55420000000000000000000000000000000 +/- 7.67e-37] implies entry to this annulus or the earlier comparison.
+
+real	2m21.967s
+user	2m19.366s
+sys	0m2.491s
+
+Checking cascade.py
+Checked radius 380/1000, factor 2400/1000
+Checked radius 300/1000, factor 1600/1000
+Checked radius 245/1000, factor 1350/1000
+Checked radius 224/1000, factor 1215/1000
+PASS. Under E <= 167.6416224 the rounded Z score <= 36290/1000000 implies aligned distance < .20999.
+
+real	0m52.500s
+user	0m50.218s
+sys	0m2.239s
+
+Checking edges.py
+chart P 49 half-width in millionths 53
+chart P 44 half-width in millionths 35
+layout P 52 half-width in millionths 111
+layout tau 52 half-width in millionths 84
+layout P 44 half-width in millionths 76
+layout tau 44 half-width in millionths 18
+2 P 57 half-width in millionths 222
+2 tau 57 half-width in millionths 220
+3 P 57 half-width in millionths 237
+3 tau 57 half-width in millionths 236
+4 P 57 half-width in millionths 214
+4 tau 57 half-width in millionths 210
+5 P 57 half-width in millionths 222
+5 tau 57 half-width in millionths 221
+7 P 57 half-width in millionths 231
+7 tau 57 half-width in millionths 227
+8 P 57 half-width in millionths 240
+8 tau 57 half-width in millionths 239
+12 P 57 half-width in millionths 220
+12 tau 57 half-width in millionths 214
+20 P 57 half-width in millionths 211
+20 tau 57 half-width in millionths 203
+21 P 57 half-width in millionths 228
+21 tau 57 half-width in millionths 224
+PASS. Each signed edge score <= limit at E <= 167.6416224 gives D_Z < .03629.
+
+real	0m0.143s
+user	0m0.129s
+sys	0m0.014s
+
+Checking angles.py
+57 input products, half-width in millionths 10000
+Area excess 0.0028889520887661673 largest width 10000
+52 input products, half-width in millionths 3800
+Reconstructed bounds [36434, 34533, 37553, 34533, 37057]
+Area excess 0.0019698229523977084 largest width 37553
+PASS. Under the energy ceiling and product cap, each box implies D_Z < .03629.
+
+real	0m0.153s
+user	0m0.133s
+sys	0m0.020s

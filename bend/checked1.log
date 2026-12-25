@@ -1,0 +1,5 @@
+Checking 3.4.xz bac3763800d1f9d3555f0eb9a81dd5c32849b3828d12fe3e2913bf4cb5f65e27
+PASS (3, 4) 1234 [('adaptive', 311), ('force', 97), ('grid', 826)] positive excess in trillionths 85812
+PASS (7, 2) 794 [('adaptive', 156), ('force', 93), ('grid', 545)] positive excess in trillionths 2325655
+PASS 2028 comparisons in 105.29s
+PASS complete single-crossing assignments [(3, 4), (7, 2)]

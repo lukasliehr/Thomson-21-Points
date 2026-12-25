@@ -1,0 +1,3 @@
+PASS crossing offset and rim moment constants
+PASS sum bounds on crossing diagonals [(940, 22)]
+PASS 1022 positive comparisons, minimum contradiction in trillionths 9964387 time 31.43

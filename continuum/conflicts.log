@@ -1,0 +1,4 @@
+PASS case 3 comparisons 392 fine 7 forbidden subsets 779 min_numerator 8280995395 cpu 77.46
+PASS case 7 comparisons 42 fine 1 forbidden subsets 79 min_numerator 22989603431 cpu 4.852
+PASS case 8 comparisons 130 fine 3 forbidden subsets 466 min_numerator 102254542361 cpu 15.005
+PASS forbidden changes together, wall 12.107 seconds

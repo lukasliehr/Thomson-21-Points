@@ -1,0 +1,7 @@
+Substitutions 1652
+Checking update.xz 3db7fcfe8a5888e20f10ecb9d8b514f43f3d5859dddd1923af2507a981d30935
+Checking delta.xz 9ad3993538ba374ac37414b8b6ddd1e5bd56c63b109fd3cab2772ed7694e5683
+Checking signed.xz 594e6b0c48fad1072c80a91fd02e8b5e2742a85cf9a8642aaa43f4730939bbd2
+PASS signed cover 56 rows, 3666 old domains, 7100 final comparisons [('adaptive', 725), ('angular', 193), ('grid', 6182)]
+Worst rows in ten-billionths [[3, 158, 1676316327601], [8, 8, 1676316330737], [7, 16, 1676316331777], [8, 7, 1676316332055], [8, 10, 1676316334731], [3, 79, 1676316334837]]
+CPU 1097.67 wall 96.66

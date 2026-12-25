@@ -1,0 +1,10 @@
+Wed Dec 16 14:52:29 UTC 2026
+Using the 63-row reduction and prior local theorems as inputs.
+short8 strict lower 167.640167347942787504 coefficient 1/125
+PASS 210 pairs on 63 domains. Additional floors {5: 658000, 7: 629000} on 16 spokes imply Gram distance below .427
+
+real	0m9.101s
+user	0m9.054s
+sys	0m0.047s
+Wed Dec 16 14:52:38 UTC 2026
+PASS two representative spoke tests at .629 and .658. Exterior still open.

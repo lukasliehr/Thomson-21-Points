@@ -1,0 +1,8 @@
+PASS [0, 3] lower excess in trillionths -3828048546
+PASS [1, 2] lower excess in trillionths -4995421961
+PASS [4, 4] lower excess in trillionths -5677124427
+PASS [5, 9] lower excess in trillionths -2637880424
+PASS [6, 8] lower excess in trillionths -2984716367
+PASS [7, 10] lower excess in trillionths -4032801474
+PASS conditional lower endpoint in trillionths 167635945275573
+Signed comparisons do not exclude these domains.

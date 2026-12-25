@@ -1,0 +1,15 @@
+Wed Dec 16 23:51:24 UTC 2026
+Checking energy.xz 8bee19b32eb3ec05fc1a08d7e69e65ffc7ab8f89ed2e5c45f841a71b34189a26
+Substitutions 2258 rescaled or deepened 154
+Checking update.xz 3db7fcfe8a5888e20f10ecb9d8b514f43f3d5859dddd1923af2507a981d30935
+Checking delta.xz 9ad3993538ba374ac37414b8b6ddd1e5bd56c63b109fd3cab2772ed7694e5683
+Checking signed.xz 594e6b0c48fad1072c80a91fd02e8b5e2742a85cf9a8642aaa43f4730939bbd2
+Coverage 6842 9062
+PASS 50 assignments, 9062 signed comparisons [('adaptive', 1263), ('angular', 57), ('grid', 7742)]
+Weakest [[8, 19, 1676326234701, '10100--11'], [3, 11, 1676326236705, '11011111--1'], [8, 2, 1676326237181, '1011111111-1110-'], [7, 9, 1676326238930, '11001110--'], [7, 37, 1676326239457, '01100--'], [8, 56, 1676326239982, '01111--0']]
+CPU 1260.63 wall 129.16
+
+real	2m9.861s
+user	21m32.173s
+sys	0m3.962s
+Wed Dec 16 23:53:34 UTC 2026

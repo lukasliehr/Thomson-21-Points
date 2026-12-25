@@ -1,0 +1,7 @@
+PASS side 4649000 price 2081000 boxes 6508
+PASS side 4695000 price 2023500 boxes 10837
+PASS side 5636000 price 1040500 boxes 3544
+PASS side 7915000 price 57500 boxes 1307
+PASS strict diagonal caps 6590540 5457430 price 2081000
+PASS strict diagonal caps 6557510 5441900 price 2023500
+PASS half-price comparison, boxes 9606

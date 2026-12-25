@@ -1,0 +1,9 @@
+Checking diagonal.xz c791e9526711f4248dfedd907c99d389c88efafdeea835425f7a3b17f989a361
+PASS diagonal 21 trees, 124 leaves [('adaptive', 1), ('fine', 48), ('grid', 75)]
+Minimum positive excess in trillionths 29527037
+CPU 25.83 wall 2.74
+Checking angles.xz babdca2b865c2593a97e95312934d33e7db70d5dcd177c49b7b5e937475d9187
+PASS angles 34 trees, 47 leaves [('fine', 12), ('grid', 35)]
+Minimum positive excess in trillionths 21602662
+CPU 8.19 wall 1.10
+PASS 63 rows, five quadrilaterals, 32 consistent choices of diagonals

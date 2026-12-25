@@ -1,0 +1,9 @@
+Case 3 representatives 214 leaves 285 strict lower 167.6201313368 weakest index 0
+Case 7 representatives 83 leaves 95 strict lower 167.6201394928 weakest index 24
+Case 8 representatives 93 leaves 157 strict lower 167.6201359191 weakest index 1
+PASS 537 signed comparisons. Minimum strictly above 167.6201313368
+CPU 149.47 wall 34.42 seconds
+
+real	0m36.056s
+user	2m31.891s
+sys	0m1.139s

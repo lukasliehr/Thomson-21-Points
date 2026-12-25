@@ -1,0 +1,18 @@
+Wed Dec 16 23:34:40 UTC 2026
+PASS four-side, individual and ordering bounds
+Verify swapped.xz 3 trees
+PASS swapped.xz {'placements': 3, 'L': 33} 33 strict comparisons, minimum excess in trillionths 68187657 seconds 2.58
+Verify base.xz 364 trees
+PASS base.xz {'placements': 400, 'L': 5602, 'Q': 884} 6486 strict comparisons, minimum excess in trillionths 1526613 seconds 191.22
+PASS 401 main-label placements, 400 excluded directly, remaining before the switch [{'case': 3, 'index': 0, 'edge': (10, 12), 'replacement': (4, 7), 'alternative': 0}]
+PASS 52 genuine hull contacts in all 56 assignments allowing the switch on 3/0
+Verify rail.xz 122 trees {'middle': 10, 'single': 80, 'all but one': 38, 'opposite': 4}
+PASS rail.xz 1573 strict comparisons, minimum excess in trillionths 203357
+Terminal counts {('middle', 'L'): 662, ('middle', 'Q'): 106, ('single', 'L'): 373, ('single', 'Q'): 16, ('all but one', 'L'): 154, ('all but one', 'Q'): 5, ('opposite', 'L'): 218, ('opposite', 'Q'): 39}
+PASS two adjacent genuine ring contacts on all 56 assignments
+Graph 8 degrees {4: 1, 5: 10, 6: 10} words ['000', '100', '111']
+Graph 3 degrees {5: 12, 6: 9} words ['001', '010', '101', '110']
+Graph 7 degrees {4: 1, 5: 10, 6: 10} words ['011']
+PASS 54 common genuine hull contacts, at most three triangulated hull types
+Seconds 39.6
+Wed Dec 16 23:38:41 UTC 2026

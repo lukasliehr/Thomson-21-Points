@@ -1,0 +1,29 @@
+Checking spokes.py
+PASS. All 210 product domains, 24 spokes and four orbits, floors [559000, 611000, 624000, 643000]
+reach8 strict lower 167.638677795081350985 coefficient 1/100
+PASS. Gram distance to Z below .543 and thus entry.
+
+real	0m19.754s
+user	0m19.614s
+sys	0m0.056s
+Checking events.py
+PASS. Branch 0 edge (0, 15) range [440000, 559000] nonempty projected rows 504
+PASS. Branch 1 edge (8, 14) range [440000, 611000] nonempty projected rows 504
+PASS. Branch 2 edge (6, 15) range [440000, 624000] nonempty projected rows 504
+PASS. Branch 3 edge (3, 12) range [440000, 643000] nonempty projected rows 504
+
+real	0m1.286s
+user	0m1.265s
+sys	0m0.021s
+Checking bounds.py
+PASS. Exported entry limits and 24 spoke floors agree with the checks.
+
+real	0m0.162s
+user	0m0.139s
+sys	0m0.022s
+Checking screen.py
+PASS. Integer interval tests, three controls, two negative controls and each floor boundary.
+
+real	0m0.163s
+user	0m0.146s
+sys	0m0.017s

@@ -14,3 +14,20 @@ __pycache__/
 /.work.*/
 /scratch/
 /runs/
+
+# Local tables, proposed coefficients and experimental branches
+/continuum/build/
+/dual21/campaign/
+/extend21/proposed/
+
+# Local transfer package
+/delivery/
+/coupled/build/
+/core/build/
+/prune/*.cpp
+/stability/proposed/
+
+/gate/proposed/
+/flux/build/
+/frame/build/
+/radii/proposed/

@@ -1,0 +1,79 @@
+Wed Dec 16 14:43:25 UTC 2026
+Checking annulus.py
+Verified spanning and transverse curvature
+Reduced polynomial lower bound [3.4137146030865271064771898169418216e-6 +/- 4.52e-41]
+Checked the reduced polynomial and corrections.
+55.5 Checked quadratic tails.
+90.9 Checked cubic tails.
+91.3 Maximum scalar loss [0.028377290733447965551589106845062074 +/- 4.75e-37]
+92.2 Verified quartic inertia.
+94.8 Eliminating transverse products.
+151.3 Collecting the matrix polynomial.
+153.6 Second derivative bound [52.443156934303016086226897055110756 +/- 5.87e-34] interpolation error [0.010403411256842360816105260703307596 +/- 3.64e-37] nodal threshold [0.66403070199029032636769436754836967 +/- 7.69e-36]
+153.7 Checking 7443 grid matrices.
+163.6 Through node 1024
+174.0 Through node 2048
+184.2 Through node 3072
+194.2 Through node 4096
+204.5 Through node 5120
+214.2 Through node 6144
+220.8 Through node 7168
+222.5 Verified matrix lower bound throughout the ball.
+222.5 PASS. E exceeds U on aligned annulus .162 to [0.24499000000000000000000000000000000 +/- 3.20e-37]
+222.5 PASS. Off-diagonal Gram norm up to [0.64620000000000000000000000000000000 +/- 7.61e-37] implies entry.
+
+real	3m42.761s
+user	3m40.503s
+sys	0m2.232s
+Checking affine.py
+Checked radius 440/1000, factor 2600/1000
+Checked radius 351/1000, factor 1800/1000
+Checked radius 292/1000, factor 1500/1000
+Checked radius 267/1000, factor 1290/1000
+Checked radius 247/1000, factor 1220/1000
+PASS. Under E <= 167.6416224 the rounded Z score <= 47200/1000000 implies aligned distance < .23999.
+
+real	0m53.351s
+user	0m51.166s
+sys	0m2.176s
+Checking aggregate.py
+PASS. Aggregate .0144 yields squared Gram distance < .574.
+PASS. E <= U contracts d < .29 to d < .2589. The earlier rigidity bound gives d < .23999.
+
+real	0m23.361s
+user	0m22.546s
+sys	0m0.808s
+Checking spokes.py
+PASS. All 210 product domains, 24 spokes and four orbits, floors [559000, 611000, 624000, 643000]
+reach8 strict lower 167.638677795081350985 coefficient 1/100
+PASS. Gram distance to Z below .543 and thus entry.
+
+real	0m11.416s
+user	0m11.378s
+sys	0m0.038s
+Checking events.py
+PASS. Branch 0 edge (0, 15) range [440000, 559000] nonempty projected rows 504
+PASS. Branch 1 edge (8, 14) range [440000, 611000] nonempty projected rows 504
+PASS. Branch 2 edge (6, 15) range [440000, 624000] nonempty projected rows 504
+PASS. Branch 3 edge (3, 12) range [440000, 643000] nonempty projected rows 504
+
+real	0m0.614s
+user	0m0.600s
+sys	0m0.014s
+Checking bounds.py
+PASS. Exported entry limits and 24 spoke floors agree with the checks.
+
+real	0m0.064s
+user	0m0.056s
+sys	0m0.008s
+Checking screen.py
+PASS. Integer interval tests, three controls, two negative controls and each floor boundary.
+
+real	0m0.116s
+user	0m0.101s
+sys	0m0.015s
+
+real	5m11.692s
+user	5m6.348s
+sys	0m5.297s
+Wed Dec 16 14:48:37 UTC 2026

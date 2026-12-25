@@ -1,0 +1,102 @@
+Wed Dec 16 23:46:04 UTC 2026
+Using the verified strict and whole results and earlier kernels.
+
+real	0m2.664s
+user	0m2.562s
+sys	0m0.088s
+
+real	0m2.888s
+user	0m2.778s
+sys	0m0.110s
+PASS 2940 force comparison values and curvatures by independent Arb series
+PASS five input corruption controls
+
+real	0m0.751s
+user	0m0.686s
+sys	0m0.064s
+Checking cross58.xz 4fe7913b8738e9cefe7a64e68ac117edac28be688e6d1f59a5c10ac3aec56338
+Checking maps.xz 7db2d530c485c6851528b0795e27979d8637dccae399d60aaaa858152c2cdbac
+PASS (8, 71) 183 [('adaptive', 19), ('force', 52), ('grid', 3), ('lift11', 109)] positive excess in trillionths 710701
+PASS (8, 72) 192 [('adaptive', 1), ('force', 57), ('grid', 17), ('lift11', 117)] positive excess in trillionths 129587
+PASS 375 comparisons in 17.32s
+PASS all 40 remaining boxes in 8/71 and 8/72
+
+real	0m21.166s
+user	2m49.418s
+sys	0m1.350s
+Checking crown3.xz f5af44b852a71423c2a20d453dd55b67c8969cb69947b05c7c54ebf4b624513c
+PASS (3, 77) 58 [('adaptive', 4), ('force', 54)] positive excess in trillionths 714038
+PASS 58 comparisons in 4.58s
+PASS 6 complete 59-contact domains [(3, 77)]
+Checking crown8.xz 579ec6df6bd6db1d16738a1e7cebc706c87a7534a78f9cfe82f32092e48f6353
+PASS (8, 23) 101 [('force', 101)] positive excess in trillionths 1466377
+PASS 101 comparisons in 6.42s
+PASS 54 complete 59-contact domains [(8, 23)]
+
+real	0m14.558s
+user	1m27.336s
+sys	0m2.341s
+Checking single.xz bac3763800d1f9d3555f0eb9a81dd5c32849b3828d12fe3e2913bf4cb5f65e27
+PASS (3, 4) 1234 [('adaptive', 311), ('force', 97), ('grid', 826)] positive excess in trillionths 85812
+PASS (7, 2) 794 [('adaptive', 156), ('force', 93), ('grid', 545)] positive excess in trillionths 2325655
+PASS 2028 comparisons in 39.41s
+PASS complete single-crossing assignments [(3, 4), (7, 2)]
+
+real	0m45.162s
+user	5m54.520s
+sys	0m2.038s
+PASS crossing offset and rim moment constants
+PASS sum bounds on crossing diagonals [(940, 22)]
+PASS 1022 positive comparisons, minimum contradiction in trillionths 9964387 time 29.12
+
+real	0m29.619s
+user	4m22.621s
+sys	0m1.687s
+PASS additional genuine contacts on the 58-contact graph [[3, 10, 1, 5], [8, 2, 1, 5]]
+PASS 272 comparisons [('L', 230), ('Q', 42)] minimum excess in trillionths 674244 time 4.82
+
+real	0m6.157s
+user	0m35.930s
+sys	0m1.043s
+Case 3 excluded representatives 192 labelled left 42 representatives left 22
+Case 7 excluded representatives 74 labelled left 14 representatives left 9
+Case 8 excluded representatives 74 labelled left 58 representatives left 19
+Labelled left 114 representatives left 50
+Maximum W 3
+Maximum M 1
+Maximum n4(R) 2
+Maximum n4(G) 2
+Maximum W+M 3
+Maximum W+2M 4
+Remaining R codes 13 remaining (R,G) codes 19
+Three quadrilaterals with a mark use map codes [146]
+Two marks use map codes []
+W+2M=5 uses map codes []
+PASS degree in R plus number of incident quadrilaterals at most six, 50 representatives, 114 labelled assignments
+Vertex counts by degree and quadrilateral incidence [((4, 0), 6), ((4, 1), 48), ((4, 2), 114), ((5, 0), 842), ((5, 1), 656), ((6, 0), 728)]
+PASS maximum 58 contacts, one possible graph, two assignments [[3, 10], [8, 2]]
+PASS contact and crossing counts [((54, 0), 6), ((55, 0), 11), ((56, 0), 8), ((56, 1), 8), ((57, 0), 3), ((57, 1), 12), ((58, 1), 2)]
+PASS branch 0 outer assignments 50 placements 348 contact patterns 107
+PASS branch 0 middle assignments 50 placements 348 contact patterns 107
+PASS branch 0 extended assignments 15 placements 96 contact patterns 51
+PASS branch 0 near assignments 15 placements 96 contact patterns 51
+PASS branch 1 outer assignments 50 placements 348 contact patterns 107
+PASS branch 1 middle assignments 50 placements 348 contact patterns 107
+PASS branch 1 extended assignments 15 placements 96 contact patterns 51
+PASS branch 1 near assignments 15 placements 96 contact patterns 51
+
+real	0m2.336s
+user	0m2.286s
+sys	0m0.049s
+PASS all 2080 nonempty placements, symmetry coverage, 54-edge charts and strict product caps
+
+real	0m5.141s
+user	0m5.105s
+sys	0m0.036s
+PASS exclusions, crossing bounds and hull placements.
+Wed Dec 16 23:48:15 UTC 2026
+Global optimality remains open.
+
+real	2m10.748s
+user	15m23.432s
+sys	0m8.891s

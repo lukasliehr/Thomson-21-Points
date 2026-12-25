@@ -1,0 +1,3 @@
+PASS .44 split at both resolutions, on a diagonal and an omitted pair
+PASS malformed splits, false emptiness, cap, length, energy scale and multiplier sign controls
+PASS rejection of truncated, overlong and mislabelled streams

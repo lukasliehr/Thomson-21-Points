@@ -1,0 +1,38 @@
+PASS 0 closed comparisons 68 min_numerator 2153337161475 cpu 9.335
+PASS 1 closed comparisons 1 min_numerator 3278002157672 cpu 0.29
+PASS 2 open comparisons 44 min_numerator 1355982183536 cpu 13.368
+PASS 3 open comparisons 23 min_numerator 1519733009104 cpu 11.603
+PASS 4 open comparisons 81 min_numerator 47405535024 cpu 20.636
+PASS 5 open comparisons 102 min_numerator 1650009977502 cpu 28.913
+PASS 6 closed comparisons 1 min_numerator 21055265538754 cpu 0.268
+PASS 7 open comparisons 31 min_numerator 1626256954664 cpu 12.414
+PASS 8 open comparisons 14 min_numerator 1915559335181 cpu 6.357
+PASS 9 closed comparisons 34 min_numerator 200988288962 cpu 10.654
+PASS 10 closed comparisons 126 min_numerator 205290028196 cpu 28.27
+PASS 11 closed comparisons 96 min_numerator 526058080381 cpu 17.797
+PASS 12 open comparisons 81 min_numerator 512671440369 cpu 25.052
+PASS 13 closed comparisons 112 min_numerator 61983474718 cpu 19.785
+PASS 14 closed comparisons 24 min_numerator 10463804799483 cpu 7.668
+PASS 15 closed comparisons 6 min_numerator 80776273903 cpu 1.756
+PASS 16 closed comparisons 112 min_numerator 177006410149 cpu 24.186
+PASS 17 closed comparisons 16 min_numerator 7477046264526 cpu 5.089
+PASS 18 closed comparisons 86 min_numerator 199637324264 cpu 16.231
+PASS 19 closed comparisons 1 min_numerator 2291183483995 cpu 0.32
+PASS 20 open comparisons 18 min_numerator 1934266823835 cpu 6.538
+PASS 21 open comparisons 56 min_numerator 726116408935 cpu 22.046
+PASS 22 closed comparisons 1 min_numerator 47995471844719 cpu 0.424
+PASS 23 closed comparisons 56 min_numerator 4381909371300 cpu 17.804
+PASS 24 closed comparisons 16 min_numerator 3668216127766 cpu 5.905
+PASS 1206 comparisons in 25 cases. Open [2, 3, 4, 5, 7, 8, 12, 20, 21]
+CPU 312.71 wall 104.93 seconds
+Case 2 word 11010 required 47 undecided 35
+Case 3 word 01000 required 35 undecided 70
+Case 4 word 10011 required 48 undecided 40
+Case 5 word 11000 required 46 undecided 41
+Case 7 word 00001 required 38 undecided 60
+Case 8 word 00000 required 32 undecided 66
+Case 12 word 01100 required 46 undecided 41
+Case 20 word 01101 required 39 undecided 63
+Case 21 word 01001 required 41 undecided 50
+PASS case 8, 39 products, 5 layers, 28 common faces, all 210 products enclosed and reconstructed within 1e-95
+PASS 25 to 9, 52 common edges, 5 quadrilateral choices

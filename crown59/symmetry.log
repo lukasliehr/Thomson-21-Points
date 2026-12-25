@@ -1,0 +1,46 @@
+PASS 3/77 exchange preserves T, G, R, both crossing pairs and the exact assignment input
+PASS all 11 retained paths preserve the given labels
+PASS 11 nonempty ordered intersections out of 121, six up to the exchange
+PASS [0, 3] 1111111100111011111 1111111100111111110
+PASS [1, 2] 1111111100111111011 1111111100111111101
+PASS [4, 4] 1111111100111111111 1111111100111111111
+PASS [5, 9] 1111111101111011111 1111111110111110111
+PASS [6, 8] 1111111101111101111 1111111110111101111
+PASS [7, 10] 1111111101111111111 1111111110111111111
+Common lower bound (0, 14) -391025 to -364506
+Common lower bound (1, 8) -381073 to -345304
+Common lower bound (1, 14) 501000 to 546000
+Common lower bound (1, 20) -414638 to -364936
+Common lower bound (2, 11) -388690 to -366886
+Common lower bound (2, 14) -393936 to -364506
+Common lower bound (2, 19) -379897 to -357937
+Common lower bound (3, 4) -345304 to -341065
+Common lower bound (3, 7) -305234 to -300848
+Common lower bound (3, 10) -389488 to -381728
+Common lower bound (3, 12) 559000 to 566000
+Common lower bound (3, 16) -341656 to 0
+Common lower bound (3, 19) -458160 to -418958
+Common lower bound (4, 18) -388302 to 0
+Common lower bound (6, 14) -348926 to -341065
+Common lower bound (7, 13) -458160 to -418958
+Common lower bound (8, 9) -451896 to -389488
+Common lower bound (8, 14) 501000 to 559000
+Common lower bound (8, 19) -359800 to -305234
+Common lower bound (9, 11) -458160 to -418958
+Common lower bound (9, 14) 546000 to 551000
+Common lower bound (9, 16) -341656 to 0
+Common lower bound (9, 18) -376952 to -353139
+Common lower bound (9, 20) -317201 to -314110
+Common lower bound (10, 11) -338637 to -317201
+Common lower bound (11, 12) 546000 to 581000
+Common lower bound (11, 13) 501000 to 538000
+Common lower bound (11, 19) -395099 to -351335
+Common lower bound (12, 13) -357338 to -330715
+Common lower bound (12, 16) -410302 to -371680
+Common lower bound (13, 14) -365101 to -323975
+Common lower bound (13, 19) 501000 to 538000
+Common lower bound (13, 20) -431716 to -410686
+Common lower bound (14, 18) 501000 to 546000
+Common lower bound (14, 19) 546000 to 577000
+Common lower bound (18, 19) -451896 to -369436
+Common lower bound (18, 20) -341672 to -335596

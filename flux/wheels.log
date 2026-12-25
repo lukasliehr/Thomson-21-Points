@@ -1,0 +1,17 @@
+PASS four-side sum > 2.84
+PASS [3, 44, 6, 0] placements 27 excess in trillionths 11608943285
+PASS [3, 74, 8, 0] placements 27 excess in trillionths 24357309
+PASS [3, 90, 6, 0] placements 27 excess in trillionths 11836300305
+PASS [3, 90, 8, 0] placements 27 excess in trillionths 6462858050
+PASS [7, 80, 6, 0] placements 12 excess in trillionths 13996510583
+PASS [7, 150, 8, 0] placements 24 excess in trillionths 9038907732
+PASS [8, 79, 8, 0] placements 12 excess in trillionths 16817621123
+PASS [8, 151, 6, 0] placements 6 excess in trillionths 11639110956
+PASS [8, 151, 8, 0] placements 36 excess in trillionths 794472963
+PASS [8, 204, 8, 5] placements 1 excess in trillionths 8733191351
+PASS [8, 204, 8, 20] placements 1 excess in trillionths 14069719024
+PASS [8, 204, 8, 28] placements 1 excess in trillionths 12552605966
+PASS [8, 204, 8, 49] placements 1 excess in trillionths 7000950755
+PASS [8, 204, 8, 57] placements 1 excess in trillionths 6897494967
+PASS [8, 204, 8, 72] placements 1 excess in trillionths 13569336781
+PASS 52 hull edges when B >= .603 and A >= .638 204 placements 15 comparisons

@@ -1,0 +1,18 @@
+PASS. direct10 all 210 intervals, floors [613000, 644000, 440000, 440000]
+direct10 strict lower 167.639539233876505782 price 13/2500
+PASS. Gram distance < .6462 and hence entry.
+PASS. Strict new pivot ceilings in the old cover [[8, 14, 613000], [3, 12, 644250]]
+Z signed bounds by case [[35786, 35786], [104093, 75795], [116531, 90099], [184883, 82506]]
+Z cumulative minimum [[35786, 35786], [104093, 75795], [116531, 82506], [184883, 82506]]
+P signed bounds by case [[26871, 26871], [74393, 49886], [88115, 64788], [155409, 82195]]
+P cumulative minimum [[26871, 26871], [74393, 49886], [88115, 64788], [155409, 82195]]
+PASS. One common center exceeds both displayed peak thresholds.
+PASS. narrow8 all 210 intervals, floors [609000, 641000, 559000, 440000]
+narrow8 strict lower 167.638629991383750714 price 1/125
+PASS. Gram distance < .612 and hence entry.
+PASS. D1 failure forced up through threshold 5/4, pivot intervals start at [[8, 14, 609000], [3, 12, 641750]]
+PASS. Both pivot cuts activate the extended test, with four low-product alternatives.
+
+real	0m42.365s
+user	0m42.214s
+sys	0m0.146s

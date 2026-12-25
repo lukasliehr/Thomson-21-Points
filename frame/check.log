@@ -1,0 +1,9 @@
+PASS scalar limits, |d| < .15147, p < .4498, q > .4268, sides > .523
+Coverage single 11 groups, 11 comparisons
+Coverage sums 32 groups, 193 comparisons
+Coverage narrow 8 groups, 10 comparisons
+Coverage double 57 groups, 186 comparisons
+Transported singles 1363 two-spoke groups before the single tests 289
+Spoke slots after the single tests [(3, 20), (3, 44), (3, 74), (3, 90), (3, 105), (3, 112), (7, 43), (7, 80), (7, 144), (7, 150), (8, 1), (8, 79), (8, 151), (8, 204)]
+PASS 400 strict comparisons, minimum excess in trillionths 6382335
+CPU 201.86 wall 107.62 seconds

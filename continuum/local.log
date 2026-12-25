@@ -1,0 +1,187 @@
+Energy floor x10^100 = 1676416223992704410073915893422896312524693343310424314980087730945531568645011905940392227771479956583
+Verified spanning and transverse curvature
+2 (2, 0, 0) 0.00863584742 (0, 2, 0) 0.0178824409 (0, 0, 2) 0.0514635521
+3 (3, 0, 0) 0.157170787 (1, 2, 0) -0.256028638 (1, 0, 2) 0.369226964
+4 (4, 0, 0) 0.650348641 (2, 2, 0) 0.54651052 (2, 0, 2) 0.525518902 (0, 4, 0) 0.0395111592 (0, 2, 2) -0.584165958 (0, 0, 4) 0.105797404
+5 (5, 0, 0) -0.744360422 (3, 2, 0) -0.902882138 (3, 0, 2) -0.0555782673 (1, 4, 0) -0.257578524 (1, 2, 2) -2.56684973 (1, 0, 4) 0.631474422
+6 norm 2.050032061270219
+7 norm 0.6448450361875904
+8 norm 0.5954090303255999
+9 norm 0.03973267829266593
+10 norm 0.08666080918264916
+Center and transverse linear terms verified
+Verified pair and row norms
+Verified cubic norms
+Verified quartic lower bound
+Verified higher-order contractions
+Verified radius 0.08 growth 0.0002 fold False
+Verified radius 0.102 growth 0.0008 fold True
+Verified labelled Gram radius .2114
+Verified labelled Gram radius .2695
+All checks passed
+Verified trial energy excess over P [6.2759258172132060132624560686107127580767408612127978400e-6 +/- 4.85e-62]
+Reference gradient < 1e-105. Central anchor energy excess [6.27592581721e-6 +/- 3.16e-18]
+Permutation and near-center coverage verified
+proposal.xz quadratic terms and quartic costs verified
+Verified cubic contraction with sigma = 6.2
+Endpoint margin [0.000337696000000 +/- 1e-20]
+Endpoint margin [2.37394816000e-5 +/- 1e-21]
+PASS: E <= E(P), Gram distance <= .422, three-direction sum <= .002 imply displacement < .079
+central.xz quadratic terms and quartic costs verified
+Verified cubic contraction with sigma = 6.2
+Endpoint margin [0.000822465998400 +/- 1e-20]
+Endpoint margin [1.17492240000e-5 +/- 3e-21]
+PASS: E <= E(P), Gram distance <= .422, three-direction sum <= .00113 imply displacement < .056
+PASS: two-anchor slab, displacement < .0795 to some relabelling of P
+PASS: wider slab, displacement < .1019 to some relabelling of P
+Center slab margin > 4e-7 when combined with the separate local theorem
+Group order 8 energy excess over P, floor x10^21 6275925817213150
+PASS: with the bridge inequality, distance to Z < 1e-10
+PASS: strict local growth on M=0 about the exact stationary point
+Local minimum: 57 contacts, 38 strict hull triangles, symmetry C2v, 69 pair orbits
+Candidate index in hinges/after.g6, zero-based 14 map from P (20, 18, 11, 10, 16, 17, 7, 2, 14, 12, 8, 3, 9, 4, 13, 15, 0, 1, 19, 5, 6)
+minimum smallest eigenvalue strictly between 0.0172 and 0.0174 with all others larger than 0.0174
+saddle smallest eigenvalue strictly between -0.009 and -0.008 with all others larger than -0.008
+PASS local. The global search remains open.
+
+real	0m19.156s
+user	0m18.226s
+sys	0m0.907s
+Verified spanning and transverse curvature
+Verified pair and row norms
+Checked the reduced polynomial on the soft ball.
+Checked transverse quadratic tails.
+Forming the joint Gram matrix.
+Checked transverse cubic tails.
+Checked joint quadratic, cubic and quartic comparison.
+Certified two-copy growth .0001 for displacement 0.17399 or Gram radius 0.4595
+
+real	0m36.654s
+user	0m35.682s
+sys	0m0.953s
+Verified spanning and transverse curvature
+Verified pair and row norms
+Checked the reduced polynomial on the soft ball.
+Checked transverse quadratic tails.
+Forming the joint Gram matrix.
+Checked transverse cubic tails.
+Checked joint quadratic, cubic and quartic comparison.
+Certified strict excess .00002 for displacement 0.14999 or Gram radius 0.3962
+
+real	0m33.349s
+user	0m32.427s
+sys	0m0.917s
+0 5648 79084 6
+1 6512 212223 4
+2 6575 242248 5
+3 6304 195414 4
+4 6436 219270 4
+5 6433 210263 5
+6 6295 183519 5
+7 6376 194773 4
+8 5714 88281 2
+10 5584 72520 2
+11 5527 69672 6
+12 6263 157465 6
+13 3960 9005 3
+15 6134 150077 2
+16 5729 88564 4
+17 5792 100348 4
+18 5534 68233 3
+19 6105 134518 4
+20 6355 189461 4
+21 6346 199544 4
+22 5859 105729 5
+23 6306 170057 4
+24 6301 176473 3
+25 6554 235626 5
+26 5798 97864 4
+27 6307 181992 4
+28 6438 202362 4
+29 6059 130549 0
+30 5465 63200 2
+31 6905 396319 2
+32 6448 207571 3
+33 6047 128443 5
+34 6389 199926 5
+35 6246 169273 5
+Verified labellings and the 0.43035 Gram radius at the exchange table.
+
+real	0m0.069s
+user	0m0.057s
+sys	0m0.011s
+3.12.16 python-flint 0.8.0
+
+Checking verify.py
+Verified spanning and transverse curvature
+Reduced polynomial lower bound [3.4232072398805616241483979857377853e-6 +/- 1.12e-41]
+Checked the reduced polynomial and corrections.
+Checked quadratic tails.
+Forming the joint Gram matrix.
+Checked cubic tails.
+Checked mixed matrix comparison.
+PASS. E exceeds 167.6416224 at aligned distance .162 through [0.20999000000000000000000000000000000 +/- 1.99e-37]
+Off-diagonal Gram norm up to [0.55420000000000000000000000000000000 +/- 7.67e-37] implies entry to this annulus or the earlier comparison.
+
+real	1m9.690s
+user	1m8.253s
+sys	0m1.431s
+
+Checking cascade.py
+Checked radius 380/1000, factor 2400/1000
+Checked radius 300/1000, factor 1600/1000
+Checked radius 245/1000, factor 1350/1000
+Checked radius 224/1000, factor 1215/1000
+PASS. Under E <= 167.6416224 the rounded Z score <= 36290/1000000 implies aligned distance < .20999.
+
+real	0m35.741s
+user	0m34.092s
+sys	0m1.643s
+
+Checking edges.py
+chart P 49 half-width in millionths 53
+chart P 44 half-width in millionths 35
+layout P 52 half-width in millionths 111
+layout tau 52 half-width in millionths 84
+layout P 44 half-width in millionths 76
+layout tau 44 half-width in millionths 18
+2 P 57 half-width in millionths 222
+2 tau 57 half-width in millionths 220
+3 P 57 half-width in millionths 237
+3 tau 57 half-width in millionths 236
+4 P 57 half-width in millionths 214
+4 tau 57 half-width in millionths 210
+5 P 57 half-width in millionths 222
+5 tau 57 half-width in millionths 221
+7 P 57 half-width in millionths 231
+7 tau 57 half-width in millionths 227
+8 P 57 half-width in millionths 240
+8 tau 57 half-width in millionths 239
+12 P 57 half-width in millionths 220
+12 tau 57 half-width in millionths 214
+20 P 57 half-width in millionths 211
+20 tau 57 half-width in millionths 203
+21 P 57 half-width in millionths 228
+21 tau 57 half-width in millionths 224
+PASS. Each signed edge score <= limit at E <= 167.6416224 gives D_Z < .03629.
+
+real	0m0.109s
+user	0m0.099s
+sys	0m0.009s
+
+Checking angles.py
+57 input products, half-width in millionths 10000
+Area excess 0.0028889520887661673 largest width 10000
+52 input products, half-width in millionths 3800
+Reconstructed bounds [36434, 34533, 37553, 34533, 37057]
+Area excess 0.0019698229523977084 largest width 37553
+PASS. Under the energy ceiling and product cap, each box implies D_Z < .03629.
+
+real	0m0.107s
+user	0m0.096s
+sys	0m0.011s
+
+real	1m45.688s
+user	1m42.570s
+sys	0m3.106s
+PASS local chain

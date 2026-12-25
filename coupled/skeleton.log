@@ -1,0 +1,7 @@
+PASS 51 common uncrossed contacts, 4-connected, 26 triangles, 6 quadrilaterals
+Plane graphs 26 contact graphs 39 variable pairs [(0, 2), (1, 5), (1, 14), (6, 7), (6, 20), (7, 16), (8, 17), (9, 18), (10, 17), (13, 16)]
+Triangulation words [('000000', 17), ('000100', 12), ('001000', 10), ('001100', 11), ('010000', 9), ('011000', 8), ('100000', 6), ('100100', 3), ('101000', 8), ('101100', 4)]
+PASS 39 inputs in a tree of 19 common triangles, depth 7 three centers to 1e-95
+PASS 52-edge test after map 14 retained 57
+PASS 52-edge test after map 41 retained 6
+PASS 52-edge test after map 52 retained 0

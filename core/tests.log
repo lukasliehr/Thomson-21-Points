@@ -1,0 +1,4 @@
+PASS both centers satisfy the 16 floors and are outside both strict event boxes
+PASS branch (8, 14) projection counts [('all', 504), ('far', 504), ('near', 504)]
+PASS branch (3, 12) projection counts [('all', 504), ('far', 504), ('near', 504)]
+PASS normalizations, near bands, strict cuts and contact statuses

@@ -1,0 +1,7 @@
+Checking band.xz be693905be62025261fbe14e4f4b84ec0a8caf8a48a5682caf5c39d6d14e43ff
+PASS simultaneous B>=.609, A>=.641 plus D1 failure
+PASS double crossings: 130 boxes, 147 comparisons
+PASS others: 169 boxes, 7883 comparisons
+Open 39 events on 15 assignments
+Positive excess in trillionths 6389
+CPU 768.00 wall 42.66

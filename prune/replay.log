@@ -1,0 +1,180 @@
+Archive SHA256 507c6626723d7c9c2a2d0fe78379496d1074fec10648d96cb0dbfa90db2c6d53
+Checked 250 of 3371 leaves
+Checked 500 of 3371 leaves
+Checked 750 of 3371 leaves
+Checked 1000 of 3371 leaves
+Checked 1250 of 3371 leaves
+Checked 1500 of 3371 leaves
+Checked 1750 of 3371 leaves
+Checked 2000 of 3371 leaves
+Checked 2250 of 3371 leaves
+Checked 2500 of 3371 leaves
+Checked 2750 of 3371 leaves
+Checked 3000 of 3371 leaves
+Checked 3250 of 3371 leaves
+PASS 3 2 leaves 172 fine 116 minimum numerator 47081908502
+PASS 3 12 leaves 7 fine 3 minimum numerator 264749837621
+PASS 3 17 leaves 1 fine 1 minimum numerator 840298500042
+PASS 3 19 leaves 7 fine 5 minimum numerator 1292497439270
+PASS 3 20 leaves 27 fine 12 minimum numerator 42659019752
+PASS 3 21 leaves 46 fine 34 minimum numerator 310970477135
+PASS 3 22 leaves 4 fine 3 minimum numerator 438186615499
+PASS 3 23 leaves 42 fine 26 minimum numerator 9960474334
+PASS 3 24 leaves 25 fine 9 minimum numerator 77739501503
+PASS 3 25 leaves 19 fine 10 minimum numerator 1039327359792
+PASS 3 26 leaves 44 fine 26 minimum numerator 13341948847
+PASS 3 27 leaves 6 fine 3 minimum numerator 2156611155407
+PASS 3 37 leaves 12 fine 6 minimum numerator 311792198430
+PASS 3 43 leaves 19 fine 13 minimum numerator 115912092337
+PASS 3 44 leaves 4 fine 3 minimum numerator 2931949698487
+PASS 3 71 leaves 5 fine 1 minimum numerator 1643099991039
+PASS 3 73 leaves 82 fine 27 minimum numerator 56416525639
+PASS 3 78 leaves 23 fine 12 minimum numerator 264398904703
+PASS 3 81 leaves 6 fine 2 minimum numerator 264125051931
+PASS 3 85 leaves 6 fine 1 minimum numerator 179451726650
+PASS 3 86 leaves 5 fine 2 minimum numerator 762995036388
+PASS 3 92 leaves 7 fine 2 minimum numerator 759951754624
+PASS 3 93 leaves 2 fine 1 minimum numerator 452683625552
+PASS 3 94 leaves 7 fine 2 minimum numerator 1092280074720
+PASS 3 95 leaves 8 fine 3 minimum numerator 38899256615
+PASS 3 96 leaves 8 fine 2 minimum numerator 691886054958
+PASS 3 97 leaves 19 fine 10 minimum numerator 207543650541
+PASS 3 98 leaves 10 fine 3 minimum numerator 35319456687
+PASS 3 99 leaves 9 fine 3 minimum numerator 87869894219
+PASS 3 100 leaves 21 fine 6 minimum numerator 287173457400
+PASS 3 101 leaves 9 fine 3 minimum numerator 126272343620
+PASS 3 102 leaves 6 fine 2 minimum numerator 330211375528
+PASS 3 103 leaves 66 fine 27 minimum numerator 27092950640
+PASS 3 104 leaves 6 fine 2 minimum numerator 2102534228945
+PASS 3 111 leaves 2 fine 1 minimum numerator 1806683330663
+PASS 3 117 leaves 7 fine 3 minimum numerator 2232964090406
+PASS 3 118 leaves 18 fine 11 minimum numerator 391634993007
+PASS 3 119 leaves 10 fine 4 minimum numerator 876239725556
+PASS 3 120 leaves 39 fine 14 minimum numerator 37691932225
+PASS 3 121 leaves 54 fine 23 minimum numerator 76015386806
+PASS 3 122 leaves 14 fine 5 minimum numerator 383038009799
+PASS 3 125 leaves 8 fine 2 minimum numerator 367467697664
+PASS 3 126 leaves 41 fine 22 minimum numerator 38896675626
+PASS 3 127 leaves 2 fine 1 minimum numerator 445264794207
+PASS 3 128 leaves 47 fine 16 minimum numerator 90149977982
+PASS 3 129 leaves 91 fine 43 minimum numerator 8646089413
+PASS 3 141 leaves 45 fine 17 minimum numerator 78516657672
+PASS 3 145 leaves 139 fine 60 minimum numerator 73003034669
+PASS 3 150 leaves 33 fine 12 minimum numerator 200177826873
+PASS 3 153 leaves 78 fine 33 minimum numerator 46236379833
+PASS 3 157 leaves 8 fine 2 minimum numerator 1090645221262
+PASS 3 162 leaves 37 fine 13 minimum numerator 22420702312
+PASS 3 164 leaves 14 fine 5 minimum numerator 486199151459
+PASS 3 169 leaves 10 fine 2 minimum numerator 27382835848
+PASS 3 171 leaves 12 fine 4 minimum numerator 832363720689
+PASS 3 172 leaves 5 fine 2 minimum numerator 303559067712
+PASS 3 174 leaves 59 fine 25 minimum numerator 38482981822
+PASS 3 175 leaves 21 fine 8 minimum numerator 32571789756
+PASS 3 176 leaves 4 fine 0 minimum numerator 540760234902
+PASS 3 177 leaves 4 fine 2 minimum numerator 30261720468
+PASS 3 183 leaves 2 fine 1 minimum numerator 919661231980
+PASS 3 186 leaves 7 fine 1 minimum numerator 1126038294624
+PASS 3 187 leaves 8 fine 2 minimum numerator 79943766380
+PASS 3 193 leaves 15 fine 3 minimum numerator 404652370917
+PASS 3 194 leaves 7 fine 2 minimum numerator 824178442235
+PASS 3 195 leaves 1 fine 1 minimum numerator 191155902118
+PASS 3 203 leaves 8 fine 2 minimum numerator 527445470850
+PASS 3 204 leaves 16 fine 7 minimum numerator 568840277714
+PASS 3 205 leaves 18 fine 2 minimum numerator 29584085955
+PASS 3 206 leaves 5 fine 2 minimum numerator 230138598298
+PASS 3 208 leaves 7 fine 1 minimum numerator 566383347226
+PASS 3 211 leaves 7 fine 3 minimum numerator 185038308764
+PASS 3 212 leaves 1 fine 1 minimum numerator 755938861227
+PASS 3 213 leaves 28 fine 1 minimum numerator 1142305476124
+PASS 7 6 leaves 55 fine 22 minimum numerator 63648008650
+PASS 7 15 leaves 43 fine 27 minimum numerator 116640746884
+PASS 7 19 leaves 15 fine 9 minimum numerator 2145290702105
+PASS 7 20 leaves 11 fine 7 minimum numerator 170552472745
+PASS 7 23 leaves 27 fine 9 minimum numerator 511378057251
+PASS 7 27 leaves 12 fine 7 minimum numerator 604151690116
+PASS 7 30 leaves 11 fine 7 minimum numerator 28462548971
+PASS 7 36 leaves 13 fine 6 minimum numerator 211324084409
+PASS 7 38 leaves 2 fine 1 minimum numerator 1865110844720
+PASS 7 39 leaves 79 fine 27 minimum numerator 97836411522
+PASS 7 40 leaves 54 fine 20 minimum numerator 154515662124
+PASS 7 41 leaves 9 fine 3 minimum numerator 706244973014
+PASS 7 45 leaves 7 fine 3 minimum numerator 540552449142
+PASS 7 49 leaves 9 fine 1 minimum numerator 1522624762520
+PASS 7 56 leaves 32 fine 17 minimum numerator 43099752027
+PASS 7 58 leaves 4 fine 2 minimum numerator 3214744175312
+PASS 7 59 leaves 1 fine 1 minimum numerator 1949127927504
+PASS 7 60 leaves 62 fine 23 minimum numerator 77178889023
+PASS 7 61 leaves 25 fine 11 minimum numerator 173785914312
+PASS 7 62 leaves 4 fine 2 minimum numerator 1019584594485
+PASS 7 63 leaves 11 fine 8 minimum numerator 1325485206686
+PASS 7 64 leaves 11 fine 3 minimum numerator 782342426513
+PASS 7 65 leaves 9 fine 4 minimum numerator 2674160789443
+PASS 7 66 leaves 7 fine 1 minimum numerator 646429090452
+PASS 7 73 leaves 4 fine 1 minimum numerator 748632972913
+PASS 7 74 leaves 9 fine 3 minimum numerator 1046197081563
+PASS 7 75 leaves 4 fine 2 minimum numerator 1655880844871
+PASS 7 80 leaves 6 fine 2 minimum numerator 1760208531912
+PASS 7 81 leaves 1 fine 1 minimum numerator 1486294857067
+PASS 8 5 leaves 55 fine 26 minimum numerator 251824202488
+PASS 8 6 leaves 37 fine 24 minimum numerator 111656861908
+PASS 8 11 leaves 86 fine 31 minimum numerator 65265481689
+PASS 8 16 leaves 21 fine 12 minimum numerator 822911816368
+PASS 8 17 leaves 42 fine 22 minimum numerator 85473448220
+PASS 8 18 leaves 49 fine 32 minimum numerator 111027480248
+PASS 8 25 leaves 26 fine 13 minimum numerator 116392519553
+PASS 8 26 leaves 28 fine 12 minimum numerator 111233042044
+PASS 8 31 leaves 15 fine 5 minimum numerator 156193361409
+PASS 8 34 leaves 6 fine 2 minimum numerator 975199551418
+PASS 8 36 leaves 6 fine 3 minimum numerator 2595315892277
+PASS 8 37 leaves 17 fine 6 minimum numerator 591898477092
+PASS 8 39 leaves 5 fine 2 minimum numerator 798585398405
+PASS 8 40 leaves 35 fine 6 minimum numerator 202508667388
+PASS 8 41 leaves 162 fine 61 minimum numerator 21245973438
+PASS 8 42 leaves 9 fine 4 minimum numerator 387981844207
+PASS 8 43 leaves 78 fine 30 minimum numerator 10612195867
+PASS 8 45 leaves 13 fine 5 minimum numerator 89192839064
+PASS 8 46 leaves 11 fine 4 minimum numerator 794037665352
+PASS 8 47 leaves 13 fine 3 minimum numerator 724300961069
+PASS 8 50 leaves 24 fine 8 minimum numerator 117124164350
+PASS 8 51 leaves 10 fine 3 minimum numerator 486928537589
+PASS 8 52 leaves 47 fine 19 minimum numerator 119004821343
+PASS 8 54 leaves 16 fine 2 minimum numerator 1050364826760
+PASS 8 55 leaves 13 fine 3 minimum numerator 293199892984
+PASS 8 62 leaves 10 fine 2 minimum numerator 1213858018849
+PASS 8 66 leaves 9 fine 5 minimum numerator 595055685319
+PASS 8 69 leaves 64 fine 17 minimum numerator 7246548727
+PASS 8 73 leaves 83 fine 35 minimum numerator 6598455494
+PASS 8 74 leaves 4 fine 1 minimum numerator 310436804688
+PASS 8 75 leaves 65 fine 23 minimum numerator 39879203911
+PASS 8 77 leaves 4 fine 0 minimum numerator 199111590408
+PASS 8 79 leaves 8 fine 3 minimum numerator 342999631300
+PASS 8 80 leaves 13 fine 3 minimum numerator 335053166126
+PASS 8 81 leaves 23 fine 5 minimum numerator 6938259177
+PASS 8 82 leaves 10 fine 2 minimum numerator 165838126137
+PASS 8 83 leaves 3 fine 1 minimum numerator 1564421462099
+PASS 8 84 leaves 10 fine 2 minimum numerator 24355497115
+PASS 8 85 leaves 23 fine 5 minimum numerator 419489447615
+PASS 8 86 leaves 9 fine 1 minimum numerator 26070953888
+PASS 143 exact representatives, 3371 integer comparisons, 1413 fine
+CPU 1536.77 wall 371.92 seconds
+Case 3 excluded representatives 74 labelled left 274 representatives left 140
+Case 7 excluded representatives 29 labelled left 96 representatives left 54
+Case 8 excluded representatives 40 labelled left 167 representatives left 53
+Labelled left 537 representatives left 247
+Maximum W 4
+Maximum M 2
+Maximum n4(R) 2
+Maximum n4(G) 2
+Maximum W+M 4
+Maximum W+2M 5
+Remaining R codes 101 remaining (R,G) codes 115
+Three quadrilaterals with a mark use map codes [145, 146]
+Two marks use map codes [92, 96, 145]
+W+2M=5 uses map codes [145]
+PASS side 4649000 price 2081000 boxes 6508
+PASS side 4695000 price 2023500 boxes 10837
+PASS side 5636000 price 1040500 boxes 3544
+PASS side 7915000 price 57500 boxes 1307
+PASS strict diagonal caps 6590540 5457430 price 2081000
+PASS strict diagonal caps 6557510 5441900 price 2023500
+PASS half-price comparison, boxes 9606

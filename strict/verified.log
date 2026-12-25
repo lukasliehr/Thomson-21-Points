@@ -1,0 +1,249 @@
+Wed Dec 16 20:41:26 UTC 2026
+Using the verified balance checkpoint and its tables.
+
+real	0m1.224s
+user	0m1.184s
+sys	0m0.041s
+
+real	0m2.379s
+user	0m2.228s
+sys	0m0.151s
+PASS 5049 rational tests of P_k and P_k'' in the compiled library
+PASS rational rounding tests and damaged input controls
+PASS exact second moment, invariant centers and corrected distance < .698
+
+real	0m0.432s
+user	0m0.415s
+sys	0m0.017s
+Checking strict.xz d80b2ab274fddbd00ceb08b89453372f3986426c13e206a7f420464d718d6f28
+PASS (3, 155) 909 [('adaptive', 361), ('angular', 24), ('grid', 434), ('lift11', 90)] positive excess in trillionths 152356
+PASS (8, 70) 966 [('adaptive', 344), ('angular', 47), ('grid', 364), ('lift11', 211)] positive excess in trillionths 501586
+PASS 1875 strict bounds in 2 complete assignments, CPU 295.50 wall 14.52
+
+real	0m15.388s
+user	4m58.675s
+sys	0m1.777s
+Checking maps.xz 7db2d530c485c6851528b0795e27979d8637dccae399d60aaaa858152c2cdbac
+tree comparisons through 418 additional comparisons 14 open 71 21
+tree comparisons through 750 additional comparisons 13 open 72 19
+PASS 54 products >= .501 on 40 boxes, checks 763 [('adaptive', 203), ('angular', 3), ('grid', 387), ('lift11', 170)]
+Minimum excess in trillionths 722692
+CPU 109.15 wall 5.65
+
+real	0m6.518s
+user	1m50.740s
+sys	0m1.472s
+Wed Dec 16 20:41:52 UTC 2026
+PASS 59-contact assignments [(3, 77), (8, 23)] abstract hull choices {'00': 8, '01': 3, '10': 3, '11': 8}
+Checking cover.xz 164f7d1c96f16308e2bf041027a6e6fca62c14ed2e6cd6b1c490d63967cba823
+Case 3 77 positive terminals required 638 retained subdomains 11
+Contact tests 3 77 groups 9 instances 35 checks 59
+Case 8 23 positive terminals required 495 retained subdomains 54
+Contact tests 8 23 groups 13 instances 214 checks 61
+PASS 3 77 697 strict comparisons, minimum excess in trillionths 1266520 output subdomains 11
+PASS 8 23 556 strict comparisons, minimum excess in trillionths 931641 output subdomains 54
+PASS 1253 strict comparisons [('adaptive', 522), ('grid', 731)]
+CPU 127.23 wall 7.49 seconds
+PASS 950 direction 1 roots 18 checks 137 minimum excess in trillionths 6673444
+PASS 1120 direction -1 roots 34 checks 34 minimum excess in trillionths 5347747
+PASS 171 strict comparisons, wall 2.16 seconds
+PASS .950 <= t(0,2) + t(0,15) < 1.120
+PASS 3/77 exchange preserves T, G, R, both crossing pairs and the exact assignment input
+PASS all 11 retained paths preserve the given labels
+PASS 11 nonempty ordered intersections out of 121, six up to the exchange
+PASS [0, 3] 1111111100111011111 1111111100111111110
+PASS [1, 2] 1111111100111111011 1111111100111111101
+PASS [4, 4] 1111111100111111111 1111111100111111111
+PASS [5, 9] 1111111101111011111 1111111110111110111
+PASS [6, 8] 1111111101111101111 1111111110111101111
+PASS [7, 10] 1111111101111111111 1111111110111111111
+Common lower bound (0, 14) -391025 to -364506
+Common lower bound (1, 8) -381073 to -345304
+Common lower bound (1, 14) 501000 to 546000
+Common lower bound (1, 20) -414638 to -364936
+Common lower bound (2, 11) -388690 to -366886
+Common lower bound (2, 14) -393936 to -364506
+Common lower bound (2, 19) -379897 to -357937
+Common lower bound (3, 4) -345304 to -341065
+Common lower bound (3, 7) -305234 to -300848
+Common lower bound (3, 10) -389488 to -381728
+Common lower bound (3, 12) 559000 to 566000
+Common lower bound (3, 16) -341656 to 0
+Common lower bound (3, 19) -458160 to -418958
+Common lower bound (4, 18) -388302 to 0
+Common lower bound (6, 14) -348926 to -341065
+Common lower bound (7, 13) -458160 to -418958
+Common lower bound (8, 9) -451896 to -389488
+Common lower bound (8, 14) 501000 to 559000
+Common lower bound (8, 19) -359800 to -305234
+Common lower bound (9, 11) -458160 to -418958
+Common lower bound (9, 14) 546000 to 551000
+Common lower bound (9, 16) -341656 to 0
+Common lower bound (9, 18) -376952 to -353139
+Common lower bound (9, 20) -317201 to -314110
+Common lower bound (10, 11) -338637 to -317201
+Common lower bound (11, 12) 546000 to 581000
+Common lower bound (11, 13) 501000 to 538000
+Common lower bound (11, 19) -395099 to -351335
+Common lower bound (12, 13) -357338 to -330715
+Common lower bound (12, 16) -410302 to -371680
+Common lower bound (13, 14) -365101 to -323975
+Common lower bound (13, 19) 501000 to 538000
+Common lower bound (13, 20) -431716 to -410686
+Common lower bound (14, 18) 501000 to 546000
+Common lower bound (14, 19) 546000 to 577000
+Common lower bound (18, 19) -451896 to -369436
+Common lower bound (18, 20) -341672 to -335596
+PASS [0, 3] lower excess in trillionths -3828048546
+PASS [1, 2] lower excess in trillionths -4995421961
+PASS [4, 4] lower excess in trillionths -5677124427
+PASS [5, 9] lower excess in trillionths -2637880424
+PASS [6, 8] lower excess in trillionths -2984716367
+PASS [7, 10] lower excess in trillionths -4032801474
+PASS conditional lower endpoint in trillionths 167635945275573
+Signed comparisons do not exclude these domains.
+PASS 60 domains after polar projection
+PASS all 42 contact triangles, support heights > .81338, at most two below or equal to .81815
+PASS exterior branch 0 near nonempty projected rows 264
+PASS exterior branch 0 middle nonempty projected rows 264
+PASS exterior branch 0 outer nonempty projected rows 458
+PASS exterior branch 1 near nonempty projected rows 264
+PASS exterior branch 1 middle nonempty projected rows 264
+PASS exterior branch 1 outer nonempty projected rows 480
+Wed Dec 16 20:42:05 UTC 2026
+PASS conditional hull and product bounds for the 59-contact cases
+
+real	0m12.706s
+user	2m40.989s
+sys	0m2.729s
+PASS. direct10 all 210 intervals, floors [613000, 644000, 440000, 440000]
+direct10 strict lower 167.639539233876505782 price 13/2500
+PASS. Gram distance < .6462 and hence entry.
+PASS. Strict new pivot ceilings in the old cover [[8, 14, 613000], [3, 12, 644250]]
+Z signed bounds by case [[35786, 35786], [104093, 75795], [116531, 90099], [184883, 82506]]
+Z cumulative minimum [[35786, 35786], [104093, 75795], [116531, 82506], [184883, 82506]]
+P signed bounds by case [[26871, 26871], [74393, 49886], [88115, 64788], [155409, 82195]]
+P cumulative minimum [[26871, 26871], [74393, 49886], [88115, 64788], [155409, 82195]]
+PASS. One common center exceeds both displayed peak thresholds.
+PASS. narrow8 all 210 intervals, floors [609000, 641000, 559000, 440000]
+narrow8 strict lower 167.638629991383750714 price 1/125
+PASS. Gram distance < .612 and hence entry.
+PASS. D1 failure forced up through threshold 5/4, pivot intervals start at [[8, 14, 609000], [3, 12, 641750]]
+PASS. Both pivot cuts activate the extended test, with four low-product alternatives.
+
+real	0m27.278s
+user	0m27.188s
+sys	0m0.089s
+PASS exact univariate force comparisons
+PASS 3 (0, 19, 36, 7, 12, 27, 30) 24 5 7205
+PASS 3 (25, 36, 122, 27, 32, 60, 124) 24 3 2285
+PASS 3 (62, 67, 147, 27, 60, 71, 145) 24 43 881
+PASS 3 (132, 135, 147, 7, 27, 141, 154) 24 7 703
+PASS 7 (44, 55, 135, 50, 53, 106, 133) 20 2 33090
+PASS 7 (161, 115, 158, 53, 133, 163, 178) 20 8 5039
+PASS 8 (63, 72, 158, 65, 69, 94, 133) 64 10 4150
+PASS 8 (2, 19, 72, 7, 10, 60, 65) 12 2 9959
+PASS 8 (155, 122, 158, 10, 94, 164, 169) 12 3 6780
+PASS gap above .100 224 anchor tests, 83 comparisons, minimum in millionths 703
+
+real	0m14.146s
+user	0m13.863s
+sys	0m0.283s
+PASS 21 contacts and five planar pairs, 31 torque tests
+PASS retained vectors to 1e-70 and trial bound bridge/saddle.txt 0.968988347478651
+PASS retained vectors to 1e-70 and trial bound local/reference.txt 0.967379546649673
+PASS reference box, all 31 perturbations rejected, wide input finite
+
+real	0m0.928s
+user	0m0.905s
+sys	0m0.023s
+Upper bounds on trial shift, correction, retained shift, residual [0.05305820271 +/- 1.05e-12] [0.1140136761 +/- 1.89e-11] [0.03686820725 +/- 2.67e-12] [0.1103110809 +/- 3.45e-11]
+Aligned distance [0.17109142995 +/- 1.67e-12]
+PASS 62 separate perturbations and simultaneous width .00076, distance below .172
+
+real	0m0.223s
+user	0m0.201s
+sys	0m0.021s
+Checking band.xz be693905be62025261fbe14e4f4b84ec0a8caf8a48a5682caf5c39d6d14e43ff
+PASS simultaneous B>=.609, A>=.641 plus D1 failure
+PASS double crossings: 130 boxes, 147 comparisons
+PASS others: 169 boxes, 7883 comparisons
+Open 39 events on 15 assignments
+Positive excess in trillionths 6389
+CPU 800.99 wall 40.84
+
+real	0m41.801s
+user	13m32.168s
+sys	0m2.756s
+Case 3 excluded representatives 190 labelled left 45 representatives left 24
+Case 7 excluded representatives 73 labelled left 16 representatives left 10
+Case 8 excluded representatives 71 labelled left 64 representatives left 22
+Labelled left 125 representatives left 56
+Maximum W 3
+Maximum M 2
+Maximum n4(R) 2
+Maximum n4(G) 2
+Maximum W+M 3
+Maximum W+2M 5
+Remaining R codes 13 remaining (R,G) codes 22
+Three quadrilaterals with a mark use map codes [145, 146]
+Two marks use map codes [92, 145]
+W+2M=5 uses map codes [145]
+PASS degree in R plus number of incident quadrilaterals at most six, 56 representatives, 125 labelled assignments
+Vertex counts by degree and quadrilateral incidence [((4, 0), 6), ((4, 1), 52), ((4, 2), 128), ((5, 0), 926), ((5, 1), 712), ((6, 0), 801)]
+PASS both diagonal tests, double crossings [[3, 77, 59, '110'], [8, 23, 59, '100'], [8, 71, 58, '111'], [8, 72, 58, '100']]
+PASS 0 outer assignments 56 boxes 152 transports 1185 graphs 384 strings 123
+PASS 0 middle assignments 56 boxes 111 transports 888 graphs 384 strings 123
+PASS 0 extended assignments 15 boxes 15 transports 120 graphs 96 strings 51
+PASS 0 near assignments 15 boxes 15 transports 120 graphs 96 strings 51
+PASS 1 outer assignments 56 boxes 152 transports 1216 graphs 384 strings 123
+PASS 1 middle assignments 56 boxes 111 transports 888 graphs 384 strings 123
+PASS 1 extended assignments 15 boxes 15 transports 120 graphs 96 strings 51
+PASS 1 near assignments 15 boxes 15 transports 120 graphs 96 strings 51
+
+real	0m3.079s
+user	0m3.061s
+sys	0m0.018s
+PASS strict endpoints, 15 affine constraints, all transports and diagonal controls
+
+real	0m0.287s
+user	0m0.266s
+sys	0m0.020s
+PASS 58 rows, 8175 positive comparisons, maximum squared Gram norm below 3299992 millionths
+Worst [[3, 0, 3299992, 1585], [3, 56, 3299986, 239], [8, 56, 3299963, 37], [3, 77, 3299930, 42], [8, 8, 3299859, 126], [3, 6, 3299844, 487], [8, 2, 3299829, 141], [8, 28, 3299783, 69]] time 62.83
+
+real	1m3.131s
+user	21m57.014s
+sys	0m3.508s
+Checking update.xz 3db7fcfe8a5888e20f10ecb9d8b514f43f3d5859dddd1923af2507a981d30935
+Checking delta.xz 9ad3993538ba374ac37414b8b6ddd1e5bd56c63b109fd3cab2772ed7694e5683
+Checking signed.xz 594e6b0c48fad1072c80a91fd02e8b5e2742a85cf9a8642aaa43f4730939bbd2
+PASS signed cover 56 rows, 3666 old domains, 7100 final comparisons [('adaptive', 725), ('angular', 193), ('grid', 6182)]
+Worst rows in ten-billionths [[3, 158, 1676316327601], [8, 8, 1676316330737], [7, 16, 1676316331777], [8, 7, 1676316332055], [8, 10, 1676316334731], [3, 79, 1676316334837]]
+CPU 624.40 wall 35.77
+
+real	0m36.679s
+user	10m37.679s
+sys	0m3.036s
+Wed Dec 16 20:45:12 UTC 2026
+PASS strict reductions. Global optimality remains open.
+
+real	3m46.333s
+user	56m26.691s
+sys	0m15.962s
+Supplementary symmetry pass on the same verified data.
+Stabilizer orders and multiplicities [(1, 118), (2, 32), (4, 2)]
+PASS D1 choices before pivot placement 39 to 33
+PASS branch 0 outer placements 1185 to 1046
+PASS branch 0 middle placements 888 to 748
+PASS branch 0 extended placements 120 to 96
+PASS branch 0 near placements 120 to 96
+PASS branch 1 outer placements 1216 to 1076
+PASS branch 1 middle placements 888 to 748
+PASS branch 1 extended placements 120 to 96
+PASS branch 1 near placements 120 to 96
+
+real	0m2.671s
+user	0m2.648s
+sys	0m0.023s
+Wed Dec 16 20:45:22 UTC 2026

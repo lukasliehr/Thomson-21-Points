@@ -1,0 +1,26 @@
+Case 3 excluded representatives 192 labelled left 42 representatives left 22
+Case 7 excluded representatives 74 labelled left 14 representatives left 9
+Case 8 excluded representatives 74 labelled left 58 representatives left 19
+Labelled left 114 representatives left 50
+Maximum W 3
+Maximum M 1
+Maximum n4(R) 2
+Maximum n4(G) 2
+Maximum W+M 3
+Maximum W+2M 4
+Remaining R codes 13 remaining (R,G) codes 19
+Three quadrilaterals with a mark use map codes [146]
+Two marks use map codes []
+W+2M=5 uses map codes []
+PASS degree in R plus number of incident quadrilaterals at most six, 50 representatives, 114 labelled assignments
+Vertex counts by degree and quadrilateral incidence [((4, 0), 6), ((4, 1), 48), ((4, 2), 114), ((5, 0), 842), ((5, 1), 656), ((6, 0), 728)]
+PASS maximum 58 contacts, one possible graph, two assignments [[3, 10], [8, 2]]
+PASS contact and crossing counts [((54, 0), 6), ((55, 0), 11), ((56, 0), 8), ((56, 1), 8), ((57, 0), 3), ((57, 1), 12), ((58, 1), 2)]
+PASS branch 0 outer assignments 50 placements 348 contact patterns 107
+PASS branch 0 middle assignments 50 placements 348 contact patterns 107
+PASS branch 0 extended assignments 15 placements 96 contact patterns 51
+PASS branch 0 near assignments 15 placements 96 contact patterns 51
+PASS branch 1 outer assignments 50 placements 348 contact patterns 107
+PASS branch 1 middle assignments 50 placements 348 contact patterns 107
+PASS branch 1 extended assignments 15 placements 96 contact patterns 51
+PASS branch 1 near assignments 15 placements 96 contact patterns 51

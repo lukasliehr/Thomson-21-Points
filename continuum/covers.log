@@ -1,0 +1,4 @@
+cover.xz 2471192
+PASS case 2 closed comparisons 247 fine 24 min_numerator 17307357042 cpu 24.769
+PASS case 5 closed comparisons 603 fine 88 min_numerator 1023832892 cpu 61.268
+PASS 850 comparisons, wall 11.667 seconds

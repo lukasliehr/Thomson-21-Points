@@ -1,31 +1,37 @@
-# The 21-point Thomson problem
+# The Thomson problem for 21 points
 
-**Global optimality is open.** The computer-assisted reduction covers all 36,356,611 initial triangulations and leaves **25 completion families**. The next task is to bound the continuous configurations in those families. The candidate is **case 8** in the current zero-based list.
+**Global optimality remains open.** The current rigorous energy interval is
+\[
+ 167.6326234701 < E_{\min} < 167.641622399270442 .
+\]
+The trial solution has a proved local uniqueness region. A different global minimizer must satisfy one of two exterior tests, along with the remaining contact, hull and force restrictions.
 
-[**Continue from the handoff**](HANDOFF.md) · [Mathematical result](ADVANCE.md) · [Replay instructions](advance/README.md) · [Case index](handoff/cases.tsv)
+[**Latest proof**](bend/README.md) · [**Force comparison**](bend/FORCE.md) · [**Hull theorem**](whole/README.md) · [**Remaining cases**](bend/live.json) · [**Handoff**](HANDOFF.md)
 
-## Where to start
+## 17 December 2026
 
-| Goal | Start here |
-|---|---|
-| Resume the proof search | [Handoff](HANDOFF.md) and [the common reconstruction](advance/final/README.md) |
-| Load the remaining cases | [25 graphs](advance/compact/open.g6), [domains](advance/final/frontier.json), [39 coordinates](advance/final/chart.json) |
-| Understand the discrete reduction | [Degree and face inequality](advance/degrees/PROOF.md), [completion theorem](cover/COMPLETION.md), [contact and pentagon exclusions](advance/change/README.md) |
-| Check a possible terminal region | [Local minimum](local/PROOF.md), [larger local comparison](push/stationary/README.md), [entry certificates](push/entry/README.md) |
-| Reproduce the reduction | [Standalone archive](Thomson21-frontier.tar.xz), [checksum list](FRONTIER.sha256), [measured stage times](advance/logs/times.tsv) |
+* [Six complete exclusions](bend/README.md#2-six-complete-exclusions) leave **50 representatives** or 114 labelled assignments. At the product cutoff .44 there are at most 58 contacts, with at most one pair of crossing contact arcs. Only one abstract graph remains possible at 58 contacts.
+* [The two products at a crossing sum to less than .940](bend/README.md#4-a-bound-on-the-sum-of-the-crossed-products). The larger is below .500 and the smaller below .470. Every pair separated by at most **60 degrees** is a genuine edge of the convex hull.
+* In suitable labels [54 prescribed contacts are genuine hull edges](whole/README.md). Every triangulation of the actual hull has one of three abstract types. At 58 contacts at least 55 contacts are genuine hull edges.
+* The [31-variable chart](strict/FORCES.md) remains available. A simultaneous tolerance of .00076 around the exchange inputs suffices for entry. The [updated exterior exporter](bend/frontier.py) keeps track of the hull and pivot permutations.
 
-The result depends on the geometric arguments and the bundled plantri 5.8 enumeration. The timed Worldstream stages total **32 min 27 s** for the reduction to 25 families. This excludes the unsolved continuous search. An independent mathematical review is still needed.
+## Remaining exterior
 
-## Check the checkout
+Use the [piecewise linear rule](strict/README.md#two-pivots-with-matching-cutoffs) to move a worst spoke to one of the following representatives. Retain all 15 relative inequalities and the simultaneous conditions of the corresponding band.
 
-From the repository root, this command uses the Python standard library to check the case IDs, permutations, coordinate bounds and stored affine weights.
+| Pivot | Outer | Middle | Extended | Near |
+|---|---|---|---|---|
+| 8–14 | [.44, .603) | [.603, .609) | [.609, .611) | [.611, .613) |
+| 3–12 | [.44, .638) | [.638, .641) | [.641, .643) | [.643, .644) |
+| Representatives per branch | 50 | 50 | 15 | 15 |
+| Placements per branch after symmetry | 348 | 348 | 96 | 96 |
 
-```bash
-python3 -B handoff/check_inputs.py
-```
+Survival gives no evidence that a competing configuration exists.
+In particular, the assignment containing the proposed optimum, 8/0,
+still needs a proof of entry on its remaining exterior.
 
-On Worldstream, run `bash handoff/smoke.sh` for the checksums, domain exports and candidate reconstruction. The current full reduction uses `bash advance/replay.sh`. The top-level `replay.sh` covers an earlier stage. Keep all compilation on Worldstream.
+## Verification
 
-## Project history
+Run `WORKERS=14 bash bend/replay.sh extension` in a Worldstream copy with the [strict checkpoint](CHECKPOINT-strict.md) and its compiled kernels. The [handoff](HANDOFF.md) gives the rebuild command. [Hull verification](whole/verified.log), [force and geometric comparisons](bend/verified.log) and [signed energy verification](bend/energy.log) record the three new stages. The top-level `replay.sh` covers an older stage.
 
-[Sources](SOURCES.md) identifies the prior N=15, 16 and 18 proofs. [ROUTE.md](ROUTE.md), [the baseline](BASELINE.md) and [N21-DAY.md](N21-DAY.md) record earlier stages. Their open counts and runtime forecasts are historical. The two older distribution archives preserve those snapshots. Use [ADVANCE.md](ADVANCE.md) for the current result.
+The earlier [balance proof](flux/README.md), [63-row theorem](joint/README.md), [continuous reduction](CONTINUOUS.md) and [geometric census](ADVANCE.md) supply the preceding steps. [Sources](SOURCES.md) and the [baseline](BASELINE.md) describe their inputs. Independent review of the analytic arguments, the plantri 5.8 enumeration and arithmetic checkers remains necessary.

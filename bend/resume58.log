@@ -1,0 +1,14 @@
+Wed Dec 16 23:53:41 UTC 2026
+Unresolved before new caps 3 10 251 [(21, 251)]
+Unresolved before new caps 8 2 475 [(15, 249), (16, 226)]
+PASS (3, 10) 1983 [('adaptive', 568), ('force', 107), ('grid', 1308)] positive excess in trillionths 570117
+PASS (8, 2) 1021 [('adaptive', 189), ('grid', 832)] positive excess in trillionths 623234
+PASS 3004 comparisons in 40.52s
+Retained after sum cut 3 10 251
+Retained after sum cut 8 2 475
+PASS partial coverage only, both assignments remain open.
+
+real	0m48.282s
+user	7m20.562s
+sys	0m2.213s
+Wed Dec 16 23:54:30 UTC 2026

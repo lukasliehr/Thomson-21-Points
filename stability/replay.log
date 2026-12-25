@@ -1,0 +1,53 @@
+3.12.16 python-flint 0.8.0
+
+Checking verify.py
+core52 strict lower 167.639587078586167372 coefficient 3/400
+PASS. Half-widths [22, 22, 22, 22, 22] in thousandths, Gram distance to Z < .522
+orbit strict lower 167.638754950774749218 coefficient 1/100
+PASS. Half-widths [20, 20, 20, 28, 45] in thousandths, Gram distance to Z < .536
+uniform strict lower 167.640368685386576136 coefficient 1/100
+PASS. Half-widths [20, 20, 20, 20, 0] in thousandths, Gram distance to Z < .355
+floors strict lower 167.638889685529438045 coefficient 1/100
+PASS. Floors [587, 631, 641, 662, 0] in thousandths, Gram distance to Z < .524
+
+real	0m35.870s
+user	0m35.742s
+sys	0m0.075s
+
+Checking aggregate.py
+ell correction cost [8.09806810688032293380698586121610132960357e-9 +/- 5.82e-51]
+ell raw bound 167.640288607590187829
+ell Gram distance bound [0.6760880214121582394179709061693622742297397729858 +/- 4.21e-50]
+
+real	0m6.492s
+user	0m6.432s
+sys	0m0.054s
+
+Checking rigidity.py
+PASS. At aligned distance <= .2589, E <= U implies squared distance < 3.9 times the core sum.
+PASS. Squared Gram distance < .458 and core sum <= .01130 imply entry under E <= U.
+
+real	0m18.533s
+user	0m17.624s
+sys	0m0.893s
+
+Checking events.py
+Case 3 tests 2 raw branches 576 minimal 303 representatives 160 coarse 17
+Case 7 tests 1 raw branches 24 minimal 24 representatives 14 coarse 14
+Case 8 tests 1 raw branches 24 minimal 24 representatives 8 coarse 8
+
+real	0m0.323s
+user	0m0.297s
+sys	0m0.024s
+
+Checking controls.py
+P ['aggregate', 'floors', 'core52', 'orbit', 'uniform']
+tauP ['aggregate', 'floors', 'core52', 'orbit', 'uniform']
+Z ['aggregate', 'floors', 'core52', 'orbit', 'uniform']
+second table []
+PASS. All full family envelopes remain inconclusive. The 24-spoke controls pass.
+PASS. All 39 extremal branches have nonempty propagated intervals.
+
+real	0m0.168s
+user	0m0.146s
+sys	0m0.018s

@@ -1,0 +1,12 @@
+Checking batch2.xz 965a7861f0dbd4af2c39c6a90ed4cee5b6510647c62056b741e19c3edbd7b220
+PASS 3 7 650 lower excess in trillionths 748818
+PASS 3 29 343 lower excess in trillionths 3165996
+PASS 3 38 138 lower excess in trillionths 26669558
+PASS 3 64 674 lower excess in trillionths 725242
+PASS 7 5 199 lower excess in trillionths 3298413
+PASS 7 21 114 lower excess in trillionths 11813173
+PASS 7 22 101 lower excess in trillionths 2525029
+PASS 7 28 297 lower excess in trillionths 896757
+PASS 8 24 237 lower excess in trillionths 2294022
+PASS 9 complete assignments, 2753 comparisons [('adaptive', 332), ('fine', 22), ('grid', 2399)]
+CPU 356.59 wall 35.84 seconds

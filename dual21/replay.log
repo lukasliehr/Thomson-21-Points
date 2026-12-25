@@ -1,0 +1,12 @@
+PASS case 4 closed, SHA256 e8bfcce5b27bf1e0f9e2c612f48484ece14b91efdde041912ba780c183aebb55
+initial words 64 representatives 36 integer comparisons 126 fine 5 empty children 0 minimum numerator 89935296107
+CPU 16.10 wall 6.66 seconds
+PASS case 12 closed, SHA256 11da875b35df0090dae5e6422d78fad47eac0351b51a52aae2c00f271a95424a
+initial words 64 representatives 64 integer comparisons 284 fine 12 empty children 0 minimum numerator 63294630158
+CPU 48.04 wall 12.32 seconds
+PASS case 20 closed, SHA256 6ae5498b20c85d59c7e52041fd5f17f973adff61eca0e7fd0e0ad58769340ba3
+initial words 64 representatives 16 integer comparisons 85 fine 0 empty children 0 minimum numerator 2995067536
+CPU 13.48 wall 6.14 seconds
+PASS case 21 closed, SHA256 d6356c4426a5b3631b3c3c24d516a8db67bb1fda24d33162d19d06f69ca6184d
+initial words 64 representatives 64 integer comparisons 484 fine 4 empty children 0 minimum numerator 710916066
+CPU 85.84 wall 21.89 seconds

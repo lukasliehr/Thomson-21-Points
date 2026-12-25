@@ -1,0 +1,6 @@
+Checked radius 440/1000, factor 2600/1000
+Checked radius 351/1000, factor 1800/1000
+Checked radius 292/1000, factor 1500/1000
+Checked radius 267/1000, factor 1290/1000
+Checked radius 247/1000, factor 1220/1000
+PASS. Under E <= 167.6416224 the rounded Z score <= 47200/1000000 implies aligned distance < .23999.

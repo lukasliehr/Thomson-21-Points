@@ -1,0 +1,4 @@
+PASS 950 direction 1 roots 18 checks 137 minimum excess in trillionths 6673444
+PASS 1120 direction -1 roots 34 checks 34 minimum excess in trillionths 5347747
+PASS 171 strict comparisons, wall 9.84 seconds
+PASS .950 <= t(0,2) + t(0,15) < 1.120

@@ -1,0 +1,2 @@
+PASS. Aggregate .0144 yields squared Gram distance < .574.
+PASS. E <= U contracts d < .29 to d < .2589. The earlier rigidity bound gives d < .23999.

@@ -1,0 +1,39 @@
+Checking w4.xz 1b5a384cb1f9c3e4ed072840fc57a46ed259da476c26b5383254e86fb1c7e206
+PASS 3 178 9 lower excess in trillionths 9290018
+PASS 3 179 6 lower excess in trillionths 178765753
+PASS 3 180 5 lower excess in trillionths 39131919
+PASS 3 181 8 lower excess in trillionths 208367731
+PASS 3 182 7 lower excess in trillionths 9797335
+PASS 3 184 4 lower excess in trillionths 5317391
+PASS 3 185 1 lower excess in trillionths 667698790
+PASS 3 188 10 lower excess in trillionths 93341217
+PASS 3 189 16 lower excess in trillionths 96072223
+PASS 3 190 12 lower excess in trillionths 58585344
+PASS 3 191 8 lower excess in trillionths 549099609
+PASS 3 192 5 lower excess in trillionths 74311316
+PASS 3 196 18 lower excess in trillionths 70249148
+PASS 3 197 12 lower excess in trillionths 86282454
+PASS 3 198 7 lower excess in trillionths 34097694
+PASS 3 199 14 lower excess in trillionths 56400686
+PASS 3 200 6 lower excess in trillionths 354745647
+PASS 3 201 16 lower excess in trillionths 19571055
+PASS 3 202 7 lower excess in trillionths 179491410
+PASS 3 207 34 lower excess in trillionths 58191492
+PASS 3 209 28 lower excess in trillionths 33303170
+PASS 3 210 8 lower excess in trillionths 104288366
+PASS 7 71 4 lower excess in trillionths 24595728
+PASS 7 72 15 lower excess in trillionths 455219490
+PASS 7 76 14 lower excess in trillionths 121369972
+PASS 7 77 13 lower excess in trillionths 78938316
+PASS 7 78 5 lower excess in trillionths 50712606
+PASS 7 79 7 lower excess in trillionths 226436848
+PASS 7 82 7 lower excess in trillionths 43342474
+PASS 8 78 31 lower excess in trillionths 46422979
+PASS 8 87 21 lower excess in trillionths 88579677
+PASS 8 88 4 lower excess in trillionths 259592594
+PASS 8 89 9 lower excess in trillionths 120814164
+PASS 8 90 5 lower excess in trillionths 999584
+PASS 8 91 68 lower excess in trillionths 103492199
+PASS 8 92 11 lower excess in trillionths 7880404
+PASS 36 complete assignments, 455 comparisons [('angular', 89), ('fine', 91), ('grid', 275)]
+CPU 165.73 wall 47.08 seconds

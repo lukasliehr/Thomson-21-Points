@@ -1,0 +1,39 @@
+PASS case 3 hypotheses 1258 proofs 424 comparisons 1818 fine 58 min_numerator 2403912257 cpu 633.025
+Open 3 labelled 422 representatives 214 sizes [(0, 1), (1, 12), (2, 67), (3, 98), (4, 34), (5, 2)]
+PASS case 7 hypotheses 288 proofs 74 comparisons 250 fine 14 min_numerator 15589547159 cpu 87.102
+Open 7 labelled 151 representatives 83 sizes [(0, 1), (1, 7), (2, 26), (3, 37), (4, 12)]
+PASS case 8 hypotheses 903 proofs 159 comparisons 558 fine 33 min_numerator 40572932169 cpu 173.715
+Open 8 labelled 314 representatives 93 sizes [(0, 1), (1, 7), (2, 26), (3, 43), (4, 16)]
+PASS 2626 comparisons, wall 160.874 seconds
+3 labelled 422 representatives 214 max W+M 5 max marks 2 max n4 3
+7 labelled 151 representatives 83 max W+M 4 max marks 2 max n4 2
+8 labelled 314 representatives 93 max W+M 4 max marks 2 max n4 2
+Counts by W, M, number of degree-four vertices
+0 0 0 1
+0 0 1 2
+0 1 0 14
+0 1 1 4
+0 2 0 24
+1 0 0 8
+1 0 1 23
+1 0 2 4
+1 1 0 68
+1 1 1 33
+1 2 0 47
+2 0 0 13
+2 0 1 76
+2 0 2 49
+2 1 0 112
+2 1 1 52
+2 1 2 21
+3 0 0 4
+3 0 1 64
+3 0 2 116
+3 1 0 40
+3 1 1 30
+4 0 1 14
+4 0 2 64
+5 0 2 2
+5 0 3 2
+Contact range 52 59
+All degrees 4 to 6. Total labelled 887 representatives 390
