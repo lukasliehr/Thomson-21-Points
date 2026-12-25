@@ -23,6 +23,6 @@
 
 ## State on Worldstream
 
-`~/thomson21-finish.uF4MuBsW` holds the solver runs of the last step and the clean clones of the final replay. `~/thomson21-bend-check.VVGg6nCz/Thomson21-bend` is the 17 December state, now contained in this repository byte by byte, except for the front page, the handoff and `.gitignore`. They are not needed to use the repository.
+`~/thomson21-finish.uF4MuBsW` holds the solver runs of the last step and the logs of the final replay. `~/thomson21-bend-check.VVGg6nCz/Thomson21-bend` is the 17 December state, now contained in this repository byte by byte, except for the front page, the handoff and `.gitignore`. They are not needed to use the repository.
 
 Superseded handoffs: [17 December](HANDOFF-bend.md), [strict](HANDOFF-strict.md), [balance](HANDOFF-balance.md), [wheels](HANDOFF-wheels.md), [63 rows](HANDOFF-63.md), [88 rows](HANDOFF-88.md), [390 rows](HANDOFF-390.md), [25 completions](HANDOFF-25.md).
