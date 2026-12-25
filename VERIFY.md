@@ -15,9 +15,9 @@ The three parts are independent of each other and may run at the same time. Each
 
 | Part | Last line of a successful run | Time on the shared server |
 |---|---|---|
-| census | `PASS discrete reduction with stored vectors. 25 completion families remain, including the candidate.` | about 30 minutes with 8 workers |
+| census | `PASS discrete reduction with stored vectors. 25 completion families remain, including the candidate.` | about 20 minutes with 6 workers |
 | reductions | `PASS quantitative lower bound.` and a note | about 90 minutes with 6 workers |
-| last | `ALL PASS: 58 of 58 checks` and the description of the minimizer | about 15 minutes with 8 workers |
+| last | `ALL PASS: 58 of 58 checks` and the description of the minimizer | about 20 minutes with 4 workers |
 
 `check.sh` stops at the first error and prints `== PASS part` after each part. A checksum or a log alone proves nothing: the evidence is the mathematical argument together with the checks of coverage and of the inequalities.
 
