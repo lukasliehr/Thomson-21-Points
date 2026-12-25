@@ -1,37 +1,51 @@
 # The Thomson problem for 21 points
 
-**Global optimality remains open.** The current rigorous energy interval is
-\[
- 167.6326234701 < E_{\min} < 167.641622399270442 .
-\]
-The trial solution has a proved local uniqueness region. A different global minimizer must satisfy one of two exterior tests, along with the remaining contact, hull and force restrictions.
+This repository contains a computer-assisted proof that the Coulomb energy
 
-[**Latest proof**](bend/README.md) · [**Force comparison**](bend/FORCE.md) · [**Hull theorem**](whole/README.md) · [**Remaining cases**](bend/live.json) · [**Handoff**](HANDOFF.md)
+```math
+E(x_1,\ldots,x_{21})=\sum_{1\le i\lt j\le21}\frac1{\lVert x_i-x_j\rVert},\qquad x_i\in S^2,
+```
 
-## 17 December 2026
+of 21 points on the unit sphere has **a unique global minimizer up to orthogonal transformations and relabelling**. It is the known numerical candidate.
 
-* [Six complete exclusions](bend/README.md#2-six-complete-exclusions) leave **50 representatives** or 114 labelled assignments. At the product cutoff .44 there are at most 58 contacts, with at most one pair of crossing contact arcs. Only one abstract graph remains possible at 58 contacts.
-* [The two products at a crossing sum to less than .940](bend/README.md#4-a-bound-on-the-sum-of-the-crossed-products). The larger is below .500 and the smaller below .470. Every pair separated by at most **60 degrees** is a genuine edge of the convex hull.
-* In suitable labels [54 prescribed contacts are genuine hull edges](whole/README.md). Every triangulation of the actual hull has one of three abstract types. At 58 contacts at least 55 contacts are genuine hull edges.
-* The [31-variable chart](strict/FORCES.md) remains available. A simultaneous tolerance of .00076 around the exchange inputs suffices for entry. The [updated exterior exporter](bend/frontier.py) keeps track of the hull and pivot permutations.
+**Status, 25 December 2026.** Every case is closed, and all programs pass from a clean clone. The mathematics has not been independently reviewed, and there is no Lean verification yet.
 
-## Remaining exterior
+[The whole proof, step by step](PROOF.md) · [Running the programs](VERIFY.md) · [What a Lean verification needs](LEAN.md) · [Handoff](HANDOFF.md)
 
-Use the [piecewise linear rule](strict/README.md#two-pivots-with-matching-cutoffs) to move a worst spoke to one of the following representatives. Retain all 15 relative inequalities and the simultaneous conditions of the corresponding band.
+## The minimizer
 
-| Pivot | Outer | Middle | Extended | Near |
-|---|---|---|---|---|
-| 8–14 | [.44, .603) | [.603, .609) | [.609, .611) | [.611, .613) |
-| 3–12 | [.44, .638) | [.638, .641) | [.641, .643) | [.643, .644) |
-| Representatives per branch | 50 | 50 | 15 | 15 |
-| Placements per branch after symmetry | 348 | 348 | 96 | 96 |
+| | |
+|:---|:---|
+| Energy | 167.641622399270441007391589342289631252… (100 decimals in [theorem/minimizer.json](theorem/minimizer.json)) |
+| Symmetry group | $C_{2v}$, of order four: a rotation by $\pi$ about an axis through one of the points, and the reflections in two planes through this axis |
+| Convex hull | 57 edges and 38 triangular faces |
+| Coordinates | up to $10^{-94}$ in the same file |
 
-Survival gives no evidence that a competing configuration exists.
-In particular, the assignment containing the proposed optimum, 8/0,
-still needs a proof of entry on its remaining exterior.
+## How the proof works
 
-## Verification
+1. **Contact graph.** Two points are in contact if their inner product is at least $.44$. Force balance and positive kernels show that the contact graph of a minimizer is a plane map with few crossings, few quadrilaterals and degrees 4 to 7. It can be completed to a 4-connected triangulation.
+2. **Enumeration.** There are 36,356,611 candidates for this triangulation. Inequalities on the faces exclude all but 25.
+3. **Contact assignments.** For these 25 triangulations, all possible sets of contacts are bounded together. 390, then 63, then 50 possibilities remain, each with an interval for every one of the 210 inner products.
+4. **The last 50 boxes.** Exact certificates with sums of squares on four points at a time show that a configuration in such a box with energy at most that of the candidate lies in one of ten explicit balls.
+5. **The balls.** In each ball the energy is larger, or the configuration equals the candidate. Around the candidate this is a local uniqueness theorem.
 
-Run `WORKERS=14 bash bend/replay.sh extension` in a Worldstream copy with the [strict checkpoint](CHECKPOINT-strict.md) and its compiled kernels. The [handoff](HANDOFF.md) gives the rebuild command. [Hull verification](whole/verified.log), [force and geometric comparisons](bend/verified.log) and [signed energy verification](bend/energy.log) record the three new stages. The top-level `replay.sh` covers an older stage.
+All certificates were found numerically and are checked with integers, rational numbers or interval arithmetic. For part of the leaves in item 3 these are intervals of machine numbers with explicit error bounds ([LEAN.md](LEAN.md), Section 4).
 
-The earlier [balance proof](flux/README.md), [63-row theorem](joint/README.md), [continuous reduction](CONTINUOUS.md) and [geometric census](ADVANCE.md) supply the preceding steps. [Sources](SOURCES.md) and the [baseline](BASELINE.md) describe their inputs. Independent review of the analytic arguments, the plantri 5.8 enumeration and arithmetic checkers remains necessary.
+## Repository guide
+
+| Location | Contents |
+|:---|:---|
+| [PROOF.md](PROOF.md) | All steps with statement, written proof, data and program |
+| [theorem/](theorem/) | Explicit description of the minimizer, with a checker |
+| [structure/](structure/PROOF.md), [geometry/](geometry/PROOF.md), [cover/](cover/COMPLETION.md), [push/structure/](push/structure/PROOF.md) | Properties of minimizers |
+| [advance/](advance/README.md) | Enumeration. [advance/stored/](advance/stored/README.md) has one integer vector for each of 256,386 excluded triangulations |
+| [continuum/](continuum/PROOF.md), [dual21/](dual21/README.md), [prune/](prune/README.md), [coupled/](coupled/README.md), [joint/](joint/README.md) | From 25 triangulations to 63 contact graphs |
+| [core/](core/README.md), [necessary/](necessary/README.md), [flux/](flux/README.md), [strict/](strict/README.md), [crown59/](crown59/README.md), [bend/](bend/README.md) | From 63 contact graphs to 50 boxes |
+| [local/](local/PROOF.md), [bridge/](bridge/README.md), [classification/](classification/README.md), [push/stationary/](push/stationary/README.md), [extend21/](extend21/README.md), [gate/](gate/README.md) | Local theorems |
+| [fourpoint/](fourpoint/PROOF.md) | The last 50 boxes and the balls |
+| [prior/](prior/README.md) | Notes of the 15- and 18-point proofs that are cited |
+| [verification/](verification/README.md) | Logs of the replay from a clean clone |
+
+`CHECKPOINT-*.md` and `HANDOFF-*.md` are the front pages and handoffs of earlier stages. They, and many notes in the folders, were written while the problem was open and say so. [SOURCES.md](SOURCES.md) describes the origin of methods and data.
+
+The proof, the programs and the notes were developed with AI assistance.

@@ -26,7 +26,8 @@ def relabel(box, p):
     return {tuple(sorted((p[i], p[j]))): v for (i, j), v in box.items()}
 
 
-def main(only):
+def main(only, extra=None):
+    """extra: other rows to test instead of the 50 (verify_rows.py); the bound .5 at crossings is proved for the 50 rows only and not used for them"""
     env = [(Q(a, 10**6), Q(b, 10**6)) for a, b in load("envelope.json")["envelope"]]
     data = load("rows.json"); perms = data["permutations"]; cells = load("cells.json")
     unknown = set(only) - {c["name"] for c in cells}
@@ -51,7 +52,7 @@ def main(only):
     word = [tuple(e) for c in data["choices"] for e in c]
     assert word == [(1, 5), (0, 2), (7, 16), (11, 17), (16, 20), (17, 19)]
     cut = Q(44, 100); used = {}; bad = 0; seen = set()
-    for d in data["rows"]:
+    for d in (data["rows"] if extra is None else extra):
         name = "%d/%d" % (d["case"], d["index"]); assert name not in seen and len(d["intervals"]) == 210; seen.add(name)
         box = {e: (Q(a, 10**6), Q(b, 10**6)) for e, (a, b) in zip(pairs, d["intervals"])}
         assert all(env[k][0] <= box[e][0] < box[e][1] <= env[k][1] for k, e in enumerate(pairs)), ("not in D", name)
@@ -59,7 +60,7 @@ def main(only):
         for e, w in contact.items():
             assert (box[e][0] >= cut) if w == "1" else (w == "0" and box[e][1] <= cut), (name, e)
         for e, f in (word[0:2], word[2:4], word[4:6]):
-            if contact[e] == contact[f] == "1":
+            if contact[e] == contact[f] == "1" and extra is None:
                 for x in (e, f):
                     box[x] = (box[x][0], min(box[x][1], Q(1, 2)))
         names = set()
@@ -82,6 +83,8 @@ def main(only):
         used.setdefault(" + ".join(sorted(names)) if ok else "OPEN", []).append(name)
     for k, v in sorted(used.items()):
         print(k, ":", len(v), " ".join(v))
+    if extra is not None:
+        return sorted(n for k, v in used.items() if k != "OPEN" for n in v)
     assert len(seen) == 50
     if bad:
         print("NOT YET: %d of 50 representatives are not covered." % bad); raise SystemExit(1)

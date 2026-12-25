@@ -1,7 +1,9 @@
 # Closing the 50 remaining assignments with four-point certificates
 
 **24 December 2026.** **All 50 assignments that were open on 17 December are closed.** Together with the earlier reduction this completes the computer-assisted proof that the
-known configuration is the unique global minimizer for 21 points. The programs have been replayed from a fresh copy. The mathematics still needs review by people, see Section 6.
+known configuration is the unique global minimizer for 21 points. The programs have been replayed from a clean clone. The mathematics still needs review by people, see Section 6.
+
+This file is the summary. [PROOF.md](PROOF.md) contains the complete argument and the file formats, [../PROOF.md](../PROOF.md) the whole chain.
 
 Notation. \(Y=(Y_0,\dots,Y_{20})\) are unit vectors, \(t_{ij}=Y_i\cdot Y_j\), \(E(Y)=\sum_{i<j}(2-2t_{ij})^{-1/2}\), \(U=167.6416224\),
 P is the trial solution with \(E(P)<U\), \(X_*\) the certified stationary solution next to it, Z the exchange saddle (`bridge/saddle.txt`).
@@ -9,11 +11,11 @@ For a table c: \(d(Y,c)=\min_{O\in O(3)}\|YO-c\|_F\) and \(\delta_c(Y)^2=\sum_{i
 
 ## 1. Statement and proof
 
-**Inputs from the 17 December state** (`~/thomson21-bend-check.VVGg6nCz/Thomson21-bend` on Worldstream, newer than this repository's `HANDOFF.md`).
-Its complete replay `bend/replay.sh all`, from the graph enumeration on, passed in a fresh copy on 24 December ([log](logs/older_chain_replay.log.xz), 2 hours with 6 workers on a busy server).
+**Inputs from the earlier stages** of this repository, stated precisely in [../PROOF.md](../PROOF.md) as Theorem I1 (Part 4) and step 5.6.
+Their complete replay `bend/replay.sh all`, from the graph enumeration on, passed in a fresh copy on 24 December ([log](logs/older_chain_replay.log.xz)) and again from a clean clone on 25 December ([logs](../verification/README.md)).
 
 * (I1) Every global minimizer has a labelling whose products lie in one of 50 boxes. These are the rows listed in `bend/live.json` with the refined intervals of `core/states.py`,
-  copied to [certificates/rows.json](certificates/rows.json) by [mkrows.py](mkrows.py). All of them lie in D. If two contacts of a row cross, both products are below .5
+  copied to [certificates/rows.json](certificates/rows.json) by [mkrows.py](mkrows.py) and compared with them by [verify_rows.py](verify_rows.py). All of them lie in D. If two contacts of a row cross, both products are below .5
   (`bend/README.md`, Section 1).
 * (I2) A global minimizer with \(d(Y,Z)\le.24499\) or \(\delta_Z(Y)\le.6462\) equals \(X_*\) up to an orthogonal map and relabelling (`gate/annulus.py`, `local/PROOF.md`).
 
@@ -104,9 +106,12 @@ eliminated by a matrix inequality. The W and V points are not stationary. They l
     python3 -B fourpoint/verify_cells.py [NAME]        # the cells
     python3 -B fourpoint/independent_check.py [NAME]   # second exact checker, same certificates
     python3 -B fourpoint/verify_cover.py               # coverage of the 50 boxes
+    python3 -B fourpoint/verify_rows.py                # the 50 boxes are those of the earlier stage
+    python3 -B fourpoint/verify_words.py               # the common envelope and the contact words suffice
+    python3 -B fourpoint/tball/base_boxes.py centre=T  # integer proof of the base inequality of a ball
 
-The programs need only this folder and `push/entry/check16.py`, `push/entry/codec.py`, `bridge/saddle.txt`, `push/stationary/second.txt` of this repository. On 24 December all
-checks passed in a fresh directory on Worldstream ([summary](logs/final_summary.log), 11 minutes with 8 workers on a busy server). Lean is not involved, and no program has to be compiled.
+The programs need only this folder and `push/entry/check16.py`, `push/entry/codec.py`, `bridge/saddle.txt`, `push/stationary/second.txt` of this repository, and `verify_rows.py` the files of the earlier stages. On 24 December the
+47 checks of that day passed in a fresh directory on Worldstream ([summary](logs/final_summary.log), 11 minutes with 8 workers on a busy server). On 25 December eleven checks were added: the comparison of the rows, the remark on contact words and the nine base inequalities. Lean is not involved, and no program has to be compiled.
 
 ## 5. How the certificates were found (not part of the proof)
 
@@ -128,6 +133,7 @@ Two reviewers (separate AI agents that were given only the claims and the code) 
   The weaknesses it named in the wrapper scripts are fixed (silent unknown names, counting in `replay.sh`, coverage from the refined rows). Eight of the 17 certificates were made after the review, with unchanged `check4.py` and `check16.py`.
 * *Balls.* The other reviewer re-derived the estimates, compared all coefficients with an independent implementation and searched for counterexamples. No soundness problem was found. The programs now
   check the signs of their constants and the permutation table, and the exploration mode was removed. All nine balls were proved again afterwards.
+  Since 25 December `base_boxes.py` proves the one inequality that these programs test in double precision a second time with integers.
 
 Still open to review by people:
 

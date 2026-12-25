@@ -31,3 +31,6 @@ __pycache__/
 /flux/build/
 /frame/build/
 /radii/proposed/
+
+# Logs of a replay
+/fourpoint/replay/

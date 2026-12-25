@@ -27,7 +27,7 @@ certified ball \(\delta_Z\le.6462\) of `gate/annulus.py`.
 
 The ring cell removes representative 8/7 completely and the part \(t_{1,5}\le.45\) of 8/0, which contains the optimum itself.
 The cells use degree 8 and 35 orbits of four-point clusters. [certificates/cells.json](certificates/cells.json) lists boxes,
-permutations and files. [certificates/replay.log](certificates/replay.log) has the outputs.
+permutations and files. [logs/final](logs/final) has the outputs of the final versions.
 
     python3 -B fourpoint/verify_cells.py            # both cells
     python3 -B fourpoint/verify_diagonals.py
