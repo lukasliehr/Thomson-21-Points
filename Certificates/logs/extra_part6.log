@@ -1,7 +1,0 @@
-inside  squares 0.002240927, through the triples 0.002240914, allowed difference 2.4e-05, left side minus B 0.002737
-inside  squares 0.016145016, through the triples 0.016145004, allowed difference 2.4e-05, left side minus B 0.040029
-inside  squares 0.058847247, through the triples 0.058847241, allowed difference 2.4e-05, left side minus B 0.135987
-inside  squares 0.157420834, through the triples 0.157420831, allowed difference 2.4e-05, left side minus B 0.391923
-outside squares 0.241371883, through the triples 0.241371888, allowed difference 2.4e-05, left side minus B 0.597253
-outside squares 0.351663044, through the triples 0.351663025, allowed difference 2.4e-05, left side minus B 0.881528
-PASS the formulas of Nrr agree with a direct evaluation

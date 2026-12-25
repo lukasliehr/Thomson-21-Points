@@ -1,4 +1,0 @@
-PASS two common neighbours on the same side are adjacent, 11 intervals
-PASS products with three and with four common neighbours, 13 intervals
-PASS lower bounds for the products by the number of faces around the common neighbours
-PASS two adjacent common neighbours: product above -.696, and above -.707 with a pentagon

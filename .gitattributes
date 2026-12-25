@@ -1,4 +1,4 @@
-# Checksums refer to the bytes of the files.
+# Every file is stored and checked out byte for byte: Certificates/MANIFEST.sha256 binds the Lean modules by their bytes.
 * -text
-*.xz binary
-*.gz binary
+*.pdf binary
+*.xz binary -delta

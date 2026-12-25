@@ -1,6 +1,0 @@
-PASS H = 0, 1 isolated common neighbours: product below .388, found .387466
-PASS H = 0, 2 isolated common neighbours: product below .334, found .333963
-PASS H = 0, 3 isolated common neighbours: product below .306, found .305034
-PASS H = 1, 1 isolated common neighbours: product below .398, found .397042
-PASS H = 1, 2 isolated common neighbours: product below .351, found .350140
-PASS H = 1, 3 isolated common neighbours: product below .325, found .324261

@@ -1,4 +1,0 @@
-completion 3: 779 impossible combinations, 1258 sets of changes, 422 after single exclusions, 214 up to symmetry
-completion 7: 79 impossible combinations, 288 sets of changes, 151 after single exclusions, 83 up to symmetry
-completion 8: 466 impossible combinations, 903 sets of changes, 314 after single exclusions, 93 up to symmetry
-PASS 390 contact assignments are left: 3190 leaves (H:116 L:3074), smallest value 6.269e-07, cpu 631 s, wall 92 s

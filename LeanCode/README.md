@@ -1,115 +1,94 @@
 # LeanCode
 
-**There is no Lean code yet.** This folder is the place for the verification in Lean 4. This file contains the plan: the statement, the list of what has to be proved, what can be taken from the [proof for 18 points](https://github.com/lukasliehr/Thomson-18-Points), and which steps are difficult.
-
-Read first [AnalyticArguments/README.md](../AnalyticArguments/README.md) with the table of all steps, then the part on which you work. The programs in [Certificates](../Certificates) are the reference for every finite claim. They are short, and their first lines state what they prove.
-
-## 1. The statement
-
-The theorem should have the form of `thomson_18_points` in the showcase file for 18 points. Let $e_3$ be the axis of the minimizer and $x_1=0$, $x_2=0$ the two mirrors. A configuration with these symmetries and with the orbits of the minimizer depends on ten real numbers.
-
-| Points | Form | Parameters |
-|---|---|---|
-| 17 | $(0,0,1)$ | |
-| 6, 16 – 13, 15 – 0, 2 | $(0,\pm\sqrt{1-z^2},z)$ | one height $z$ for each orbit |
-| 7, 20 – 12, 14 – 1, 5 | $(\pm\sqrt{1-z^2},0,z)$ | one height $z$ for each orbit |
-| 8, 10, 11, 19 | $(\pm x,\pm y,\sqrt{1-x^2-y^2})$ | $x,y$ |
-| 3, 4, 9, 18 | $(\pm x,\pm y,-\sqrt{1-x^2-y^2})$ | $x,y$ |
-
-So the theorem states: there are ten real numbers within $10^{-90}$ of given decimal numbers such that the configuration is the unique minimizer up to orthogonal maps and relabelling, its symmetry group consists of the four maps $(\pm x_1,\pm x_2,x_3)$, its convex hull has the 57 edges and 38 triangles of the list, and $E_0\lt E(X)\lt E_0+10^{-100}$. All numbers and lists are in [minimizer.json](../Certificates/minimizer/minimizer.json), with 95 decimals.
-
-## 2. Method
-
-As for 18 points: a checker is a function with values in `Bool` on natural numbers or integers. A certificate is accepted by `check data = true := by decide +kernel`, and a soundness theorem turns this into a mathematical statement. No `native_decide`, no `sorry`, no further axioms. The repository for 18 points uses Lean 4.33.0. Suggested layout, the same as there:
+The Lean code of the verification: the checkers with their soundness theorems, the search over the
+triangulations, and the analytic part of the proof. The folder is the source directory of three
+Lake libraries; the module `T21.End` is the file `T21/End.lean`.
 
 | Path | Contents |
-|---|---|
-| `Showcase.lean`, `lakefile.toml`, `lean-toolchain` | statement and project files |
-| `LeanCode/T21/` | definitions, analytic part, checkers, soundness theorems |
-| `Certificates/T21/` | Lean modules with data, stored as `.lean.xz`, written by programs from the files that are already there |
+| --- | --- |
+| [T21](T21) | The proof of the theorem for 21 points. The folder holds 495 modules with 70,338 lines: definitions, soundness theorems and the analytic arguments. All modules lie in this one folder, and the name of a module begins with the name of its topic; the table below lists the topics. The 5,283 data modules of the certificates are modules of the same library. They are stored in [Certificates](../Certificates), and [Certificates/unpack.py](../Certificates/unpack.py) writes them into this folder. |
+| [CAP](CAP) | Checkers and soundness theorems that are not specific to twenty-one points, from the library Lean4CAP: packed arithmetic (`Core`), interval arithmetic (`Interval`) and positive semidefinite matrices (`PSD`). 12 files with 2,622 lines. |
+| [CAPNumeral](CAPNumeral) | Two elaborators: the notation `hex% "…"` for large natural numbers, and `unroll%`, which writes a checker as a fixed program without its loops. The kernel checks every statement about the numbers and the equality of the two programs. |
 
-## 3. Analytic statements
+The proof ends in [Showcase_WithProofs.lean](../Showcase_WithProofs.lean), which derives the
+theorem `Thomson21.thomson_21_points` from two theorems of the library: `T21.thomson21` of
+[T21/End.lean](T21/End.lean), which contains the critical point, the unique minimizer, its energy
+and its symmetry group, and `T21.Shape.polyhedron` of
+[T21/ShapePolyhedron.lean](T21/ShapePolyhedron.lean) on the convex hull.
 
-The last column names the files of `LeanCode/T18` for 18 points that treat the same or a similar statement.
+A checker is a function with values in `Bool` that computes with natural numbers and integers. A
+certificate is accepted by a theorem `check data = true := by decide +kernel`, which the Lean
+kernel proves by evaluating the checker; the soundness theorem of the checker turns this into a
+mathematical statement. The elaborators `hex%`, `hexb%` (in `HexBig`) and `packed` (in `GenText`,
+`GenTextU`, `GenTextUW` and `GenWText`) only write number literals and definitions, which the kernel
+checks like every other term. No file uses `native_decide`, `sorry` or an additional axiom.
 
-| | Statement | Proof | 18 points |
-|---|---|---|---|
-| A01 | A minimizer exists and satisfies the equations of equilibrium | [Part 1](../AnalyticArguments/part1_minimizers.md), Setting | `Minimizer`, `Stationary`, directly |
-| A02 | The matrices $(P_l(t_{ij}))$ are positive semidefinite. Degrees up to 20 occur | Part 1, §2 | `Thomson18.Zonal.C01_coefficients`, up to degree 24 |
-| A03 | Rooted forms with the kernels $Q_k$, orders $k\le14$ | Part 1, §2 | the three-point bound in `CAP`, `Anchors…` |
-| A04 | Force identities, multiplied by functions of the products | Part 1, §2 | `Anchors…`, `Marked…` |
-| A05 | Two or three marked points: steps 1.2, 1.3, 1.10 | Part 1, §§3, 4, 10.3 | `Anchors…`, `Marked…` |
-| A06 | The energy as a sum over triples in classes: steps 1.5, 1.7, 1.8, 1.10 | Part 1, §§6, 8, 10.1 | `GraphBounds…`, `DrawingCount…` |
-| A07 | Crossing contacts: 4-cliques, inequality (4), the estimate with twelfth powers | Part 1, §§5, 6, 10.2, [Part 3](../AnalyticArguments/part3_contact_graphs.md), §7 | `Thomson18.Crossing…` in part |
-| A08 | The plane map $R$: faces, Euler's formula, 3-connectivity | Part 1, §7 | `Drawing…`, `CountFinish` |
-| A09 | The completion $T$, step 1.9 | Part 1, §9 | the completion of quadrilaterals in `Drawing…`. The normals and the bound for the added diagonals are new |
-| A10 | Pairs that are no edges of $T$ | Part 1, §10 | new in most parts |
-| A11 | The two inequalities at an edge | Part 1, §11 | new |
-| A12 | Every 4-connected triangulation with 21 vertices and degrees 4 to 8 is in a generated list | [Part 2](../AnalyticArguments/part2_enumeration.md), §2 | `DrawingEmbed…`: generation from the octahedron by splittings of vertices |
-| A13 | The family inequality | Part 2, §4 | the Legendre part in `Global…`, the rest is new |
-| A14 | The rules for intervals | Part 3, §1 | `Strong…` in part |
-| A15 | The leaf inequalities, with the quadratic form in the angles and the balance of forces | Part 3, §2 | new |
-| A16 | The comparison near a table, the local theorem, the balls | [Part 5](../AnalyticArguments/part5_balls.md) | `Gap…`, `Matrix…`, `LocalResult` for one stationary configuration |
-| A17 | The certificates of the cells | [Part 6](../AnalyticArguments/part6_cells.md), §1 | `Labelled…`, `CAP/Wsos`. Clusters of four points are new |
-| A18 | Symmetry group, convex hull, decimal places | Part 5, §3.2 | `Geometry…`, `Height…`, `Candidate` |
-| A19 | The conclusion from (I1) and (I2) | Part 6, §4 | `Equality`, `Conclusion` |
+A few comments name a program or a file in `work/…` that was used to write a part of the module. These
+programs are not part of the repository and are not needed, because the kernel checks everything
+that the modules state.
 
-## 4. Finite claims
+## The modules of T21
 
-"Time" is the approximate processor time of the programs in this repository. They are compiled C++ or use FLINT, except for certificate.py. A checker that runs in the kernel of Lean is slower by several orders of magnitude, so the large entries need better certificates.
+The sections are those of
+[AnalyticArguments/analytic_arguments.pdf](../AnalyticArguments/analytic_arguments.pdf). The
+second column gives the number of the modules that are stored in this folder.
 
-| Steps | What the checker computes | Amount | Time |
-|---|---|---|---|
-| 1.2, 1.3 | Signs of polynomials in two chords and one product | 8,267 boxes | 30 s |
-| 1.4 | Positive definiteness of 3 matrices of order 4 and 3,072 of order 10 | | 1 s |
-| 1.5, 1.7, 1.8, 1.10 (`power_sum.py`) | Polynomials of degree at most 24 in three variables on the domain with nonnegative Gram determinant | 581,263 boxes with up to $25^3$ coefficients | 2 min |
-| 1.10 (`gap.py`) | The same with degree 59: five polynomials for all triples, and four for the triples with a marked pair | **27.7 million boxes**, and 13,258 boxes | 3 min |
-| 1.10 (`transfer.py`) | Inequalities between five or six products, in integers | 9,372 boxes | 3 s |
-| 1.10 (`isolated.py`, `span.py`) | Lower bounds for angles on a grid of products, and min-plus products of matrices | matrices of order up to 330 | 12 s |
-| 2.1 | 35 minima in three variables with angles and square roots. The same on $20^3$ parts of the domain for all triples of degrees, for step 2.3 | table with $96^3$ nodes | 1 min |
-| 2.2 | Enumeration | **36,356,611 triangulations** | with 2.3 |
-| 2.3 | Minima of integer tables with $20^3$ entries for each face, four rounds | 535,799 triangulations | 6 min |
-| 2.4 | For each triangulation 38 minima in three variables and 153 in one | **256,386 triangulations**, $1.4\cdot10^{11}$ nodes | 25 min |
-| 2.5, 2.6 | The same with $96^3$ nodes and implications between contacts | 2,343 vectors | 27 min |
-| 2.7, 3.9, 4.4 | Interval bounds in integers and relabellings | 25 cases, 63 rows | 1 min |
-| 3.3 – 3.7, 4.1 – 4.7 | Tightening of intervals at the nodes of trees, one inequality at each leaf | 28,454 leaves | 92 min |
-| 3.8 | An inequality in two variables, in integers | 22,196 boxes | 1 s |
-| 5.1, 5.3, 5.4 | Polynomial matrices of order 57 in three variables, positive definite at the nodes of a grid. Norm bounds | 50,162 matrices of order 57 | 75 min |
-| 5.3, 5.4 | Positivity of nine polynomials of degree 32 in three variables, with integers. The subdivisions are stored | 10,609 boxes | in the line above |
-| 5.2 | Automorphisms of a graph, signs of determinants, one sum of 210 square roots | | 1 s |
-| 6.1, 6.2 | Expansion of polynomials with rational coefficients, sums of absolute values | 17 certificates, 327 MB | 10 min |
-| 6.3 | Comparison of rational end points | 55 boxes, 19 cells | 1 s |
+| Modules | Number | Topic |
+| --- | ---: | --- |
+| `Model`, `Minimizer`, `Stationary` | 3 | Sections 3 and 4. Configurations, the energy and the family $X(p)$ (`T21.conf`); existence of a minimizer (`T21.exists_minimizer`) and the equations of equilibrium (`T21.stationary_of_minimizes`). |
+| `RefCheck…`, `RefGroup`, `RefJet`, `RefKernel`, `RefMain`, `RefPairs`, `RefPoint`, `RefRoot`, `RefStat`, `RefStatement`, `RefSym` | 16 | Sections 4 and 18. The critical point with 100 decimal places (`T21.S06_proof`), the inner products of $X$ (`T21.Ref.pairs`) and its symmetry group (`T21.Critical.symmetries`). |
+| `Lift…`, `End…` (without `End`) | 10 | Section 5. A minimizer whose distance from $X$ is at most $1/25$ is congruent to $X$ (`T21.Ref.end_ball`), with the checker for this comparison. |
+| `Harmonic`, `Zonal…` | 5 | Section 6. Legendre polynomials, the addition theorem for spherical harmonics, and the lower bounds for sums over all pairs of points (`T21.series_pairs`). |
+| `Two…` | 70 | Sections 6 and 7. Bounds with marked points: the least distance (`T21.Two.s07`), contacts are edges of the hull (`T21.Two.s11`), and the distance of the supporting planes from the centre (`T21.Two.s19`), with the checkers for these inequalities. The files `TwoIn…` and `TwoS15` show that every cycle of three edges is a face (`T21.Two.s15`). |
+| `Hull…` (without `HullCert…`, `HullAll`, `HullLeft`, `HullPlug`), `Geometry…`, `Global…`, `Physical…`, `Mask` | 53 | Section 7. The convex hull as a triangulation of the sphere: faces, cyclic order of the neighbours, angle sums and Euler's formula. |
+| `Fan…` | 16 | Section 7. An edge and the two points opposite to it (`T21.S23_of`, `T21.S24a_of` and `T21.S24c_of`), with an energy bound for long edges (files `FanLong…`). |
+| `Face…` | 38 | Section 8. The energy bound for a fixed triangulation (`T21.Face.hull_bound`), and the lower bounds for the function of one face on a grid. |
+| `Class…` (without `ClassLam…`, `ClassOpen` and `ClassGlue`), `Eight…` | 21 | Sections 9 and 10. The energy bound for all triangulations with given numbers of vertices of each degree: no vertex has degree eight or more (`T21.C8.seven`), and all classes are excluded except the 15 of the list `T21.srch7` (`T21.certs`, `T21.cover`). |
+| `Gen…` | 54 | Section 11. The search over the triangulations of a class with its soundness theorems (`T21.Gen.runs_sound` and, with four budgets at a time, `T21.GenW.runs_sound`). |
+| `HullCert…`, `HullAll`, `HullLeft`, `HullPlug`, `ClassOpen`, `ClassGlue` | 33 | Section 12. The bounds for a single triangulation: the test with nine labels (`T21.HC9.nine_none`), prices for the edges (`T21.HC1.no_hulls`), and trees over the sets of long edges (`T21.HC1.tree_sound`). `HullLeft` lists the 130 triangulations that the first test leaves, and `HullPlug` excludes all but three of them (`T21.hulls_rest`). |
+| `One…`, `Cov…`, `Near…` | 39 | Sections 12 and 13. Pieces, which are bounds for one triangulation under conditions on its inner products (`T21.One.near_sound`), and the covers that combine them. A minimizer with one of the three last triangulations lies in one of the 20 boxes of the list `T21.Dom.all` (`T21.Near.near`). |
+| `Quad…` | 23 | Section 14. The four-point certificates: the theorem without the kernel (`T21.Quad.master`), the checker with its soundness theorem (`T21.Quad.cert_fin`), and the result for all boxes (`T21.Quad.quad`). |
+| `Ball…`, `CellEntries`, `CellEntryBase`, `CellStart…` | 13 | Sections 15, 16 and 17. The ten tables (`T21.Glue.T`), the way from a box into a ball (`T21.Glue.entry`), the first comparison with a table (`T21.Start.start_all`), a ball from its cells (`T21.Start.ball_of_leaves`), and the ten balls together (`T21.ball_all`). |
+| `RefAlign…`, `RefCert…`, `RefDuel`, `RefForce`, `RefKind`, `RefPoly`, `RefSlot…`, `RefTab…`, `RefXyz`, `TabClose` | 23 | Sections 5 and 16. The comparison of a configuration in equilibrium with a table: alignment by an orthogonal map (`T21.Ref.align`), the formula for the energy from the forces (`T21.Ref.force_alone`), and the certificate with its soundness theorem (`T21.Ref.Cert.TabOk.near`). |
+| `Cell…` (without the files above), `Rgn…`, `ClassLam…`, `PackPsd…`, `U…` | 67 | Section 16. The cells of a ball: the quadratic lower bound of the energy in a region (`T21.Ref.Cell.reg_sound`), the inequality for one pair of points (`T21.Ref.Lam.cls_ok`), definite matrices without a stored factor (`T21.Pd.pd_sound`), and the steps that make a cell smaller. The files `U…` prove that the checker without loops is equal to the original one. |
+| `ShapeDefs`, `ShapePolyhedron` | 2 | Section 19. The definitions of the statement that concern the polyhedron, and the faces of the convex hull (`T21.Shape.polyhedron`). |
+| `Interface`, `Basics`, `KnownAll`, `Rows`, `Main`, `OfBall`, `End`, `HexBig`, `Lib` | 9 | Sections 2 and 17. The statements that connect the parts, and the assembly of the proof (`T21.known`, `T21.thomson21_of`, `T21.thomson21_of_ball`, `T21.thomson21`). `HexBig` reads very long numerals, and `Lib` lists the modules of Mathlib that the library imports. |
 
-## 5. Difficult points
+## The labels of the points
 
-1. **The enumeration (A12, 2.2).** plantri generates 136,610,879 4-connected triangulations with 21 vertices, and 36,356,611 of them have degrees up to 8. For 18 points the Lean proof generates 421,525 triangulations. 98.5 per cent of the 36 million are excluded by the inequality 2.1, which depends only on the degrees of the vertices of each face. A generation in Lean should use such a condition as early as possible.
-2. **The minima over faces (A13, 2.4).** The table method visits $24^3$ nodes for each face. The vectors are complete certificates, so another method for the lower bounds may be used, for example an adaptive subdivision, or a cheaper inequality without angles that excludes most of the triangulations first. For 18 points a bound with five Legendre polynomials excluded 2.3 million graphs.
-3. **`gap.py`.** 27.7 million boxes for five polynomials. A sum of squares certificate as in Part 6 or a finer choice of intermediate values $t_0$ would be smaller.
-4. **Machine numbers.** The 3,375 leaves of the kinds Q, P and T are checked with intervals of double precision numbers ([leaf_interval.cpp](../Certificates/kernels/leaf_interval.cpp)). A formal proof has to repeat these inequalities with integers. The coefficients of the leaves are integers already. The smallest bounds are about $5\cdot10^{-8}$ above zero.
-5. **Topology.** Steps 1.6 and 1.9 are written arguments about arcs on the sphere, plane maps and hulls.
+The statement of [Showcase.lean](../Showcase.lean) numbers the points by layers, and the library uses
+other labels. The file [Showcase_WithProofs.lean](../Showcase_WithProofs.lean) contains the translation
+(`label` for the points and `param` for the ten parameters):
 
-## 6. What is computed by the programs and not stored
+| Point in `Showcase.lean` | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Point in the library | 17 | 6 | 16 | 20 | 7 | 8 | 19 | 10 | 11 | 14 | 12 | 15 | 13 | 18 | 9 | 4 | 3 | 0 | 2 | 1 | 5 |
 
-* The tables of nodal values for the family inequality and the leaves. [tables.py](../Certificates/kernels/tables.py) computes them. The table with $20^3$ entries for every triple of degrees, which step 2.3 uses, comes from [degrees.py](../Certificates/part2_enumeration/degrees.py). A formal proof has to show that all these numbers are lower bounds.
-* The subdivisions of boxes in Part 1 and in the leaves of the kinds Q, P and T.
-* The prices at the nodes of a leaf with a positive `cap`. They follow from 40 rounds of a deterministic integer program, `balance` in [leaf.cpp](../Certificates/kernels/leaf.cpp), and can be exported from it.
-* The boxes at the nodes of the trees. They follow from the first box by `Domain.refine` in [boxes.py](../Certificates/kernels/boxes.py).
-* Symmetries of graphs and the finite lists in steps 2.6 and 3.4.
+| Parameter in `Showcase.lean` | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Parameter in the library | 4 | 5 | 6 | 7 | 8 | 9 | 2 | 3 | 0 | 1 |
 
-None of this depends on the processor.
+The stored lists of triangulations number the vertices in their own way, and the theorems relabel the
+points.
 
-## 7. Shortcuts
+## Names in the comments
 
-* **Part 6 does not need the individual intervals of the 55 boxes.** Let $\mathcal D$ be the box of [envelope.json](../Certificates/part6_cells/envelope.json). It is enough to know that a minimizer has a labelling with all products in $\mathcal D$, with the 54 common contacts, with no other contacts than the six variable diagonals, with one of the 32 contact words of the rows, and with both products below $.5$ at a crossing. `cover.py --words` checks this for 45 of the 64 possible words.
-* All 63 boxes of step 4.4 lie in $\mathcal D$, and their contact words are among the 45. So steps 4.5 and 4.6 would be superfluous if the bound $.5$ at the crossings were proved for the eight rows 3/40, 3/77, 3/123, 3/155, 7/2, 7/17, 7/57 and 8/71 as in step 4.7.
-* The cells and balls (Parts 5 and 6) are statements about all configurations in a region. They need neither the completion nor the equations of equilibrium, so they can be verified first and independently of Parts 1 to 4.
+The comments of the files use the following names.
 
-## 8. Where to start
-
-1. The statement and the definitions, from the files `Basic` and `Showcase` for 18 points.
-2. Part 6: the soundness theorem A17 and a checker for the certificates. It is pure polynomial arithmetic with rational numbers, and [certificate.py](../Certificates/part6_cells/certificate.py) is a complete description.
-3. Part 5: the comparison near a table. The integer test of the soft polynomials (`least` in [ball.py](../Certificates/part5_balls/ball.py)) can be taken over as it is.
-4. Part 1 with the checkers for 18 points.
-5. In parallel, a study of the enumeration, because it decides about the form of Part 2.
-
-The programs that found the certificates are in the history of this repository, see [the main README](../README.md#earlier-work). They are useful if a formal proof needs certificates of another shape. The working rules are in [AGENTS.md](../AGENTS.md).
+| Name | Meaning |
+| --- | --- |
+| `S06`, `S07`, …, `S24c` | The statements that connect the parts of the proof, defined in [T21/Interface.lean](T21/Interface.lean) and [T21/RefStatement.lean](T21/RefStatement.lean). The text uses the same names. |
+| `A02` to `A41`, `C01`, `D03` to `D06` | The numbers of the analytic lemmas, the certificates and the definitions in an earlier version of the text, called the blueprint in the comments. In the names of the search, `C00`, `C10`, … are classes: see below. |
+| the reference configuration, the critical configuration, the reference hull | The configuration $X(p)$ of the theorem at the critical point, and the triangulation that is its convex hull. |
+| contact, long, short | Two points are in contact if their distance is at most $1.02$. An edge of the convex hull is short if its end points are in contact, and long otherwise. |
+| hull, row | A hull is a triangulation of the sphere with 21 vertices, the convex hull of a minimizer whose faces are cut into triangles. A row is a hull that is stored as one number, the adjacency matrix of its edges. |
+| class | The set of the triangulations with $n_4$ vertices of degree four and $n_7$ vertices of degree seven. The digits in the name of a module are these two numbers: `GenK42` and `GenC42` treat the class with $n_4=4$ and $n_7=2$. In the files `ClassLam…`, `ClsList…` and `Rgn…` a class is a set of parameters in the inequality for a pair of points. |
+| word, star, letter | The letter of a vertex is its degree minus four, and the word of a vertex is the cyclic sequence of the letters of its neighbours. A star is a vertex with its neighbours. |
+| token, unit | A token is one step of a stored search, and a unit is a part of a search that is checked in one theorem. |
+| piece, frame | A piece is an energy bound for one triangulation under conditions on the inner products. The pieces of a triangulation share a frame, the data that do not depend on the piece. |
+| `0NN`, `1rS_b`, `R2P0X`, … | The names of the 20 boxes. |
+| table, `Z`, `T`, `W1`, `W2`, `V1`, …, `V6` | The ten explicit configurations, in the order in which their balls are treated. |
+| region, cell, leaf | A ball is divided along three directions into cells, which are also called leaves. A region is a set of cells that share one quadratic lower bound of the energy. |
+| open, `T21.Open` | Some comments call the hypotheses of an intermediate theorem open. All of them are proved: [T21/End.lean](T21/End.lean) inserts the proofs and has no hypothesis. |
+| `Hull27` | The name of a namespace with general lemmas on the triangulation of the hull. Its statements are for 21 points. |
+| `work/…` and other programs and files | The programs that computed the certificates and wrote the data modules, and their inputs. They are not part of this repository, and nothing in the verification depends on them. |

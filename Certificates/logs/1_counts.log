@@ -1,3 +1,0 @@
-PASS degrees 4 to 7
-PASS H <= 1, m >= 50, n_4 + n_7 <= 8
-PASS m - 2q >= 50, H + q <= 5, m - 3q >= 47; 347515 boxes
