@@ -387,7 +387,7 @@ more, in about 18.6 hours of CPU time, and accepted all of them.
 
 An earlier computer-assisted proof of the theorem, with programs that verify its own certificates,
 preceded the formalization. It is in the repository
-[Thomson-21-Points](https://github.com/lukasliehr/Thomson-21-Points) of Lukas Liehr. It starts from a
+[Thomson-21-Points](https://github.com/lukasliehr/Thomson-21-Points/tree/dde7179dc437aa8aecfa7c821d581a8878a93146) of Lukas Liehr. It starts from a
 list of 36,356,611 triangulations, which a program generates, and excludes all but 25 of them. The Lean
 proof does not use this list or any of the programs: the search in the kernel of Lean takes its place.
 The end of the proof follows the earlier one: it leads from the last triangulations to boxes and then to
