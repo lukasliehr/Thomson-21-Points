@@ -1,0 +1,2 @@
+NLL : E + quadratic terms >= 167.640792076576, quadratic terms matched to 7.6e-15, margin 0.000600635, 332 cluster orbits, 40 s
+PASS NLL: Y in D, -1 <= t(0,2) <= 0.44, -1 <= t(1,5) <= 0.44, -1 <= t(10,17) <= 0.44, -1 <= t(16,20) <= 0.44, 0.44 <= t(6,20) <= 1, 0.44 <= t(6,7) <= 1, -1 <= t(7,16) <= 0.44, -1 <= t(8,17) <= 0.44, E(Y) <= U ==> Y lies in one of the 3 listed certified balls (W2, saddle, second)

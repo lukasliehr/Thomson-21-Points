@@ -1,0 +1,23 @@
+0.0 Constants R=.225 gamma=12 alpha=.022 reserve=.001 step=.02
+Verified spanning and transverse curvature
+15.1 certified balls near the centre [('Z', 0.2447), ('Z', 0.4383), ('Z', 0.4383), ('T', 0.4447), ('T', 0.2432), ('T', 0.2432), ('T', 0.4447)]
+18.0 base polynomial of degree 32 coefficient error 2.7e-17, rounding allowance 3.7e-08
+18.5 base polynomial positive outside the certified balls: boxes 612 covered 384 smallest lower bound 3.81e-05
+18.6 Checked the reduced polynomial and corrections.
+69.4 Checked quadratic tails.
+117.3 Checked cubic tails.
+117.8 Maximum scalar loss [0.014759290601452151258798581750885337 +/- 4.19e-37]
+119.3 Verified quartic inertia.
+123.7 Eliminating transverse products.
+204.0 Collecting the matrix polynomial.
+207.5 Second derivative bound [45.805888308111805711620008472696488 +/- 5.73e-34] interpolation error [0.006870883246216770856743001270904473 +/- 2.67e-37] nodal threshold [0.65213017384766892211554158302178981 +/- 7.94e-36]
+208.0 Checking 6756 grid matrices.
+223.6 Through node 1024
+239.4 Through node 2048
+256.4 Through node 3072
+272.1 Through node 4096
+288.0 Through node 5120
+304.1 Through node 6144
+314.9 Verified matrix lower bound throughout the ball.
+314.9 PASS. Every configuration at aligned distance at most [0.22499000000000000000000000000000000 +/- 4.93e-37] from the centre has energy above U or lies in a certified ball about a copy of Z or T.
+314.9 PASS. Off-diagonal Gram distance from the centre up to [0.59316339967340232019015709287932071 +/- 7.31e-36] suffices.
