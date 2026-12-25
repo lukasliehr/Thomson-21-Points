@@ -1,0 +1,6 @@
+triangulation 0, 24 nodes: S = 0.02623, formula 0.09552, difference 0.06929
+triangulation 1023, 24 nodes: S = 0.00177, formula 0.07550, difference 0.07373
+triangulation 2047, 24 nodes: S = 0.05837, formula 0.11987, difference 0.06151
+triangulation 3071, 24 nodes: S = 0.05448, formula 0.13302, difference 0.07854
+triangulation 4095, 24 nodes: S = 0.03095, formula 0.10428, difference 0.07333
+PASS the integer values are below the formula

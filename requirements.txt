@@ -1,6 +1,0 @@
-# Python 3.12 packages for the verification, tested versions. python-flint 0.8.0 contains FLINT 3.3.0.
-# The hashes of the interval tables in continuum/kernel.py belong to this version of python-flint.
-python-flint==0.8.0
-numpy==2.5.5
-gmpy2==2.3.2
-# Only for the programs that searched for certificates: scipy==1.18.1 cvxpy==1.9.3 clarabel==0.11.1

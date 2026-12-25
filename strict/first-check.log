@@ -1,4 +1,0 @@
-Checking strict.xz d80b2ab274fddbd00ceb08b89453372f3986426c13e206a7f420464d718d6f28
-PASS (3, 155) 909 [('adaptive', 361), ('angular', 24), ('grid', 434), ('lift11', 90)] positive excess in trillionths 152356
-PASS (8, 70) 966 [('adaptive', 344), ('angular', 47), ('grid', 364), ('lift11', 211)] positive excess in trillionths 501586
-PASS 1875 strict bounds in 2 complete assignments, CPU 416.16 wall 86.08

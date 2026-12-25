@@ -1,7 +1,0 @@
-../../../census/plantri58.tar.gz: OK
-PASS geometry 24 192
-24 9060 [3281 8875 1668]
-PASS geometry 36 256
-36 21525 [12510 30243  3903]
-PASS geometry 66 512
-66 74790 [ 85807 188429  13260]

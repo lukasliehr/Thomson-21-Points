@@ -1,2 +1,0 @@
-PASS pivot 8 14 cap .629 slope .075 angular deficit [0.0002268352 +/- 1.50e-11] derivative above [0.002581478 +/- 1.55e-10] intervals 13
-PASS pivot 3 12 cap .658 slope .057 angular deficit [0.0005855109 +/- 2.07e-11] derivative above [0.02233571 +/- 1.70e-9] intervals 9

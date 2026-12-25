@@ -1,5 +1,0 @@
-PASS 39 common contact inputs in all branch labels, three tables to 1e-95
-Transported rows 504 distinct T,G lists 424
-Distinct contact strings 127 on [(0, 2), (1, 5), (6, 7), (6, 20), (7, 16), (8, 17), (10, 17), (11, 17), (16, 20), (17, 19)]
-PASS exterior (8, 14) pivot [440000, 619000] orbit floors [440000, 536125]
-PASS exterior (3, 12) pivot [440000, 648000] orbit floors [440000, 440000]

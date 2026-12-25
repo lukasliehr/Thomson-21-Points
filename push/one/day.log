@@ -1,4 +1,0 @@
-version 3d7d1e17891d3879346e066c6a8d35dd36d9202502c13a6d916643810cfe082c min-max-degree 7 shards 1 mode resume
-shard 0 stage 1 n 18337 remaining 13726 cached 0 CPU search 327.4624 check 91.1661 wall 88.1892
-shard 0 stage 2 n 13726 remaining 4823 cached 0 CPU search 623.9536 check 161.2847 wall 204.2800
-shard 0 stage 3 n 4823 remaining 2650 cached 0 CPU search 562.2707 check 374.3578 wall 151.3326

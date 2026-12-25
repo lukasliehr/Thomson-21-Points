@@ -1,4 +1,0 @@
-PASS 21 contacts and five planar pairs, 31 torque tests
-PASS retained vectors to 1e-70 and trial bound bridge/saddle.txt 0.968988347478651
-PASS retained vectors to 1e-70 and trial bound local/reference.txt 0.967379546649673
-PASS reference box, all 31 perturbations rejected, wide input finite

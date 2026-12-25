@@ -1,8 +1,0 @@
-PASS 60 domains after polar projection
-PASS all 42 contact triangles, support heights > .81338, at most two below or equal to .81815
-PASS exterior branch 0 near nonempty projected rows 264
-PASS exterior branch 0 middle nonempty projected rows 264
-PASS exterior branch 0 outer nonempty projected rows 458
-PASS exterior branch 1 near nonempty projected rows 264
-PASS exterior branch 1 middle nonempty projected rows 264
-PASS exterior branch 1 outer nonempty projected rows 480

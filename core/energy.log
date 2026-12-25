@@ -1,9 +1,0 @@
-Checking delta.xz 9ad3993538ba374ac37414b8b6ddd1e5bd56c63b109fd3cab2772ed7694e5683
-Checking signed.xz 594e6b0c48fad1072c80a91fd02e8b5e2742a85cf9a8642aaa43f4730939bbd2
-PASS 3548 old leaves, 1047 substitutions, 3755 final comparisons
-Leaf counts by method [('adaptive', 148), ('angular', 845), ('fine', 52), ('grid', 2710)]
-Case 3 rows 27 leaves 1745 weakest ('167.6300228747', 10, '001111111111', 118)
-Case 7 rows 12 leaves 345 weakest ('167.6300205632', 8, '00110', 27)
-Case 8 rows 24 leaves 1665 weakest ('167.6300139608', 27, '1100111', 47)
-PASS minimum strictly above 167.6300139608
-CPU 597.35 wall 64.84

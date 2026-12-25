@@ -1,8 +1,0 @@
-version 19a35c83cef19e932949b53d9a29db3af0f154d7fc340e8933a9a677b6468376 min-max-degree 7 shards 1 mode resume
-shard 0 stage 1 n 10000 remaining 1688 cached 0 CPU search 129.4703 check 34.0170 wall 57.0563
-shard 0 stage 2 n 1688 remaining 123 cached 0 CPU search 73.0362 check 18.4797 wall 28.6809
-shard 0 stage 3 n 123 remaining 40 cached 0 CPU search 14.0787 check 9.8359 wall 9.5254
-version 19a35c83cef19e932949b53d9a29db3af0f154d7fc340e8933a9a677b6468376 min-max-degree 7 shards 1 mode resume
-shard 0 stage 1 n 10000 remaining 181 cached 0 CPU search 124.1268 check 34.2188 wall 55.1825
-shard 0 stage 2 n 181 remaining 3 cached 0 CPU search 7.9775 check 2.1488 wall 2.6396
-shard 0 stage 3 n 3 remaining 2 cached 0 CPU search 0.3617 check 0.2880 wall 0.5766

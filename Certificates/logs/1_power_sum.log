@@ -1,0 +1,3 @@
+PASS sum of twelfth powers below 2.081, 48498 boxes
+PASS sum of twelfth powers below 1.696 with a pentagon, 141070 boxes
+PASS omitted diagonals below .5458 and .5345, retained diagonals below .6594 and .6353

@@ -1,2 +1,0 @@
-1rN-a : E + quadratic terms >= 167.640028874166, quadratic terms matched to 6.6e-15, margin 0.000342478, 630 cluster orbits, 64 s
-PASS 1rN-a: Y in D, -1 <= t(0,2) <= 0.44, 0.44 <= t(1,5) <= 0.5, -1 <= t(10,17) <= 0.5, -1 <= t(11,17) <= 0.5, -1 <= t(16,20) <= 0.44, -1 <= t(17,19) <= 0.44, 0.44 <= t(6,20) <= 1, 0.44 <= t(6,7) <= 1, 0.44 <= t(7,16) <= 1, -1 <= t(8,17) <= 0.5, E(Y) <= U ==> Y lies in one of the 4 listed certified balls (V3, V4, V6)

@@ -1,3 +1,0 @@
-PASS all three-quadrilateral maps match the R list at 145 [(145, 6), (146, 8), (147, 6)]
-Contact vectors in selected labels 63
-PASS 88 exact domains. Nonempty extreme-edge tests by case [(3, 1098), (7, 418), (8, 622)]

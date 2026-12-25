@@ -1,9 +1,0 @@
-Original representative 8 2 leaf 1001110 signed lower -0.013599827677839293
-Suggested splits in original record [(126, 551000), (151, 544000), (111, 544000), (81, 544000), (79, 544000)]
-Sample estimate -0.0106273147089464
-Adaptive lower for this leaf -0.012325435211012713
-Saved a proposed replacement in proposal-8-2-1001110.json
-Original representative 8 0 leaf 00011110 signed lower -0.013599410898968545
-Sample estimate -0.007895503871428566
-Adaptive lower for this leaf -0.008610138967614318
-Saved a proposed replacement in proposal-8-0-00011110.json

@@ -1,4 +1,0 @@
-PASS labelled domains 25 pair intervals 5250
-anchors Counter({14: 14, 30: 11}) path lengths Counter({1: 15, 2: 8, 0: 2})
-possible weak 474 possible marked 547
-Candidate ordering in the 25-list at index 8 checked by integer bounds

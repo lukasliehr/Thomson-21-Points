@@ -1,2 +1,0 @@
-1rS-b : E + quadratic terms >= 167.641008059520, quadratic terms matched to 1.3e-14, margin 0.000183854, 686 cluster orbits, 72 s
-PASS 1rS-b: Y in D, -1 <= t(0,2) <= 0.44, 0.495 <= t(1,5) <= 1.0, -1 <= t(10,17) <= 0.5, -1 <= t(11,17) <= 0.5, -1 <= t(16,20) <= 0.44, 0.44 <= t(17,19) <= 1, 0.495 <= t(5,12) <= 1.0, 0.44 <= t(6,20) <= 1, 0.44 <= t(6,7) <= 1, 0.44 <= t(7,16) <= 1, -1 <= t(8,17) <= 0.5, E(Y) <= U ==> Y lies in one of the 1 listed certified balls (second)

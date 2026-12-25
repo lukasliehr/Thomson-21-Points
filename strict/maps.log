@@ -1,8 +1,0 @@
-71 21 9 418
-72 19 11 318
-Checking maps.xz 7db2d530c485c6851528b0795e27979d8637dccae399d60aaaa858152c2cdbac
-tree comparisons through 418 additional comparisons 14 open 71 21
-tree comparisons through 750 additional comparisons 13 open 72 19
-PASS 54 products >= .501 on 40 boxes, checks 763 [('adaptive', 203), ('angular', 3), ('grid', 387), ('lift11', 170)]
-Minimum excess in trillionths 722692
-CPU 136.79 wall 16.79

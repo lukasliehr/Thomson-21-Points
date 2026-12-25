@@ -1,0 +1,11 @@
+{
+  "Z": {"R": ".245", "products": ".6462", "gamma": "10", "alpha": ".023", "reserve": ".002", "step": ".023"},
+  "T": {"R": ".235", "products": ".6195", "gamma": "10", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B1": {"R": ".225", "products": ".5931", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B2": {"R": ".215", "products": ".5674", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B3": {"R": ".212", "products": ".5594", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B4": {"R": ".225", "products": ".5936", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B5": {"R": ".22", "products": ".5804", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B6": {"R": ".22", "products": ".5802", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"},
+  "B7": {"R": ".225", "products": ".5937", "gamma": "12", "alpha": ".022", "reserve": ".001", "step": ".02"}
+}

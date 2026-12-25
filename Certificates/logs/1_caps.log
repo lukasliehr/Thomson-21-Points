@@ -1,0 +1,3 @@
+PASS every direction has a product above .806, 11567 boxes
+PASS crowding above .675 is below .255, 11473 boxes
+PASS no point has nine products >= .299, 21140 boxes

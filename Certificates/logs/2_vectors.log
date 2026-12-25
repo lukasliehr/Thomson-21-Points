@@ -1,0 +1,2 @@
+PASS 256386 triangulations excluded by one vector each, least value 1.02e-08, 182 s
+PASS the 256874 triangulations that the enumeration leaves are among these and the 488 of several.xz, 819 of them with other labels

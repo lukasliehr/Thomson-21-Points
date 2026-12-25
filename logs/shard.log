@@ -1,6 +1,0 @@
-../../census/plantri58.tar.gz: OK
-./tri8 -c4 -g 21 41/1000 
-32182 triangulations written to stdout; cpu=1.21 sec
-Initial 32182 excluded first 0 second 19481 remaining 12701 CPU s 479.35
-Initial 12701 excluded 4917 remaining 7784 CPU s 179.77
-PASS: degree-eight shard, 7784 open after two types of univariate comparison.

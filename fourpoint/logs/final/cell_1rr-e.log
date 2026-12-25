@@ -1,2 +1,0 @@
-1rr-e : E + quadratic terms >= 167.640084592590, quadratic terms matched to 9.7e-15, margin 0.000568191, 633 cluster orbits, 67 s
-PASS 1rr-e: Y in D, -1 <= t(0,2) <= 0.44, 0.44 <= t(1,14) <= 0.555, 0.48 <= t(1,5) <= 1.0, -1 <= t(10,17) <= 0.5, -1 <= t(11,17) <= 0.5, 0.44 <= t(16,20) <= 1, -1 <= t(17,19) <= 0.5, 0.555 <= t(5,12) <= 1.0, 0.44 <= t(6,20) <= 1, 0.44 <= t(6,7) <= 1, 0.44 <= t(7,16) <= 1, -1 <= t(8,17) <= 0.5, E(Y) <= U ==> Y lies in one of the 26 listed certified balls (V2, V3, V4, V5, V6, W1, W2, saddle, second)

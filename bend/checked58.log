@@ -1,7 +1,0 @@
-Checking maps.xz 7db2d530c485c6851528b0795e27979d8637dccae399d60aaaa858152c2cdbac
-Checking cross58.xz 4fe7913b8738e9cefe7a64e68ac117edac28be688e6d1f59a5c10ac3aec56338
-Checking maps.xz 7db2d530c485c6851528b0795e27979d8637dccae399d60aaaa858152c2cdbac
-PASS (8, 71) 183 [('adaptive', 19), ('force', 52), ('grid', 3), ('lift11', 109)] positive excess in trillionths 710701
-PASS (8, 72) 192 [('adaptive', 1), ('force', 57), ('grid', 17), ('lift11', 117)] positive excess in trillionths 129587
-PASS 375 comparisons in 21.07s
-PASS all 40 remaining boxes in 8/71 and 8/72

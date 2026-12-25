@@ -1,0 +1,3 @@
+PASS rows 3/40 3/123 3/155 7/2 7/17 7/57 8/71 are impossible: 3758 leaves (L:2093 P:298 Q:1222 T:145), smallest value 1.524e-07, cpu 640 s, wall 81 s
+PASS the row 3/77 is impossible: 802 leaves (H:54 L:424 Q:270 T:54), smallest value 7.140e-07, cpu 132 s, wall 17 s
+PASS 55 rows are left

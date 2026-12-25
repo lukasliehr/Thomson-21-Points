@@ -1,0 +1,3 @@
+PASS ordinary triples, 27687627 boxes
+PASS triples with the marked pair, 13258 boxes
+PASS no product in [.02, .11] without a common contact

@@ -1,9 +1,0 @@
-Checking outer.xz c180cd88008807d9db033815bc1226b94f1ffd370809f8a75444fd1169c88250
-PASS 45 pooled trees, 106 leaves [('fine', 27), ('grid', 79)]
-Minimum positive excess in trillionths 5784494
-CPU 39.11 wall 15.95
-Orbit (3, 11) 4 primary lower endpoints [(545000, 252)]
-Orbit (6, 17) 4 primary lower endpoints [(537000, 198), (540000, 24), (563600, 9), (580000, 10), (600000, 11)]
-Orbit (6, 8) 8 primary lower endpoints [(540000, 478), (545000, 26)]
-Orbit (0, 1) 4 primary lower endpoints [(521000, 252)]
-Orbit (0, 4) 8 primary lower endpoints [(501000, 27), (516000, 425), (521000, 26), (545000, 26)]

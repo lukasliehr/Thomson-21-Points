@@ -1,8 +1,0 @@
-Verified spanning and transverse curvature
-Verified pair and row norms
-Checked the reduced polynomial on the soft ball.
-Checked transverse quadratic tails.
-Forming the joint Gram matrix.
-Checked transverse cubic tails.
-Checked joint quadratic, cubic and quartic comparison.
-Certified two-copy growth .0001 for displacement 0.17399 or Gram radius 0.4595

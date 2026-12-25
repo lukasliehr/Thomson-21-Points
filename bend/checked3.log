@@ -1,4 +1,0 @@
-Checking crown3.xz f5af44b852a71423c2a20d453dd55b67c8969cb69947b05c7c54ebf4b624513c
-PASS (3, 77) 58 [('adaptive', 4), ('force', 54)] positive excess in trillionths 714038
-PASS 58 comparisons in 4.23s
-PASS 6 complete 59-contact domains [(3, 77)]

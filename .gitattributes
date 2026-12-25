@@ -1,5 +1,4 @@
-# Replays compare bytes and hashes, including graph6 line endings.
+# Checksums refer to the bytes of the files.
 * -text
-*.g6 binary
-*.gz binary
 *.xz binary
+*.gz binary

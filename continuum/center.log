@@ -1,8 +1,0 @@
-PASS case 3 open comparisons 312 fine 35 min_numerator 12806908196 cpu 68.306
-PASS case 7 open comparisons 315 fine 33 min_numerator 59075168729 cpu 50.928
-PASS case 8 open comparisons 153 fine 20 min_numerator 67075412138 cpu 37.519
-PASS 780 comparisons, wall 18.314 seconds
-Case 8 word 00 forced 46 undecided 18
-Case 3 word 10 forced 41 undecided 24
-Case 7 word 11 forced 49 undecided 11
-PASS 55 common edges, 34 faces, two diagonal choices, three words. Both plans recover all candidate products to 1e-95.

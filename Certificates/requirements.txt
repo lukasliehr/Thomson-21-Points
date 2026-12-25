@@ -1,0 +1,4 @@
+# Python 3.12. python-flint 0.8.0 contains FLINT 3.3.0. The checksums of the tables in kernels/leaves.py belong to this version.
+python-flint==0.8.0
+numpy==2.5.5
+gmpy2==2.3.2

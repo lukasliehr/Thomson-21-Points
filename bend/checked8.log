@@ -1,4 +1,0 @@
-Checking crown8.xz 579ec6df6bd6db1d16738a1e7cebc706c87a7534a78f9cfe82f32092e48f6353
-PASS (8, 23) 101 [('force', 101)] positive excess in trillionths 1466377
-PASS 101 comparisons in 7.81s
-PASS 54 complete 59-contact domains [(8, 23)]

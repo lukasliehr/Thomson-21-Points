@@ -1,6 +1,0 @@
-PASS per-case graph identities. 49 edges and 22 oriented faces in common. Eight diagonal choices, 25 distinct words.
-Root (0, 1, 2) layer sizes [2, 2, 3, 5, 3, 2, 1] height 7
-Independent input slots 39 additional common constraints 10
-All true triangle determinants at least 31174872 billionths
-Universal forced contacts 2 universal possible contacts 117
-Hamming weights from candidate [(0, 1), (1, 5), (2, 10), (3, 7), (4, 2)]
