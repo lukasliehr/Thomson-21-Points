@@ -1,0 +1,21 @@
+# Lean build output and downloaded dependencies
+.lake/
+
+# LaTeX build output
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Local files
+__pycache__/
+*.pyc
+.DS_Store
+
+# The data modules of the certificates are unpacked from Certificates/*/*.tar.xz into
+# LeanCode/T21 by Certificates/unpack.py. The file LeanCode/T21/.gitignore lists them.

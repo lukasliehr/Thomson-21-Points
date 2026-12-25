@@ -1,0 +1,4 @@
+# Every file is stored and checked out byte for byte: Certificates/MANIFEST.sha256 binds the Lean modules by their bytes.
+* -text
+*.pdf binary
+*.xz binary -delta
