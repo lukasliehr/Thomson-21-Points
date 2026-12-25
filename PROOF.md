@@ -82,7 +82,7 @@ Rows are written case/index as in `continuum/open_patterns.json`.
 
 | Step | Statement | Written proof | Check and data |
 |---|---|---|---|
-| 4.1 | On all 63 rows: 28 of the fixed contacts have products at least $.545$, $.537$, $.540$, $.521$ or $.516$ according to their orbit (with a few listed exceptions) | [core/GEOMETRY.md](core/GEOMETRY.md) §1 | `core/outer.xz`, `core/verify.py` |
+| 4.1 | On all 63 rows: 28 of the fixed contacts have products at least $.545$, $.537$, $.540$, $.521$ or $.516$ according to their orbit under the eight relabellings. In case 3 one of the pairs of the last kind only has $.501$ | [core/GEOMETRY.md](core/GEOMETRY.md) §1 | `core/outer.xz`, `core/verify.py` |
 | 4.2 | The ten possible diagonals of the common graph have products in $[0,.730)$, $[0,.741)$ or $[0,.728)$ | core/GEOMETRY.md §2 | `core/diagonal.xz`, `core/corners.py` |
 | 4.3 | Bounds for the products at crossings and for eight further contacts. The values are the tables `retained`, `omitted`, `floors` in [necessary/bands.py](necessary/bands.py) | [necessary/README.md](necessary/README.md) | `necessary/bands.xz` |
 | 4.4 | **Refined boxes.** The intersection of 3.9, 4.1, 4.2 and 4.3, tightened by the rules of 3.1, contains the products of every global minimizer of the row, in every labelling that realizes the row | [core/README.md](core/README.md), paragraph on `states.py` | `core/states.py` |

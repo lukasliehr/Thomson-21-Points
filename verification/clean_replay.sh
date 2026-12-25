@@ -18,6 +18,7 @@ set -u
 src=$1; commit=$2; work=$(mkdir -p "$3" && cd "$3" && pwd); env=$4; shift 4
 [ $# -gt 0 ] || set -- census=2 optimizer=2 local=2 rows63=2 rows56=2 rows50=2 last=2
 [ -d "$work/source" ] || git clone -q --no-checkout "$src" "$work/source" || exit 1
+commit=$(git -C "$work/source" rev-parse -q --verify "$commit^{commit}" || git -C "$work/source" rev-parse -q --verify "origin/$commit^{commit}") || { echo "unknown commit" >&2; exit 1; }
 group() { # name workers command...
     n=$1; w=$2; shift 2; d=$work/$n; mkdir -p "$d/home/N16"; ln -sfn "$(dirname "$env")" "$d/home/N16/env"
     git clone -q --shared --no-checkout "$work/source" "$d/repo" && git -C "$d/repo" checkout -q --detach "$commit" || { echo "clone failed" > "$d/result"; return; }

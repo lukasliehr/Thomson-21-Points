@@ -21,7 +21,7 @@ possible with the last step.
 | 2.1 | 17 coefficients, complete | 35 minima in three variables with arccosines and square roots, one-variable minima | table with $96^3$ nodes |
 | 2.2 | plantri 5.8 source, counts and hashes | **The completeness of the enumeration is trusted.** plantri generates all 136,610,879 4-connected triangulations with 21 vertices before the restriction of the degrees | |
 | 2.3 | the integer algorithm | For about 536,000 triangulations: minima of integer tables with $20^3$ entries per face, after at most three price updates. The prices are recomputed by the algorithm | |
-| 2.4 | **one integer vector for each of 256,386 triangulations**, complete | The family inequality of [advance/stored/README.md](advance/stored/README.md): 38 minima in three variables and 153 in one variable per triangulation | 125 MB |
+| 2.4 | **one integer vector for each of 256,386 triangulations**, complete | The family inequality of [advance/stored/README.md](advance/stored/README.md): 38 minima in three variables and 153 in one variable per triangulation | 121 MB |
 | 2.5, 2.6 | 966 + 1,377 vectors, complete | The same with $96^3$ nodes, then implications between the contact decisions | |
 | 3.3 – 3.7 | trees with 22,610 leaf vectors, complete | Interval propagation at the nodes, one leaf inequality per leaf | |
 | 4.1 – 4.3 | trees with 262 leaves, complete | same | |
@@ -62,6 +62,9 @@ Everything else is integer, rational or ball arithmetic.
 
 The Lean code for 18 points treats steps of the same kind: a marked pair, crossings and degrees, plane maps, generation of triangulations, Legendre bounds for graphs, subdivision trees, labelled polynomial comparisons, a local comparison, symmetry group and hull. New here are the completion 1.9 with weak edges, the inequality with one
 minimum per face (angles, opposite vertices, supporting planes), the four-point clusters, and local balls around configurations that are not stationary.
+
+**Certificates of another shape.** A formal proof may prefer other certificates than the stored ones. The programs that produced them are in the repository: `advance/middle/` and `push/tail/` (vectors of Part 2), the `search` folders of `continuum`, `prune`, `coupled`, `core`, `flux`, `crown59`, `strict` and `bend` (leaf vectors), `extend21/` and `gate/` (arrays for the balls)
+and [fourpoint/search/](fourpoint/search/README.md) (four-point certificates, with a setup script). A few of the older ones (`core`, `gate`, `stability`, `spectral`, `push/entry`) start from checkouts of the 15- to 20-point projects, their scripts name the paths.
 
 ## 6. Shortcuts
 
